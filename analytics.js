@@ -4,7 +4,7 @@
    Any link with href="#cerez" reopens the banner.
    GA_ID empty = nothing happens (no banner, no tracking). */
 (function () {
-  var GA_ID = ""; /* e.g. "G-ABC123XYZ" */
+  var GA_ID = "G-L8ESY09R48";
   if (!GA_ID) return;
 
   var KEY = "mdm-consent";
