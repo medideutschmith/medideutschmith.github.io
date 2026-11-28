@@ -39,6 +39,33 @@
     .freepdf { grid-template-columns: 38% 1fr; grid-template-rows: none; align-items: start; gap: var(--s-4); }
     .freepdf__body p:not(.freepdf__sub):not(.freepdf__how) { display: none; }
   }
+
+  /* hero: mission, German flag colours, no photograph */
+  .mhero { padding-top: var(--s-5); }
+  .mh-panel { position: relative; overflow: hidden; border-radius: var(--r-lg, 16px); background: var(--p-surface); display: grid; grid-template-columns: minmax(0, 1.1fr) minmax(0, 1fr); gap: clamp(32px, 5vw, 80px); align-items: center; padding: clamp(56px, 6vw, 96px) clamp(24px, 5vw, 80px) clamp(40px, 5vw, 80px); min-height: min(720px, calc(100svh - 140px)); }
+  .mh-flag { position: absolute; inset: 0 0 auto 0; height: 12px; display: grid; grid-template-columns: 1fr 1fr 1fr; }
+  .mh-flag i:nth-child(1) { background: #000; } .mh-flag i:nth-child(2) { background: #dd0000; } .mh-flag i:nth-child(3) { background: #ffce00; }
+  .mh-copy { display: grid; gap: var(--s-4); justify-items: start; }
+  .mh-eyebrow { margin: 0; display: inline-flex; align-items: center; gap: 10px; font-weight: 600; color: var(--p-ink); letter-spacing: .02em; }
+  .mh-eyebrow::before { content: ""; width: 28px; height: 12px; background: linear-gradient(#000 0 33.3%, #dd0000 0 66.6%, #ffce00 0); border-radius: 2px; }
+  .mh-copy h1 { margin: 0; font-size: clamp(2.4rem, 1.4rem + 3.6vw, 4.6rem); line-height: 1.02; letter-spacing: -0.035em; color: var(--p-ink); max-width: 17ch; }
+  .mh-lead { margin: 0; font-size: clamp(1.05rem, .95rem + .4vw, 1.3rem); line-height: 1.55; color: var(--p-muted); max-width: 44ch; }
+  .mh-copy .btn-row { margin-top: var(--s-3); }
+  .mh-tiles { display: grid; grid-template-columns: 1fr 1fr; gap: 14px; }
+  .mh-tile { display: grid; gap: 6px; align-content: start; min-height: 150px; padding: 22px 20px; border-radius: 14px; background: #fff; color: var(--p-ink); text-decoration: none; border-top: 6px solid; transition: transform .25s cubic-bezier(.2,.7,.2,1), box-shadow .25s; }
+  .mh-tile:hover { transform: translateY(-2px); box-shadow: 0 14px 30px -18px rgba(28,47,92,.35); }
+  .mh-tile b { font-size: 1.2rem; font-weight: 600; }
+  .mh-tile span { color: var(--p-muted); line-height: 1.45; }
+  .t-black { border-top-color: #000; } .t-red { border-top-color: #dd0000; } .t-gold { border-top-color: #ffce00; } .t-ink { border-top-color: var(--p-accent); }
+  @media (max-width: 900px) {
+    .mh-panel { grid-template-columns: 1fr; padding: 48px 20px 24px; min-height: 0; gap: 28px; }
+    .mh-tiles { gap: 10px; }
+    .mh-tile { min-height: 0; padding: 14px; border-top-width: 5px; }
+    .mh-tile b { font-size: 1rem; }
+    .mh-tile span { display: none; }
+    .mh-copy { gap: 14px; }
+    .mh-copy h1 { font-size: clamp(2rem, 8.4vw, 2.6rem); }
+  }
 </style>
 <script>document.documentElement.classList.add('m-enter');setTimeout(()=>document.documentElement.classList.add('m-enter-done'),700)</script>
 <script src="assets/backgrounds/backgrounds.js"></script>
@@ -103,23 +130,24 @@
 </header>
 
 <main id="top">
-  <section class="hero hero--film" data-enter aria-labelledby="hero-h">
-    <div class="wrap"><div class="hero-text hero__in">
-      <div class="hero__media hero__fill">
-        <img src="assets/img/photo-u1666214280557-f1b5022eb634-1280.jpg" srcset="assets/img/photo-u1666214280557-f1b5022eb634-960.jpg 960w, assets/img/photo-u1666214280557-f1b5022eb634-1280.jpg 1280w, assets/img/photo-u1666214280557-f1b5022eb634-1920.jpg 1920w" sizes="100vw" alt="Beyaz önlüklü bir hekim, ekrandaki tomografi görüntülerini bir meslektaşına anlatıyor" style="--ly-pos: 50% 40%; --ly-pos-phone: 78% 40%" fetchpriority="high" data-source="stand-in" data-subject="bulguları anlatan bir hekim">
-        <div class="hero__over">
-          <div>
-            <h1 id="hero-h">Gündelik hayat ve sağlık için Almanca</h1>
-            <p class="hero__lead">Klinikte, muayenehanede ve sokakta konuşulan Almanca, Türkçe açıklamalarla. A1'den B2'ye sınav hazırlığı, ders videoları ve üç ücretsiz PDF.</p>
-            <div class="btn-row"><a class="btn btn--primary" href="#pdf">Ücretsiz PDF'i al<svg class="m-arrow" viewBox="0 0 12 12" aria-hidden="true"><path class="m-arrow__stem" d="M1 6h8"/><path class="m-arrow__head" d="M4.5 2.5 8 6l-3.5 3.5"/></svg></a><a class="btn btn--secondary" href="#dersler">Dersleri izle</a></div>
-          </div>
-          <a class="ly-play" href="app.html#videolar">
-            <span class="ly-play__disc"><svg viewBox="0 0 18 18" aria-hidden="true"><path d="M4.5 2.6v12.8c0 .8.9 1.3 1.6.9l10.3-6.4c.6-.4.6-1.3 0-1.7L6.1 1.7c-.7-.4-1.6.1-1.6.9Z" fill="currentColor"/></svg></span>
-            <span class="ly-play__label">Son dersi izle<small data-latest-title>SO SPRICHT MAN IM KRANKENHAUS | Günlük klinik almanca</small></span>
-          </a>
+  <section class="hero mhero" data-enter aria-labelledby="hero-h">
+    <div class="wrap">
+      <div class="mh-panel hero__in">
+        <div class="mh-flag" aria-hidden="true"><i></i><i></i><i></i></div>
+        <div class="mh-copy">
+          <p class="mh-eyebrow">Misyonumuz</p>
+          <h1 id="hero-h">Almanya'da Almancayı rahatça konuşmanız için</h1>
+          <p class="mh-lead">Günlük Almanca, deyimler, temel Almanca bilgisi ve sağlık Almancası. Hepsi Türkçe açıklamalı, sesli örnekli ve ücretsiz.</p>
+          <div class="btn-row"><a class="btn btn--primary" href="#pdf">Ücretsiz PDF'leri al<svg class="m-arrow" viewBox="0 0 12 12" aria-hidden="true"><path class="m-arrow__stem" d="M1 6h8"/><path class="m-arrow__head" d="M4.5 2.5 8 6l-3.5 3.5"/></svg></a><a class="btn btn--secondary" href="app.html#sinav">Sınav hazırlığı</a></div>
         </div>
+        <nav class="mh-tiles" aria-label="Alanlarımız">
+          <a class="mh-tile t-black" href="app.html#gunluk"><b>Günlük Almanca</b><span>Kafede, komşuyla, iş yerinde konuşulan dil</span></a>
+          <a class="mh-tile t-red" href="app.html#deyimler"><b>Deyimler</b><span>Almanların her gün kullandığı kalıplar</span></a>
+          <a class="mh-tile t-gold" href="app.html#konular"><b>Temel Almanca</b><span>A1'den B2'ye kısa ve sesli konu anlatımı</span></a>
+          <a class="mh-tile t-ink" href="app.html#saglik"><b>Sağlık Almancası</b><span>Hastanede, muayenede ve bakımda Almanca</span></a>
+        </nav>
       </div>
-    </div></div>
+    </div>
   </section>
 
   <section class="section" id="alanlar" aria-labelledby="alanlar-h">
