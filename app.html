@@ -184,6 +184,40 @@
   @media (max-width: 560px) { .phrases li { grid-template-columns: 1fr; gap: 2px; } .res { grid-template-columns: 1fr; gap: 4px; } }
   @media (max-width: 479px) { .nav__actions .btn { display: none; } }
   @media (prefers-reduced-motion: reduce) { .ex-card, .icard, .post img, .vcard img { transition: none; } }
+
+  /* audio buttons */
+  .play { display: inline-flex; align-items: center; gap: 8px; }
+  .play[hidden] { display: none; }
+  .play.is-playing { background: var(--accent); color: #fff; border-color: transparent; }
+  .playdot { width: 40px; height: 40px; flex: 0 0 40px; border-radius: 50%; border: 1px solid var(--line); background: var(--bg); color: var(--accent); display: inline-grid; place-items: center; cursor: pointer; transition: background .2s, transform .15s; }
+  .playdot span { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); }
+  .playdot:hover { transform: translateY(-1px); }
+  .playdot:active { transform: scale(.96); }
+  /* lessons */
+  .lessons { display: grid; gap: 12px; margin-top: var(--s-6); }
+  .lesson { border: 1px solid var(--line); border-radius: 16px; background: var(--bg); }
+  .lesson summary { list-style: none; cursor: pointer; display: grid; grid-template-columns: 40px 1fr; gap: 16px; padding: 20px 24px; align-items: start; }
+  .lesson summary::-webkit-details-marker { display: none; }
+  .lesson .num { width: 40px; height: 40px; border-radius: 50%; display: grid; place-items: center; background: var(--ink); color: #fff; font-weight: 600; }
+  .lesson summary b { display: block; font-size: 1.15rem; font-weight: 600; margin-bottom: 4px; }
+  .lesson summary small { display: block; color: var(--muted); font-size: 1rem; line-height: 1.55; max-width: 75ch; }
+  .lesson-body { display: grid; gap: var(--s-5, 24px); padding: 0 24px 24px 80px; }
+  .lesson-body .t-label { color: var(--muted); margin: 0 0 8px; }
+  .exlist { display: grid; gap: 0; padding: 0; margin: 0; border-top: 1px solid var(--line); max-width: 80ch; }
+  .exlist li { list-style: none; display: flex; gap: 16px; align-items: center; padding: 12px 0; border-bottom: 1px solid var(--line); }
+  .exlist b { display: block; font-weight: 600; }
+  .exlist small { display: block; color: var(--muted); font-size: .95rem; }
+  .dikkat { margin: 0; padding: 14px 18px; border-radius: 12px; background: color-mix(in srgb, var(--accent) 9%, transparent); max-width: 80ch; line-height: 1.55; }
+  @media (max-width: 640px) { .lesson summary { padding: 16px; gap: 12px; } .lesson-body { padding: 0 16px 20px; } .phrases li { grid-template-columns: 1fr; gap: 2px; } }
+  /* pdf view */
+  .own-pdf { display: grid; grid-template-columns: 1fr auto; gap: 16px; align-items: center; padding: 24px; border-radius: 16px; background: var(--ink); color: #fff; text-decoration: none; margin-top: var(--s-6); }
+  .own-pdf strong { display: block; font-size: 1.2rem; margin: 8px 0 4px; }
+  .own-pdf small { display: block; opacity: .85; }
+  .own-pdf .kind { font-weight: 600; }
+  .pdf-group { margin-top: var(--s-8, 48px); display: grid; gap: 12px; }
+  .pdf-group h2 { margin: 0; font-size: clamp(1.35rem, 1.1rem + .8vw, 1.9rem); display: flex; gap: 12px; align-items: baseline; }
+  .pdf-group h2 small { font-size: .9rem; color: var(--muted); font-weight: 400; }
+  @media (max-width: 640px) { .own-pdf { grid-template-columns: 1fr; } }
 </style>
 </head>
 <body>
@@ -217,6 +251,8 @@
   <div class="tabs">
     <div class="wrap tabs__row" role="navigation" aria-label="Bölümler">
       <a href="#sinav" data-route="sinav">Sınav hazırlığı</a>
+      <a href="#konular" data-route="konular">Konu anlatımı</a>
+      <a href="#pdf" data-route="pdf">Ücretsiz PDF'ler</a>
       <a href="#deyimler" data-route="deyimler">Deyimler</a>
       <a href="#saglik" data-route="saglik">Sağlık terimleri</a>
       <a href="#paylasimlar" data-route="paylasimlar">Paylaşımlar</a>
@@ -237,10 +273,25 @@
       <div class="ex-grid" id="ex-grid"></div>
       <div id="ex-panel"></div>
       <div class="official">
-        <h2 id="off-h">Resmî örnek sınavlar</h2>
-        <p>Goethe-Institut, telc ve ÖSD'nin kendi sitelerinde ücretsiz yayımladığı örnek sınavlar. Linkler doğrudan kurumların dosyalarını açar.</p>
+        <h2 id="off-h">Ücretsiz resmî örnek sınavlar</h2>
+        <p>Goethe-Institut, telc ve ÖSD'nin kendi sitelerinde ücretsiz yayımladığı örnek sınavlar. Linkler doğrudan kurumların dosyalarını açar. <a href="#pdf">Tüm PDF'leri gör</a></p>
         <div class="res-list" id="off-list"></div>
       </div>
+    </section>
+
+    <!-- KONU ANLATIMI -->
+    <section class="view" data-view="konular" aria-label="Konu anlatımı" hidden>
+      <div class="filter-row"><div><p class="t-label">Seviye</p><div class="chips levels" id="ls-chips"></div></div></div>
+      <div class="lessons" id="ls-list"></div>
+    </section>
+
+    <!-- ÜCRETSİZ PDF -->
+    <section class="view" data-view="pdf" aria-label="Ücretsiz PDF'ler" hidden>
+      <a class="own-pdf" href="https://www.instagram.com/medideutschmith/p/DgLlLL9jbb6/" target="_blank" rel="noopener">
+        <span><span class="tag">Bizden</span><strong>Medideutschmit Umgangssprache PDF'i</strong><small>Günlük Almancada en çok kullanılan kalıplar. Instagram gönderisindeki adımlarla ücretsiz al.</small></span>
+        <span class="kind">Instagram'da aç ↗</span>
+      </a>
+      <div id="pdf-groups"></div>
     </section>
 
     <!-- DEYİMLER -->
@@ -279,7 +330,7 @@
           <p class="note" id="dd-note"></p>
           <p class="ex" id="dd-ex" lang="de"></p>
           <div class="row">
-            <button class="mini" type="button" id="dd-say">Dinle</button>
+            <button class="mini play" type="button" id="dd-say" data-a="" hidden><svg width="14" height="14" viewBox="0 0 18 18" aria-hidden="true"><path d="M4.5 2.6v12.8c0 .8.9 1.3 1.6.9l10.3-6.4c.6-.4.6-1.3 0-1.7L6.1 1.7c-.7-.4-1.6.1-1.6.9Z" fill="currentColor"/></svg><span>Dinle</span></button>
             <button class="mini" type="button" id="dd-prev">Önceki gün</button>
             <button class="mini" type="button" id="dd-next">Sonraki gün</button>
           </div>

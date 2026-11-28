@@ -103,29 +103,30 @@ MDM.POSTS = [
     tip: "İkisini karıştırma, anlam tamamen değişir." }
 ];
 
-/* ---------- Resmî ücretsiz örnek sınavlar (yalnızca link; dosyalar kurumların sitesinde) ---------- */
-MDM.OFFICIAL = {
-  A1: [
-    { org: "Goethe-Institut", name: "Goethe-Zertifikat A1: Start Deutsch 1, Übungssatz", url: "https://www.goethe.de/pro/relaunch/prf/materialien/A1_sd1/sd_1_uebungssatz02.pdf", kind: "PDF" },
-    { org: "ÖSD", name: "ÖSD Zertifikat A1: Modellsatz ve ses dosyaları", url: "https://osd.at/downloads/", kind: "İndirme sayfası" },
-    { org: "Deutsche Welle", name: "Learn German: A1'den itibaren ücretsiz kurs", url: "https://learngerman.dw.com/de/overview", kind: "Web" }
-  ],
-  A2: [
-    { org: "Goethe-Institut", name: "Goethe-Zertifikat A2: Modellsatz Erwachsene", url: "https://www.goethe.de/pro/relaunch/prf/materialien/A2/A2_Modellsatz_Erwachsene.pdf", kind: "PDF" },
-    { org: "ÖSD", name: "ÖSD Zertifikat A2: Modellsatz komplett", url: "https://osd.at/wp-content/uploads/2023/07/ZA2-Osterreich-Modellsatz-komplett.pdf", kind: "PDF" },
-    { org: "Deutsche Welle", name: "Learn German: A2 kursları", url: "https://learngerman.dw.com/de/overview", kind: "Web" }
-  ],
-  B1: [
-    { org: "Goethe-Institut", name: "Goethe-Zertifikat B1: Übungssatz Erwachsene", url: "https://www.goethe.de/pro/relaunch/prf/materialien/B1/B1_Uebungssatz_Erwachsene.pdf", kind: "PDF" },
-    { org: "telc", name: "telc: ücretsiz indirmeler (A1–C1)", url: "https://www.telc.net/en/teaching-materials/free-downloads/", kind: "İndirme sayfası" },
-    { org: "ÖSD", name: "ÖSD Zertifikat B1: Modellsatz", url: "https://osd.at/downloads/", kind: "İndirme sayfası" }
-  ],
-  B2: [
-    { org: "Goethe-Institut", name: "Goethe-Zertifikat B2: Modellsatz Erwachsene", url: "https://www.goethe.de/pro/relaunch/prf/materialien/B2/b2_modellsatz_erwachsene.pdf", kind: "PDF" },
-    { org: "telc", name: "telc Deutsch B1·B2 Pflege: Übungstest 1 (hemşirelik)", url: "https://shop.telc.net/de_DE/mock-examination-1-telc-deutsch-b1-b2-pflege.html", kind: "Ücretsiz indirme" },
-    { org: "ÖSD", name: "ÖSD Zertifikat B2: Modellsatz", url: "https://osd.at/wp-content/uploads/2026/08/ZB2-Modellsatz-Homepage-LV.pdf", kind: "PDF" }
-  ]
-};
+/* ---------- Ücretsiz PDF'ler: resmî örnek sınavlar (yalnızca link; dosyalar kurumların sitesinde) ----------
+   lvl: A1 | A2 | B1 | B2 | saglik   pages: yaklaşık sayfa sayısı, null = bilinmiyor */
+MDM.PDFS = [
+  { lvl: "A1", org: "Goethe-Institut", name: "Goethe-Zertifikat A1: Start Deutsch 1", what: "Übungssatz, yetişkinler için", url: "https://www.goethe.de/pro/relaunch/prf/materialien/A1_sd1/sd_1_uebungssatz02.pdf", size: "5,8 MB" },
+  { lvl: "A1", org: "Goethe-Institut", name: "Goethe-Zertifikat A1: Fit in Deutsch 1", what: "Übungssatz, 10–16 yaş için", url: "https://www.goethe.de/pro/relaunch/prf/materialien/A1_fit/fit1_uebungssatz_01.pdf", size: "5,6 MB" },
+  { lvl: "A1", org: "telc", name: "telc Deutsch A1 für Zuwanderer", what: "Übungstest 1, çözümler ve ses metinleriyle", url: "https://shop.telc.net/media/catalog/product/file/2/0/20201225_5069-b00-010104_web.pdf", size: "1,6 MB" },
+  { lvl: "A2", org: "Goethe-Institut", name: "Goethe-Zertifikat A2", what: "Modellsatz, yetişkinler için", url: "https://www.goethe.de/pro/relaunch/prf/materialien/A2/A2_Modellsatz_Erwachsene.pdf", size: "6,1 MB" },
+  { lvl: "A2", org: "ÖSD", name: "ÖSD Zertifikat A2", what: "Modellsatz komplett", url: "https://osd.at/wp-content/uploads/2023/07/ZA2-Osterreich-Modellsatz-komplett.pdf", size: "3,2 MB" },
+  { lvl: "A2", org: "telc", name: "telc Deutsch A2·B1", what: "Übungstest, dört bölüm", url: "https://www.telc.net/fileadmin/user_upload/Downloads_Verlag/Auf_jeden_Fall/Uebungstests/Auf_jeden_Fall_B1.2_UEbungstest_telc_Deutsch_A2-B1.pdf", size: "1,8 MB" },
+  { lvl: "B1", org: "Goethe-Institut", name: "Goethe-Zertifikat B1", what: "Modellsatz, yetişkinler için", url: "https://www.goethe.de/pro/relaunch/prf/materialien/B1/b1_modellsatz_erwachsene.pdf", size: "0,9 MB" },
+  { lvl: "B1", org: "Goethe-Institut", name: "Goethe-Zertifikat B1", what: "Übungssatz, yetişkinler için", url: "https://www.goethe.de/pro/relaunch/prf/materialien/B1/B1_Uebungssatz_Erwachsene.pdf", size: "2,9 MB" },
+  { lvl: "B1", org: "Goethe-Institut", name: "Goethe-Zertifikat B1", what: "Übungssatz, gençler için", url: "https://www.goethe.de/resources/files/pdf343/barrierefrei_zertifikat_b1_jugend-v1.pdf", size: "2,2 MB" },
+  { lvl: "B1", org: "telc", name: "telc Deutsch B1: Zertifikat Deutsch", what: "Übungstest 1, çözümleriyle", url: "https://shop.telc.net/media/catalog/product/file/2/0/20231106_5060-b00-010102_web.pdf", size: "3,1 MB" },
+  { lvl: "B2", org: "Goethe-Institut", name: "Goethe-Zertifikat B2", what: "Modellsatz, yetişkinler için", url: "https://www.goethe.de/pro/relaunch/prf/materialien/B2/b2_modellsatz_erwachsene.pdf", size: "7,3 MB" },
+  { lvl: "B2", org: "Goethe-Institut", name: "Goethe-Zertifikat B2", what: "Modellsatz, gençler için", url: "https://www.goethe.de/pro/relaunch/prf/materialien/B2/b2_modellsatz_jugendliche.pdf", size: "8,0 MB" },
+  { lvl: "B2", org: "telc", name: "telc Deutsch B2", what: "Übungstest 1, çözümleriyle", url: "https://shop.telc.net/media/catalog/product/file/2/0/20201223_5023-b00-010201_web.pdf", size: "2,7 MB" },
+  { lvl: "B2", org: "ÖSD", name: "ÖSD Zertifikat B2", what: "Modellsatz: okuma ve dinleme", url: "https://osd.at/wp-content/uploads/2026/08/ZB2-Modellsatz-Homepage-LV.pdf", size: "1,4 MB" },
+  { lvl: "saglik", org: "telc", name: "telc Deutsch B1·B2 Pflege", what: "Übungstest 1: hemşirelik ve bakım", url: "https://shop.telc.net/media/catalog/product/file/2/0/20210103_5036-b00-010202_web_3.pdf", size: "1,5 MB" },
+  { lvl: "saglik", org: "telc", name: "telc Deutsch B2 Medizin Zugangsprüfung", what: "Übungstest 1: tıp eğitimine giriş", url: "https://shop.telc.net/media/catalog/product/file//2/0/20210103_5039-b00-010101_web_1.pdf", size: "1,7 MB" },
+  { lvl: "saglik", org: "telc", name: "telc Deutsch B2·C1 Medizin", what: "Hekimler için sınava hazırlık ipuçları", url: "https://www.telc.net/fileadmin/user_upload/pdfs/Handbuch_und_Tipps_fuer_Pruefungsvorbereitung/Deutsch_B2-C1_Medizin_tipps_zur_Pruefungsvorbereitung.pdf", size: "16,8 MB" },
+  { lvl: "saglik", org: "ÖSD", name: "ÖSD Zertifikat B2: Pflege und medizinische Berufe", what: "Modellsatz: okuma ve dinleme", url: "https://osd.at/wp-content/uploads/2023/07/ZB2_Pflege_Modellsatz_WEB_13_07_23.pdf", size: "2,2 MB" },
+  { lvl: "saglik", org: "ÖSD", name: "ÖSD Zertifikat B2: Pflege und medizinische Berufe", what: "Modellsatz: yazma", url: "https://osd.at/wp-content/uploads/2026/08/ZB2-PMB-Modellsatz-Homepage-SA.pdf", size: "1,5 MB" },
+  { lvl: "saglik", org: "ÖSD", name: "ÖSD Zertifikat B2: Pflege und medizinische Berufe", what: "Modellsatz: konuşma", url: "https://osd.at/wp-content/uploads/2026/08/ZB2-PMB-Modellsatz-Homepage-MA.pdf", size: "2,0 MB" }
+];
 
 /* ---------- Sınav hazırlığı: özgün alıştırmalar ----------
    skill: lesen | hoeren | schreiben | sprechen
@@ -287,4 +288,112 @@ MDM.EXAM = [
     task: "Diskutieren Sie mit Ihrem Partner: „Sollte die Pflegeausbildung in Deutschland häufiger an Hochschulen stattfinden?“ Nennen Sie Argumente dafür und dagegen, reagieren Sie auf Ihren Partner und versuchen Sie, sich zu einigen.",
     phrases: [["Ich vertrete die Ansicht, dass …", "… görüşündeyim."], ["Ein wichtiges Argument dafür ist …", "Bunun lehine önemli bir argüman …"], ["Da muss ich Ihnen widersprechen.", "Burada size katılmıyorum."], ["Das sehe ich etwas anders, weil …", "Bunu biraz farklı görüyorum, çünkü …"], ["Wie sehen Sie das?", "Siz bunu nasıl görüyorsunuz?"], ["Könnten wir uns darauf einigen, dass …?", "… konusunda uzlaşabilir miyiz?"]],
     model: "Ich vertrete die Ansicht, dass mehr Pflegekräfte an Hochschulen ausgebildet werden sollten. Ein wichtiges Argument dafür ist, dass die Aufgaben in der Pflege immer komplexer werden, zum Beispiel bei der Versorgung chronisch Kranker. In vielen anderen Ländern, auch in der Türkei, ist ein Studium längst üblich. – Das sehe ich etwas anders, weil im Studium oft die Praxis zu kurz kommt. Auf der Station brauchen wir vor allem Menschen, die sicher handeln. – Das stimmt, aber ein Studium kann ja auch viele Praxisphasen haben. Könnten wir uns darauf einigen, dass beide Wege wichtig sind und gut miteinander verbunden werden sollten?" }
+];
+
+/* ---------- Konu anlatımları: kısa ve işe yarar ----------
+   rules: [Almanca kalıp, Türkçe açıklama]   ex: [Almanca örnek, Türkçe]   (örnekler sesli dinlenir) */
+MDM.LESSONS = [
+  /* ===== A1 ===== */
+  { lvl: "A1", title: "Artikel: der, die, das", sum: "Almancada her ismin bir artikeli var. Artikel çoğu zaman mantıkla bulunmaz; kelimeyi her zaman artikeliyle birlikte öğren.",
+    rules: [["der Arzt, der Puls", "eril (maskulin)"], ["die Ärztin, die Praxis", "dişil (feminin)"], ["das Rezept, das Fieber", "nötr (neutral)"], ["die Ärzte, die Rezepte", "çoğulda artikel her zaman die"]],
+    ex: [["Der Arzt kommt gleich.", "Doktor birazdan geliyor."], ["Die Praxis ist heute geschlossen.", "Muayenehane bugün kapalı."], ["Das Rezept liegt auf dem Tisch.", "Reçete masanın üstünde."], ["Die Patienten warten schon.", "Hastalar zaten bekliyor."]],
+    tip: "-ung, -heit, -keit ile biten kelimeler hep die: die Untersuchung, die Krankheit. -chen ile bitenler hep das: das Mädchen." },
+  { lvl: "A1", title: "Fiil çekimi: sein, haben ve düzenli fiiller", sum: "Fiilin sonu kişiye göre değişir. sein (olmak) ve haben (sahip olmak) düzensizdir, en çok kullanılan fiillerdir.",
+    rules: [["ich bin / habe / wohne", "ben"], ["du bist / hast / wohnst", "sen"], ["er, sie, es ist / hat / wohnt", "o"], ["wir sind / haben / wohnen", "biz"], ["Sie sind / haben / wohnen", "siz (resmî)"]],
+    ex: [["Ich bin Krankenpflegerin.", "Ben hemşireyim."], ["Haben Sie Schmerzen?", "Ağrınız var mı?"], ["Wir wohnen in Köln.", "Köln'de oturuyoruz."], ["Er arbeitet im Krankenhaus.", "O hastanede çalışıyor."]],
+    tip: "Hastaya ve iş yerinde büyüklere her zaman „Sie“ ile hitap et. „du“ arkadaş ve aile içindir." },
+  { lvl: "A1", title: "Cümle yapısı: fiil ikinci sırada", sum: "Düz cümlede çekimli fiil her zaman ikinci sıradadır. Cümleye zaman veya yer ile başlarsan özne fiilden sonraya geçer.",
+    rules: [["Ich arbeite heute.", "özne + fiil + …"], ["Heute arbeite ich.", "zaman + fiil + özne"], ["Im Krankenhaus arbeite ich.", "yer + fiil + özne"]],
+    ex: [["Ich habe heute Frühdienst.", "Bugün sabah vardiyam var."], ["Heute habe ich Frühdienst.", "Bugün sabah vardiyam var."], ["Morgen kommt der Facharzt.", "Yarın uzman doktor geliyor."], ["Um zehn Uhr beginnt die Visite.", "Vizit saat onda başlıyor."]],
+    tip: "Türkçede fiil sondadır; Almancada ikinci sıraya koymayı unutma. En sık yapılan hata budur." },
+  { lvl: "A1", title: "Soru sormak: W-Fragen ve evet/hayır soruları", sum: "W-sorusunda soru kelimesi başa, fiil ikinci sıraya gelir. Evet/hayır sorusunda fiil en başa gelir.",
+    rules: [["Wie? Was? Wo? Wann? Wer? Warum?", "Nasıl? Ne? Nerede? Ne zaman? Kim? Neden?"], ["Wo tut es weh?", "W-sorusu: soru kelimesi + fiil"], ["Haben Sie Fieber?", "evet/hayır: fiil başta"]],
+    ex: [["Wie heißen Sie?", "Adınız ne?"], ["Wo tut es weh?", "Neresi ağrıyor?"], ["Seit wann haben Sie Husten?", "Ne zamandan beri öksürüğünüz var?"], ["Nehmen Sie Medikamente?", "İlaç kullanıyor musunuz?"]],
+    tip: "„Seit wann …?“ anamnezde en çok sorulan sorudur. Cevap: „Seit drei Tagen.“ (Üç günden beri.)" },
+  { lvl: "A1", title: "Akkusativ: den ve einen", sum: "Fiilin doğrudan etkilediği nesne Akkusativ olur. Sadece eril (der) artikel değişir: der → den, ein → einen.",
+    rules: [["der → den, ein → einen", "eril değişir"], ["die → die, eine → eine", "dişil aynı kalır"], ["das → das, ein → ein", "nötr aynı kalır"]],
+    ex: [["Ich brauche einen Termin.", "Bir randevuya ihtiyacım var."], ["Ich messe jetzt den Blutdruck.", "Şimdi tansiyonu ölçüyorum."], ["Haben Sie eine Überweisung?", "Sevk kâğıdınız var mı?"], ["Nehmen Sie das Medikament nach dem Essen.", "İlacı yemekten sonra alın."]],
+    tip: "haben, brauchen, nehmen, sehen, kaufen fiillerinden sonra Akkusativ gelir. „Es gibt“ de Akkusativ ister: Es gibt einen Aufzug." },
+  { lvl: "A1", title: "Modal fiiller: können, müssen, möchten", sum: "Modal fiil ikinci sırada çekimlenir, asıl fiil yalın hâliyle cümlenin sonuna gider.",
+    rules: [["können", "-ebilmek"], ["müssen", "zorunda olmak"], ["möchten", "istemek (kibar)"], ["Ich muss morgen arbeiten.", "modal fiil 2. sırada, asıl fiil sonda"]],
+    ex: [["Ich kann heute nicht kommen.", "Bugün gelemem."], ["Sie müssen nüchtern bleiben.", "Aç kalmanız gerekiyor."], ["Ich möchte einen Termin machen.", "Randevu almak istiyorum."], ["Können Sie das bitte wiederholen?", "Bunu tekrar edebilir misiniz lütfen?"]],
+    tip: "„Können Sie das bitte wiederholen?“ cümlesini ezberle. Anlamadığında en kibar kurtarıcı budur." },
+
+  /* ===== A2 ===== */
+  { lvl: "A2", title: "Perfekt: geçmiş zaman konuşma dili", sum: "Konuşurken geçmişi çoğunlukla Perfekt ile anlatırız: haben veya sein ikinci sırada, fiilin Partizip II hâli cümlenin sonunda.",
+    rules: [["haben + Partizip II", "çoğu fiil: Ich habe gearbeitet."], ["sein + Partizip II", "hareket ve durum değişimi: Ich bin gefahren."], ["ge-…-t / ge-…-en", "gemacht, geschlafen, genommen"]],
+    ex: [["Ich habe gestern Nachtdienst gehabt.", "Dün gece nöbetim vardı."], ["Der Patient hat gut geschlafen.", "Hasta iyi uyudu."], ["Ich bin mit dem Bus gekommen.", "Otobüsle geldim."], ["Haben Sie heute schon etwas gegessen?", "Bugün bir şey yediniz mi?"]],
+    tip: "gehen, kommen, fahren, fallen, aufstehen ve passieren sein ile kurulur: Was ist passiert? (Ne oldu?)" },
+  { lvl: "A2", title: "Dativ: kime?", sum: "„Kime?“ sorusunun cevabı Dativ olur. Bazı fiiller (helfen, danken, gefallen) ve bazı edatlar (mit, bei, nach, von, zu, aus, seit) hep Dativ ister.",
+    rules: [["der/das → dem, die → der", "tekil"], ["die → den (+n)", "çoğul: den Patienten"], ["mir, dir, ihm, ihr, Ihnen", "bana, sana, ona, ona, size"]],
+    ex: [["Ich helfe dem Patienten beim Waschen.", "Hastaya yıkanırken yardım ediyorum."], ["Ich sage der Ärztin Bescheid.", "Doktora haber veriyorum."], ["Wie geht es Ihnen?", "Nasılsınız?"], ["Mir ist schwindelig.", "Başım dönüyor."]],
+    tip: "„Mir ist schlecht / kalt / schwindelig“ kalıbında Türkçedeki gibi „ben“ değil, „bana“ denir." },
+  { lvl: "A2", title: "Yer edatları: wo? ve wohin?", sum: "in, auf, an, unter, über, neben, vor, hinter, zwischen: „Nerede?“ (wo?) sorusunda Dativ, „Nereye?“ (wohin?) sorusunda Akkusativ alır.",
+    rules: [["Wo? → Dativ", "Das Glas steht auf dem Tisch."], ["Wohin? → Akkusativ", "Ich stelle das Glas auf den Tisch."], ["in dem = im, in das = ins", "kısaltmalar"]],
+    ex: [["Der Patient liegt im Bett.", "Hasta yatakta yatıyor."], ["Bitte legen Sie sich ins Bett.", "Lütfen yatağa uzanın."], ["Die Medikamente sind im Schrank.", "İlaçlar dolapta."], ["Ich bringe Sie in den Untersuchungsraum.", "Sizi muayene odasına götürüyorum."]],
+    tip: "liegen, stehen, sitzen (durum) → Dativ. legen, stellen, setzen (hareket) → Akkusativ." },
+  { lvl: "A2", title: "Yan cümle: weil, dass, wenn", sum: "weil (çünkü), dass (-dığını), wenn (-ise / -dığında) yan cümle kurar. Yan cümlede çekimli fiil en sona gider.",
+    rules: [["…, weil ich krank bin.", "sebep"], ["…, dass der Befund da ist.", "içerik"], ["Wenn Sie Schmerzen haben, …", "koşul veya zaman"]],
+    ex: [["Ich komme heute nicht, weil ich Fieber habe.", "Bugün gelmiyorum çünkü ateşim var."], ["Die Ärztin sagt, dass alles in Ordnung ist.", "Doktor her şeyin yolunda olduğunu söylüyor."], ["Wenn Sie Schmerzen haben, klingeln Sie bitte.", "Ağrınız olursa lütfen zile basın."], ["Ich glaube, dass er schon schläft.", "Sanırım o çoktan uyudu."]],
+    tip: "Yan cümle başa gelirse ana cümle fiille başlar: Wenn Sie Schmerzen haben, klingeln Sie bitte." },
+  { lvl: "A2", title: "Karşılaştırma: Komparativ ve Superlativ", sum: "Karşılaştırmada sıfata -er eklenir ve „als“ kullanılır. En üstün derece için am …-sten.",
+    rules: [["gut – besser – am besten", "düzensiz"], ["viel – mehr – am meisten", "düzensiz"], ["groß – größer – am größten", "kısa sıfatlarda ä, ö, ü"], ["… als …", "-den daha"]],
+    ex: [["Heute geht es mir besser als gestern.", "Bugün dünden daha iyiyim."], ["Der Blutdruck ist höher als normal.", "Tansiyon normalden yüksek."], ["Am liebsten arbeite ich im Frühdienst.", "En çok sabah vardiyasında çalışmayı severim."], ["Die Schmerzen sind jetzt weniger stark.", "Ağrılar şimdi daha hafif."]],
+    tip: "„Es geht mir besser.“ hastanın en sık söylediği cümlelerden biridir: iyileşmeyi anlatır." },
+  { lvl: "A2", title: "Dönüşlü fiiller: sich", sum: "Bazı fiiller „sich“ ile kullanılır; özne eylemi kendine yapar. sich kişiye göre değişir: mich, dich, sich, uns, euch, sich.",
+    rules: [["sich waschen", "yıkanmak"], ["sich hinlegen", "uzanmak"], ["sich fühlen", "kendini hissetmek"], ["sich erinnern an", "hatırlamak"]],
+    ex: [["Wie fühlen Sie sich heute?", "Bugün kendinizi nasıl hissediyorsunuz?"], ["Bitte legen Sie sich hin.", "Lütfen uzanın."], ["Ich wasche mich lieber allein.", "Kendim yıkanmayı tercih ederim."], ["Erinnern Sie sich an den Unfall?", "Kazayı hatırlıyor musunuz?"]],
+    tip: "Hastaya „Wie fühlen Sie sich?“ diye sor; „Wie geht es Ihnen?“ ile aynı anlama gelir ama daha kişiseldir." },
+
+  /* ===== B1 ===== */
+  { lvl: "B1", title: "Präteritum: yazı dilinde geçmiş", sum: "Raporlarda ve haberlerde geçmiş zaman çoğunlukla Präteritum ile yazılır. Konuşmada bile sein, haben ve modal fiiller Präteritum'da kullanılır.",
+    rules: [["war, hatte", "sein, haben"], ["konnte, musste, wollte", "modal fiiller"], ["kam, ging, gab, nahm", "sık kullanılan düzensizler"], ["machte, sagte", "düzenli: -te"]],
+    ex: [["Der Patient war in der Nacht unruhig.", "Hasta gece huzursuzdu."], ["Sie hatte starke Bauchschmerzen.", "Şiddetli karın ağrısı vardı."], ["Ich konnte nicht schlafen.", "Uyuyamadım."], ["Um drei Uhr bekam er ein Schmerzmittel.", "Saat üçte ağrı kesici aldı."]],
+    tip: "Hasta devri ve dokümantasyonda „war, hatte, bekam“ yapıları çok sık geçer. Bunları otomatik kurabilecek kadar çalış." },
+  { lvl: "B1", title: "Passiv: ne yapılıyor?", sum: "Eylemi kimin yaptığı önemli değilse edilgen (Passiv) kullanılır: werden + Partizip II. Klinik dilinde çok yaygındır.",
+    rules: [["Der Blutdruck wird gemessen.", "şimdiki zaman: wird + Partizip II"], ["Der Patient wurde operiert.", "geçmiş: wurde + Partizip II"], ["von + Dativ", "eylemi yapan: vom Arzt"]],
+    ex: [["Der Verband wird jeden Tag gewechselt.", "Pansuman her gün değiştiriliyor."], ["Das Blut wird morgen früh abgenommen.", "Kan yarın sabah alınacak."], ["Der Patient wurde gestern aufgenommen.", "Hasta dün yatırıldı."], ["Die Befunde werden vom Oberarzt besprochen.", "Bulgular başhekim tarafından görüşülüyor."]],
+    tip: "Türkçedeki „-ıl / -ın“ eki gibi düşün: gemessen wird = ölçülüyor." },
+  { lvl: "B1", title: "İlgi cümlesi: der, die, das, den, dem", sum: "Bir ismi açıklamak için ilgi cümlesi kurulur. İlgi zamiri ismin cinsini alır, hâlini yan cümledeki görevi belirler; fiil sona gider.",
+    rules: [["der Patient, der …", "Nominativ"], ["der Patient, den ich …", "Akkusativ"], ["der Patient, dem ich …", "Dativ"], ["die Patienten, die …", "çoğul"]],
+    ex: [["Das ist die Kollegin, die heute Nachtdienst hat.", "Bu, bugün gece nöbeti olan meslektaş."], ["Der Patient, den ich gestern aufgenommen habe, ist schon entlassen.", "Dün yatırdığım hasta taburcu oldu bile."], ["Die Ärztin, der ich Bescheid gesagt habe, kommt gleich.", "Haber verdiğim doktor birazdan geliyor."], ["Das Medikament, das Sie nehmen, hat Nebenwirkungen.", "Kullandığınız ilacın yan etkileri var."]],
+    tip: "İlgi cümlesinin önüne her zaman virgül konur ve çekimli fiil en sondadır." },
+  { lvl: "B1", title: "Kibar rica: Konjunktiv II", sum: "Kibar rica ve öneriler için Konjunktiv II kullanılır: könnten, würden, hätten, wäre. İş hayatında ve hastayla konuşurken çok önemlidir.",
+    rules: [["Könnten Sie …?", "-ebilir miydiniz?"], ["Würden Sie bitte …?", "… eder miydiniz lütfen?"], ["Ich hätte gern …", "… isterdim"], ["Es wäre gut, wenn …", "… olsa iyi olurdu"]],
+    ex: [["Könnten Sie bitte den Arm frei machen?", "Kolunuzu açabilir miydiniz lütfen?"], ["Würden Sie mir kurz helfen?", "Bana kısaca yardım eder miydiniz?"], ["Ich hätte gern einen Termin am Nachmittag.", "Öğleden sonra bir randevu isterdim."], ["Es wäre gut, wenn Sie mehr trinken.", "Daha çok su içseniz iyi olur."]],
+    tip: "„Machen Sie den Arm frei!“ emir gibi duyulur. Aynı şeyi „Könnten Sie …?“ ile söylemek çok daha profesyonel." },
+  { lvl: "B1", title: "zu'lu mastar: um … zu, damit, ohne … zu", sum: "Amaç bildirmek için „um … zu“ (aynı özne) veya „damit“ (farklı özne) kullanılır. Bazı fiillerden sonra da „zu“ + mastar gelir.",
+    rules: [["um … zu + Infinitiv", "… mek için (aynı özne)"], ["damit + yan cümle", "… sın diye (farklı özne)"], ["Es ist wichtig, … zu …", "… önemlidir"], ["vergessen, versuchen, anfangen + zu", "zu isteyen fiiller"]],
+    ex: [["Ich lerne Deutsch, um in Deutschland zu arbeiten.", "Almanya'da çalışmak için Almanca öğreniyorum."], ["Wir lagern den Patienten um, damit er keinen Dekubitus bekommt.", "Bası yarası olmasın diye hastanın pozisyonunu değiştiriyoruz."], ["Vergessen Sie nicht, das Medikament zu nehmen.", "İlacı almayı unutmayın."], ["Es ist wichtig, viel zu trinken.", "Bol su içmek önemli."]],
+    tip: "Ayrılabilen fiillerde zu ortaya girer: aufzustehen, abzunehmen." },
+  { lvl: "B1", title: "Bağlaçlar: deshalb, trotzdem, obwohl", sum: "Sebep-sonuç ve zıtlık bildirmek için. deshalb ve trotzdem'den sonra fiil hemen gelir; obwohl yan cümle kurar ve fiil sona gider.",
+    rules: [["deshalb / deswegen", "bu yüzden (+ fiil)"], ["trotzdem", "yine de (+ fiil)"], ["obwohl", "-e rağmen (fiil sonda)"], ["denn", "çünkü (sıra değişmez)"]],
+    ex: [["Er hat hohes Fieber, deshalb bleibt er im Bett.", "Ateşi yüksek, bu yüzden yatakta kalıyor."], ["Ich war müde, trotzdem habe ich weitergearbeitet.", "Yorgundum, yine de çalışmaya devam ettim."], ["Obwohl sie Schmerzen hat, lächelt sie.", "Ağrısı olmasına rağmen gülümsüyor."], ["Ich nehme den Bus, denn mein Auto ist kaputt.", "Otobüse biniyorum, çünkü arabam bozuk."]],
+    tip: "B1 sınavlarının Sprachbausteine bölümünde bu dört bağlaç neredeyse her zaman sorulur." },
+
+  /* ===== B2 ===== */
+  { lvl: "B2", title: "İsimleştirme (Nominalisierung)", sum: "Resmî ve tıbbi metinlerde fiiller isme dönüştürülür. Cümle kısalır, daha profesyonel olur.",
+    rules: [["messen → die Messung", "-ung"], ["aufnehmen → die Aufnahme", "kök değişimi"], ["untersuchen → die Untersuchung", "-ung"], ["Man misst den Blutdruck. → die Messung des Blutdrucks", "nesne Genitiv olur"]],
+    ex: [["Nach der Untersuchung bekommen Sie das Ergebnis.", "Muayeneden sonra sonucu alırsınız."], ["Die Aufnahme des Patienten erfolgte um acht Uhr.", "Hastanın kabulü saat sekizde yapıldı."], ["Zur Vermeidung von Infektionen tragen wir Handschuhe.", "Enfeksiyonu önlemek için eldiven takıyoruz."], ["Bei Verschlechterung des Zustands bitte sofort melden.", "Durum kötüleşirse lütfen hemen bildirin."]],
+    tip: "Arztbrief ve Pflegebericht yazarken isimleştirme kullanmak seni bir anda B2 düzeyinde gösterir." },
+  { lvl: "B2", title: "Modal fiilli Passiv", sum: "Yapılması gereken veya yapılabilen işleri anlatırken: Modal fiil + Partizip II + werden. Talimat ve protokollerde çok sık geçer.",
+    rules: [["muss … werden", "… edilmesi gerekiyor"], ["kann … werden", "… edilebilir"], ["darf nicht … werden", "… edilmemeli"], ["sollte … werden", "… edilmeli"]],
+    ex: [["Der Blutzucker muss zweimal täglich kontrolliert werden.", "Kan şekeri günde iki kez kontrol edilmeli."], ["Die Infusion kann jetzt abgestellt werden.", "Serum artık kapatılabilir."], ["Das Medikament darf nicht zerkleinert werden.", "İlaç ezilmemeli."], ["Der Patient sollte regelmäßig umgelagert werden.", "Hastanın pozisyonu düzenli olarak değiştirilmeli."]],
+    tip: "Sıra hep aynı: Modal fiil 2. sırada, sonda önce Partizip II sonra „werden“." },
+  { lvl: "B2", title: "Dolaylı anlatım: Konjunktiv I", sum: "Başkasının sözünü tarafsız aktarmak için Konjunktiv I kullanılır. Haberlerde, raporlarda ve anamnez özetlerinde görürsün.",
+    rules: [["er sei", "sein: olduğunu"], ["er habe", "haben: olduğunu (sahip)"], ["er könne, müsse", "modal fiiller"], ["er komme, nehme", "kök + -e"]],
+    ex: [["Der Patient gibt an, er habe seit drei Tagen Fieber.", "Hasta üç gündür ateşi olduğunu belirtiyor."], ["Sie sagt, sie sei gestern gestürzt.", "Dün düştüğünü söylüyor."], ["Er berichtet, er könne nicht gut schlafen.", "İyi uyuyamadığını anlatıyor."], ["Laut Angehörigen nehme sie keine Medikamente.", "Yakınlarına göre hiç ilaç kullanmıyor."]],
+    tip: "Konuşmada çoğu zaman „dass“ + normal fiil de kullanılır. Yazılı raporlarda ise Konjunktiv I beklenir." },
+  { lvl: "B2", title: "Sıfat-fiil: das verordnete Medikament", sum: "Partizip I (-end) ve Partizip II sıfat gibi isimden önce kullanılabilir. Uzun bir ilgi cümlesinin yerine geçer.",
+    rules: [["der schlafende Patient", "Partizip I: uyuyan (şu an)"], ["das verordnete Medikament", "Partizip II: verilen, yazılan"], ["die seit Jahren bestehende Erkrankung", "genişletilmiş sıfat-fiil"]],
+    ex: [["Bitte geben Sie das verordnete Medikament um acht Uhr.", "Lütfen reçete edilen ilacı saat sekizde verin."], ["Die behandelnde Ärztin ist heute nicht im Haus.", "Tedavi eden doktor bugün hastanede değil."], ["Der frisch operierte Patient braucht Ruhe.", "Yeni ameliyat olmuş hastanın dinlenmesi gerekiyor."], ["Die zunehmenden Schmerzen sind ein Warnzeichen.", "Artan ağrılar bir uyarı işaretidir."]],
+    tip: "„die behandelnde Ärztin“ ve „der diensthabende Arzt“ (nöbetçi doktor) kalıplarını ezberle." },
+  { lvl: "B2", title: "İsim-fiil kalıpları", sum: "B2'de bir fiilin yerine isim + fiil kalıbı kullanılır. Anlam aynıdır ama dil daha resmîdir. Kalıp olarak öğren.",
+    rules: [["in Anspruch nehmen", "yararlanmak (nutzen)"], ["zur Verfügung stellen", "sağlamak (geben)"], ["eine Entscheidung treffen", "karar vermek (entscheiden)"], ["in Frage kommen", "söz konusu olmak"]],
+    ex: [["Viele Patienten nehmen die Videosprechstunde in Anspruch.", "Birçok hasta video muayeneden yararlanıyor."], ["Die Klinik stellt Ihnen ein Einzelzimmer zur Verfügung.", "Klinik size tek kişilik oda sağlıyor."], ["Wir müssen heute noch eine Entscheidung treffen.", "Bugün bir karar vermemiz gerekiyor."], ["Eine Operation kommt im Moment nicht in Frage.", "Şu an ameliyat söz konusu değil."]],
+    tip: "B2 Sprachbausteine bölümünde boşluk genellikle edatta veya fiildedir: zur Verfügung stellen, in Anspruch nehmen." },
+  { lvl: "B2", title: "İki parçalı bağlaçlar", sum: "İki bilgiyi bağlamak için: sowohl … als auch, weder … noch, nicht nur … sondern auch, je … desto, entweder … oder.",
+    rules: [["sowohl … als auch", "hem … hem de"], ["weder … noch", "ne … ne de"], ["nicht nur … sondern auch", "sadece … değil, … de"], ["je … desto", "ne kadar … o kadar"], ["entweder … oder", "ya … ya da"]],
+    ex: [["Sowohl die Ärzte als auch die Pflegekräfte arbeiten im Schichtdienst.", "Hem doktorlar hem de bakım personeli vardiyalı çalışıyor."], ["Der Patient hat weder Fieber noch Schmerzen.", "Hastanın ne ateşi ne de ağrısı var."], ["Je früher die Diagnose, desto besser die Prognose.", "Tanı ne kadar erken olursa seyir o kadar iyi olur."], ["Entweder wir operieren heute oder morgen früh.", "Ya bugün ya da yarın sabah ameliyat ediyoruz."]],
+    tip: "„je … desto“ cümlesinde je kısmı yan cümledir (fiil sonda), desto kısmında fiil hemen gelir: Je mehr du übst, desto sicherer wirst du." }
 ];

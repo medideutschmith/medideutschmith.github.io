@@ -17,22 +17,33 @@
     $$(".chip", box).forEach(function (b) { b.onclick = function () { $$(".chip", box).forEach(function (x) { x.setAttribute("aria-pressed", x === b); }); onPick(b.dataset.k); }; });
   }
 
-  /* ---- speech: the browser's German voice ---- */
-  var synth = window.speechSynthesis, deVoice = null;
-  function pickVoice() {
-    if (!synth) return;
-    var v = synth.getVoices().filter(function (x) { return /^de(-|_)/i.test(x.lang); });
-    deVoice = v.filter(function (x) { return /de-DE/i.test(x.lang); })[0] || v[0] || null;
+  /* ---- audio: recorded mp3 files (ElevenLabs), listed in audio/index.json. No robot voice. ---- */
+  function hk(t) { var h = 0x811c9dc5; for (var i = 0; i < t.length; i++) { h ^= t.charCodeAt(i); h = Math.imul(h, 16777619) >>> 0; } return ("0000000" + h.toString(16)).slice(-8); }
+  var HAVE = {}, player = new Audio(), playing = null;
+  player.preload = "none";
+  function stop() { player.pause(); if (playing) { playing.classList.remove("is-playing"); playing = null; } }
+  player.onended = stop;
+  function play(btn) {
+    if (playing === btn) { stop(); return; }
+    stop();
+    player.src = "audio/" + hk(btn.dataset.a) + ".mp3";
+    player.playbackRate = +(btn.dataset.rate || 1);
+    player.play().then(function () { playing = btn; btn.classList.add("is-playing"); }).catch(function () {});
   }
-  if (synth) { pickVoice(); synth.onvoiceschanged = pickVoice; }
-  function say(text, rate) {
-    if (!synth) { alert("Tarayıcın sesli okumayı desteklemiyor. Metni göster düğmesini kullan."); return; }
-    synth.cancel();
-    var u = new SpeechSynthesisUtterance(text.replace(/ – /g, ". "));
-    u.lang = "de-DE"; u.rate = rate || 0.92; if (deVoice) u.voice = deVoice;
-    synth.speak(u);
+  function markAudio(root) {
+    $$("[data-a]", root).forEach(function (b) { b.hidden = !HAVE[hk(b.dataset.a)]; });
+    $$("[data-noaudio]", root).forEach(function (n) { n.hidden = !!HAVE[hk(n.dataset.noaudio)]; });
   }
-  function stop() { if (synth) synth.cancel(); }
+  document.addEventListener("click", function (ev) {
+    var t = ev.target.closest ? ev.target : ev.target.parentNode;
+    var b = t.closest("[data-a]"); if (b) play(b); else if (t.closest("[data-stop]")) stop();
+  });
+  fetch("audio/index.json", { cache: "no-cache" }).then(function (r) { return r.ok ? r.json() : []; })
+    .then(function (l) { l.forEach(function (k) { HAVE[k] = 1; }); markAudio(document); }).catch(function () { markAudio(document); });
+  var PLAY = '<svg width="14" height="14" viewBox="0 0 18 18" aria-hidden="true"><path d="M4.5 2.6v12.8c0 .8.9 1.3 1.6.9l10.3-6.4c.6-.4.6-1.3 0-1.7L6.1 1.7c-.7-.4-1.6.1-1.6.9Z" fill="currentColor"/></svg>';
+  function abtn(text, label, cls, rate) {
+    return '<button class="' + (cls || "mini") + ' play" type="button" data-a="' + esc(text) + '"' + (rate ? ' data-rate="' + rate + '"' : "") + ' aria-label="' + esc(label) + '" hidden>' + PLAY + "<span>" + esc(label) + "</span></button>";
+  }
 
   /* ================= SINAV ================= */
   var SK = { lesen: ["Okuma", "Lesen"], hoeren: ["Dinleme", "Hören"], schreiben: ["Yazma", "Schreiben"], sprechen: ["Konuşma", "Sprechen"] };
@@ -73,7 +84,7 @@
     if (e.skill === "lesen") {
       h += '<div class="ex-text" lang="de">' + esc(e.text) + "</div>" + qBlock(e);
     } else if (e.skill === "hoeren") {
-      h += '<div class="tts"><button class="btn btn--primary" type="button" data-say="1">Dinle</button><button class="btn btn--secondary" type="button" data-say="0.75">Yavaş dinle</button><button class="mini" type="button" data-stop>Durdur</button><span class="note">Önce soruları oku, sonra dinle. İstediğin kadar tekrar edebilirsin.</span></div>' +
+      h += '<div class="tts">' + abtn(e.text, "Dinle", "btn btn--primary") + abtn(e.text, "Yavaş dinle", "btn btn--secondary", 0.8) + '<span class="note">Önce soruları oku, sonra dinle. İstediğin kadar tekrar edebilirsin.</span><span class="note" data-noaudio="' + esc(e.text) + '">Bu metnin sesi hazırlanıyor. Şimdilik metni okuyarak çalış.</span></div>' +
         qBlock(e) + '<details class="model"><summary>Metni göster</summary><p lang="de">' + esc(e.text) + "</p></details>";
     } else if (e.skill === "schreiben") {
       h += '<div class="ex-task" lang="de">' + esc(e.task) + '</div><div><p class="t-label" style="color:var(--muted)">İpuçları</p><ul class="tips">' + e.tips.map(function (t) { return "<li>" + esc(t) + "</li>"; }).join("") + "</ul></div>" +
@@ -81,13 +92,11 @@
     } else {
       h += '<div class="ex-task" lang="de">' + esc(e.task) + '</div><div><p class="t-label" style="color:var(--muted)">İşine yarayacak kalıplar</p><ul class="phrases">' +
         e.phrases.map(function (p) { return '<li><span lang="de">' + esc(p[0]) + "</span><span>" + esc(p[1]) + "</span></li>"; }).join("") + "</ul></div>" +
-        '<details class="model"><summary>Örnek konuşmayı göster</summary><p lang="de">' + esc(e.model) + '</p><div class="tts" style="margin-top:12px"><button class="mini" type="button" data-say-model>Örneği dinle</button><button class="mini" type="button" data-stop>Durdur</button></div></details>';
+        '<details class="model"><summary>Örnek konuşmayı göster</summary><p lang="de">' + esc(e.model) + '</p><div class="tts" style="margin-top:12px">' + abtn(e.model, "Örneği dinle") + "</div></details>";
     }
     var p = $("#ex-panel");
     p.innerHTML = '<article class="ex-panel" aria-label="' + esc(e.title) + '">' + h + "</article>";
-    $$("[data-say]", p).forEach(function (b) { b.onclick = function () { say(e.text, +b.dataset.say); }; });
-    $$("[data-stop]", p).forEach(function (b) { b.onclick = stop; });
-    var sm = $("[data-say-model]", p); if (sm) sm.onclick = function () { say(e.model); };
+    markAudio(p);
     if (e.q) {
       var right = 0, answered = 0;
       $$(".q-item", p).forEach(function (item) {
@@ -107,12 +116,34 @@
     }
     if (scroll) p.firstChild.scrollIntoView({ behavior: matchMedia("(prefers-reduced-motion: reduce)").matches ? "auto" : "smooth", block: "start" });
   }
-  function renderOfficial() {
-    $("#off-h").textContent = "Resmî örnek sınavlar · " + lvl;
-    $("#off-list").innerHTML = (M.OFFICIAL[lvl] || []).map(function (r) {
-      return '<a class="res" href="' + r.url + '" target="_blank" rel="noopener"><span><strong>' + esc(r.name) + "</strong><small>" + esc(r.org) + '</small></span><span class="kind">' + esc(r.kind) + " ↗</span></a>";
-    }).join("");
+  function pdfRow(r) {
+    return '<a class="res" href="' + r.url + '" target="_blank" rel="noopener"><span><strong>' + esc(r.name) + "</strong><small>" + esc(r.org) + " · " + esc(r.what) + '</small></span><span class="kind">PDF' + (r.size ? " · " + esc(r.size) : "") + " ↗</span></a>";
   }
+  function renderOfficial() {
+    $("#off-h").textContent = "Ücretsiz resmî örnek sınavlar · " + lvl;
+    $("#off-list").innerHTML = M.PDFS.filter(function (r) { return r.lvl === lvl; }).map(pdfRow).join("");
+  }
+
+  /* ================= ÜCRETSİZ PDF ================= */
+  var PG = [["A1", "A1 · Başlangıç"], ["A2", "A2 · Temel"], ["B1", "B1 · Orta"], ["B2", "B2 · İleri orta"], ["saglik", "Sağlık meslekleri · Pflege ve Medizin"]];
+  $("#pdf-groups").innerHTML = PG.map(function (g) {
+    var l = M.PDFS.filter(function (r) { return r.lvl === g[0]; });
+    return '<section class="pdf-group" aria-labelledby="pg-' + g[0] + '"><h2 id="pg-' + g[0] + '">' + esc(g[1]) + "<small>" + l.length + ' PDF</small></h2><div class="res-list">' + l.map(pdfRow).join("") + "</div></section>";
+  }).join("");
+
+  /* ================= KONU ANLATIMI ================= */
+  var lsLvl = store.get("lvl", "A1");
+  function renderLessons() {
+    var list = M.LESSONS.filter(function (l) { return l.lvl === lsLvl; });
+    $("#ls-list").innerHTML = list.map(function (l, n) {
+      return '<details class="lesson"' + (n === 0 ? " open" : "") + '><summary><span class="num">' + (n + 1) + "</span><span><b>" + esc(l.title) + "</b><small>" + esc(l.sum) + "</small></span></summary>" +
+        '<div class="lesson-body"><div><p class="t-label">Kural</p><ul class="phrases">' + l.rules.map(function (r) { return '<li><span lang="de">' + esc(r[0]) + "</span><span>" + esc(r[1]) + "</span></li>"; }).join("") + "</ul></div>" +
+        '<div><p class="t-label">Örnekler</p><ul class="exlist">' + l.ex.map(function (e) { return "<li>" + abtn(e[0], "Dinle", "playdot") + '<span><b lang="de">' + esc(e[0]) + "</b><small>" + esc(e[1]) + "</small></span></li>"; }).join("") + "</ul></div>" +
+        '<p class="dikkat"><b>Dikkat:</b> ' + esc(l.tip) + "</p></div></details>";
+    }).join("");
+    markAudio($("#ls-list"));
+  }
+  chips($("#ls-chips"), ["A1", "A2", "B1", "B2"].map(function (l) { return [l, l, M.LESSONS.filter(function (x) { return x.lvl === l; }).length + " konu"]; }), lsLvl, function (k) { lsLvl = k; renderLessons(); });
 
   /* ================= DEYİMLER ================= */
   var learned = store.get("learned", []);
@@ -126,7 +157,7 @@
         b.setAttribute("aria-pressed", i === -1); b.textContent = i === -1 ? "Öğrendim ✓" : "Öğrendim";
       };
     });
-    $$("[data-speak]", box).forEach(function (b) { b.onclick = function () { say(b.dataset.speak); }; });
+    markAudio(box);
   }
   var CAT = { gunluk: "Günlük", is: "İş hayatı", saglik: "Sağlık" }, cat = "hepsi";
   function renderDict() {
@@ -134,7 +165,7 @@
     var list = M.IDIOMS.filter(function (i) { return (cat === "hepsi" || i.cat === cat) && (!q || norm(i.de + " " + i.tr + " " + i.ex).indexOf(q) > -1); });
     $("#d-count").textContent = list.length + " deyim";
     $("#d-list").innerHTML = list.length ? list.map(function (i) {
-      return '<article class="icard"><span class="tag' + (i.cat === "saglik" ? "" : " tag--navy") + '" style="justify-self:start">' + CAT[i.cat] + '</span><p class="de" lang="de">' + esc(i.de) + '</p><p class="tr">' + esc(i.tr) + '</p><p class="note">' + esc(i.note) + '</p><p class="ex" lang="de">' + esc(i.ex) + '</p><div class="row"><button class="mini" type="button" data-speak="' + esc(i.de + " " + i.ex) + '">Dinle</button>' + learnBtn(i.de) + "</div></article>";
+      return '<article class="icard"><span class="tag' + (i.cat === "saglik" ? "" : " tag--navy") + '" style="justify-self:start">' + CAT[i.cat] + '</span><p class="de" lang="de">' + esc(i.de) + '</p><p class="tr">' + esc(i.tr) + '</p><p class="note">' + esc(i.note) + '</p><p class="ex" lang="de">' + esc(i.ex) + '</p><div class="row">' + abtn(i.de + " " + i.ex, "Dinle") + learnBtn(i.de) + "</div></article>";
     }).join("") : '<p class="empty">Bu aramayla eşleşen deyim yok.</p>';
     bindCards($("#d-list"));
   }
@@ -151,7 +182,7 @@
     $("#p-count").textContent = list.length + " terim";
     $("#p-list").innerHTML = list.length ? list.map(function (p) {
       var art = p.art === "pl" ? "die" : p.art;
-      return '<article class="icard"><span class="tag tag--navy" style="justify-self:start">' + AREA[p.area] + '</span><p class="de" lang="de"><span class="art art--' + p.art + '">' + art + "</span> " + esc(p.w) + (p.art === "pl" ? ' <small style="color:var(--muted);font-weight:400">(çoğul)</small>' : "") + '</p><p class="tr">' + esc(p.tr) + '</p><p class="ex" lang="de">' + esc(p.ex) + '</p><div class="row"><button class="mini" type="button" data-speak="' + esc(art + " " + p.w + ". " + p.ex) + '">Dinle</button>' + learnBtn(p.w) + "</div></article>";
+      return '<article class="icard"><span class="tag tag--navy" style="justify-self:start">' + AREA[p.area] + '</span><p class="de" lang="de"><span class="art art--' + p.art + '">' + art + "</span> " + esc(p.w) + (p.art === "pl" ? ' <small style="color:var(--muted);font-weight:400">(çoğul)</small>' : "") + '</p><p class="tr">' + esc(p.tr) + '</p><p class="ex" lang="de">' + esc(p.ex) + '</p><div class="row">' + abtn(art + " " + p.w + ". " + p.ex, "Dinle") + learnBtn(p.w) + "</div></article>";
     }).join("") : '<p class="empty">Bu aramayla eşleşen terim yok.</p>';
     bindCards($("#p-list"));
   }
@@ -184,11 +215,11 @@
     var w = "";
     for (var i = 0; i > -7; i--) w += '<button type="button" data-off="' + i + '" aria-current="' + (i === dOff) + '"><span lang="de">' + esc(idiomFor(i).de) + "</span><small>" + (i === 0 ? "Bugün" : fmt(dateFor(i), { day: "numeric", month: "short" })) + "</small></button>";
     $("#dd-week").innerHTML = w;
+    $("#dd-say").dataset.a = it.de + " " + it.ex; markAudio($("#dd-say").parentNode);
     $$("#dd-week button").forEach(function (b) { b.onclick = function () { dOff = +b.dataset.off; renderDaily(); }; });
   }
   $("#dd-prev").onclick = function () { dOff--; renderDaily(); };
   $("#dd-next").onclick = function () { if (dOff < 0) { dOff++; renderDaily(); } };
-  $("#dd-say").onclick = function () { var it = idiomFor(dOff); say(it.de + " " + it.ex); };
 
   /* ================= VİDEOLAR ================= */
   var VIDEOS = null, cur = null;
@@ -271,9 +302,11 @@
   chips($("#set-chips"), [["karisik", "Karışık"], ["deyim", "Deyimler"], ["pflege", "Sağlık terimleri"], ["artikel", "Artikel"]], set, function (k) { set = k; start(); });
 
   /* ================= ROUTER ================= */
-  var ROUTES = { sinav: "Sınav hazırlığı", deyimler: "Deyim sözlüğü", saglik: "Sağlık terimleri", paylasimlar: "Paylaşımlar", gunluk: "Günün deyimi", videolar: "Ders videoları", test: "Kelime testi" };
+  var ROUTES = { sinav: "Sınav hazırlığı", konular: "Konu anlatımı", pdf: "Ücretsiz PDF'ler", deyimler: "Deyim sözlüğü", saglik: "Sağlık terimleri", paylasimlar: "Paylaşımlar", gunluk: "Günün deyimi", videolar: "Ders videoları", test: "Kelime testi" };
   var LEDE = {
-    sinav: "A1'den B2'ye okuma, dinleme, yazma ve konuşma alıştırmaları. Her sorunun altında Türkçe açıklama; dinleme metinleri tarayıcının Almanca sesiyle okunur.",
+    sinav: "A1'den B2'ye okuma, dinleme, yazma ve konuşma alıştırmaları. Her sorunun altında Türkçe açıklama; dinleme metinlerini gerçek sesle dinleyebilirsin.",
+    konular: "A1'den B2'ye en önemli dilbilgisi konuları. Kısa Türkçe açıklama, kural tablosu ve sesli dinleyebileceğin örnek cümleler.",
+    pdf: "Goethe-Institut, telc ve ÖSD'nin ücretsiz yayımladığı örnek sınavlar. Her link kurumun kendi PDF dosyasını açar.",
     deyimler: "Günlük hayattan, iş hayatından ve sağlık alanından deyimler. Anlamı, kullanım notu ve örnek cümlesiyle.",
     saglik: "Medizin, Pflege ve klinik düzeninden terimler, artikelleri ve örnek cümleleriyle. Artikeller renkli: der mavi, die kırmızı, das yeşil.",
     paylasimlar: "Instagram'da paylaştığımız kartlar, cümleleri ve ipuçlarıyla bir arada.",
@@ -299,6 +332,6 @@
   }
   window.addEventListener("hashchange", function () { route(false); });
 
-  renderExamChips(); renderExam(); renderOfficial(); renderDict(); renderPf(); renderDaily(); start();
+  renderExamChips(); renderExam(); renderOfficial(); renderLessons(); renderDict(); renderPf(); renderDaily(); start();
   route(true);
 })();
