@@ -3,9 +3,9 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<meta name="description" content="Almanya'da hayatın ve mesain için gerçek Almanca: günün deyimi, Pflege kelimeleri, kelime testi ve ücretsiz PDF. Türkçe açıklamalı.">
+<meta name="description" content="Günlük Almanca ve sağlık Almancası (Medizin &amp; Pflege): günün deyimi, tıbbi terimler, ders videoları, kelime testi ve ücretsiz PDF. Türkçe açıklamalı.">
 <meta property="og:title" content="Medideutschmit · Deutsch für deinen Alltag">
-<meta property="og:description" content="Günün deyimi, Pflege Almancası, kelime testi ve ücretsiz PDF. Türkçe açıklamalı.">
+<meta property="og:description" content="Günlük Almanca ve sağlık Almancası: deyimler, tıbbi terimler, ders videoları ve ücretsiz PDF. Türkçe açıklamalı.">
 <meta property="og:image" content="pdf-kapak.jpg">
 <meta name="theme-color" content="#F8F6F1">
 <link rel="icon" type="image/png" href="logo-sm.png">
@@ -313,6 +313,26 @@ footer a { color: var(--navy); font-weight: 600; cursor: pointer; }
 .toast.show { opacity: 1; transform: translate(-50%, 0); }
 @media (max-width: 880px) { .toast { bottom: calc(var(--nav-h) + 24px + env(safe-area-inset-bottom, 0px)); } }
 
+.pillars { display: grid; grid-template-columns: 1fr 1fr; gap: 1.2rem; }
+.pillar { display: flex; flex-direction: column; gap: .8rem; padding: clamp(1.4rem, 3.5vw, 2.2rem); border-radius: var(--r-lg); background: var(--card); border: 2px solid #fff; box-shadow: var(--clay); text-decoration: none; color: inherit; cursor: pointer; min-width: 0; transition: transform var(--t) var(--ease-out), box-shadow var(--t) var(--ease-out); }
+.pillar:hover { transform: translateY(-4px); box-shadow: var(--clay-hi); }
+.pillar.alt { background: var(--navy); border-color: var(--navy); color: #fff; }
+.pillar h3 { font-family: var(--font-display); font-weight: 400; font-size: clamp(1.5rem, 2.8vw, 1.9rem); }
+.pillar h3 small { display: block; font-family: var(--font-body); font-size: .85rem; font-weight: 600; color: var(--teal); margin-top: .3rem; letter-spacing: .02em; }
+.pillar.alt h3 { color: #fff; }
+.pillar.alt h3 small { color: #8FD8CF; }
+.pillar p { color: var(--muted); }
+.pillar.alt p { color: #CBD6E6; }
+.pillar ul { list-style: none; margin: 0; padding: 0; display: grid; gap: .45rem; }
+.pillar li { position: relative; padding-left: 1.4rem; font-size: .93rem; }
+.pillar li::before { content: ""; position: absolute; left: 0; top: .55em; width: .6rem; height: .6rem; border-radius: 50%; background: var(--teal); }
+.pillar.alt li::before { background: var(--sun); }
+.pillar-ico { width: 48px; height: 48px; border-radius: 15px; display: grid; place-items: center; background: var(--teal-soft); color: var(--teal); }
+.pillar.alt .pillar-ico { background: rgba(255,255,255,.12); color: var(--sun); }
+.pillar .go { margin-top: auto; padding-top: .4rem; display: inline-flex; align-items: center; gap: .35rem; font-size: .9rem; font-weight: 600; color: var(--teal); }
+.pillar.alt .go { color: var(--sun); }
+@media (max-width: 760px) { .pillars { grid-template-columns: 1fr; } }
+
 /* ===== VIDEOLAR ===== */
 .player-wrap { display: grid; grid-template-columns: minmax(0, 1.55fr) minmax(0, 1fr); gap: clamp(1.2rem, 3vw, 2rem); align-items: start; margin-bottom: 2.4rem; }
 .player { position: relative; width: 100%; max-width: 100%; aspect-ratio: 16 / 9; border-radius: var(--r-lg); overflow: hidden; background: var(--navy); box-shadow: var(--clay-hi); }
@@ -419,7 +439,7 @@ footer a { color: var(--navy); font-weight: 600; cursor: pointer; }
       <a href="#ana" data-route="ana"><svg class="icon" aria-hidden="true"><use href="#i-home"/></svg>Ana sayfa</a>
       <a href="#gunluk" data-route="gunluk"><svg class="icon" aria-hidden="true"><use href="#i-sun"/></svg>Günlük</a>
       <a href="#deyimler" data-route="deyimler"><svg class="icon" aria-hidden="true"><use href="#i-book"/></svg>Deyimler</a>
-      <a href="#pflege" data-route="pflege"><svg class="icon" aria-hidden="true"><use href="#i-steth"/></svg>Pflege</a>
+      <a href="#saglik" data-route="saglik"><svg class="icon" aria-hidden="true"><use href="#i-steth"/></svg>Sağlık</a>
       <a href="#videolar" data-route="videolar"><svg class="icon" aria-hidden="true"><use href="#i-video"/></svg>Videolar</a>
       <a href="#test" data-route="test"><svg class="icon" aria-hidden="true"><use href="#i-target"/></svg>Test</a>
       <a href="#pdf" data-route="pdf"><svg class="icon" aria-hidden="true"><use href="#i-gift"/></svg>PDF</a>
@@ -440,8 +460,8 @@ footer a { color: var(--navy); font-weight: 600; cursor: pointer; }
     <div class="wrap">
       <div class="hero-copy">
         <span class="crumb"><svg class="icon" aria-hidden="true" style="width:16px;height:16px"><use href="#i-spark"/></svg>Deutsch für deinen Alltag</span>
-        <h1 id="h-ana">Almanya'da hayatın ve mesain için <em>gerçek Almanca</em></h1>
-        <p class="lede">Kursta öğrenmediğin ama herkesin kullandığı deyimler, serviste her gün duyacağın Pflege kelimeleri ve öğrendiklerini sınayan kısa testler. Hepsi Türkçe açıklamalı, hepsi ücretsiz.</p>
+        <h1 id="h-ana">Günlük hayat ve sağlık alanı için <em>gerçek Almanca</em></h1>
+        <p class="lede">Almanya'da yaşayan, sağlık alanında çalışan ya da buna hazırlanan herkes için: hekimler, hemşireler, ebeler, fizyoterapistler, sağlık teknisyenleri ve öğrenciler. Günlük konuşma dilini ve klinikte kullanılan Almancayı Türkçe açıklamalarla öğretiyoruz.</p>
         <div class="hero-actions">
           <a class="btn btn-navy" href="#gunluk">Bugünün deyimini gör<svg class="icon" aria-hidden="true"><use href="#i-arrow"/></svg></a>
           <a class="btn btn-soft" href="#test"><svg class="icon" aria-hidden="true"><use href="#i-target"/></svg>Kendini test et</a>
@@ -459,7 +479,29 @@ footer a { color: var(--navy); font-weight: 600; cursor: pointer; }
     <div class="stats" id="stats" aria-label="İçerik sayıları"></div>
   </div>
 
-  <section class="section" aria-labelledby="h-start">
+  <section class="section" aria-labelledby="h-what">
+    <div class="wrap">
+      <div class="sec-head"><div><h2 id="h-what">İki alanda Almanca</h2><p>Günlük hayatta rahat konuşmak ve işte güvenle iletişim kurmak için.</p></div></div>
+      <div class="pillars">
+        <a class="pillar" href="#deyimler">
+          <span class="pillar-ico"><svg class="icon" aria-hidden="true"><use href="#i-book"/></svg></span>
+          <h3>Günlük Almanca</h3>
+          <p>Kursta öğretilmeyen ama Almanların her gün kullandığı deyimler, konuşma dili ve doğal kalıplar.</p>
+          <ul><li>Redewendungen ve deyimler</li><li>Umgangssprache: konuşma dilindeki fiiller</li><li>Okuma ve dinleme çalışmaları</li></ul>
+          <span class="go">Deyim sözlüğü<svg class="icon" aria-hidden="true"><use href="#i-arrow"/></svg></span>
+        </a>
+        <a class="pillar alt" href="#saglik">
+          <span class="pillar-ico"><svg class="icon" aria-hidden="true"><use href="#i-steth"/></svg></span>
+          <h3>Sağlık Almancası <small>Medizin &amp; Pflege</small></h3>
+          <p>Hekimlik, hemşirelik ve diğer sağlık meslekleri için klinik iletişim ve tıbbi terimler.</p>
+          <ul><li>Anamnez, muayene ve hasta görüşmesi</li><li>Hasta devri (Übergabe) ve dokümantasyon</li><li>Klinik ve muayenehane terimleri</li></ul>
+          <span class="go">Sağlık terimleri<svg class="icon" aria-hidden="true"><use href="#i-arrow"/></svg></span>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" style="padding-top:0" aria-labelledby="h-start">
     <div class="wrap">
       <div class="sec-head"><div><h2 id="h-start">Nereden başlamak istersin?</h2><p>Her bölüm kendi sekmesinde. İlerlemen bu tarayıcıda kayıtlı kalır.</p></div></div>
       <div class="bento">
@@ -475,15 +517,15 @@ footer a { color: var(--navy); font-weight: 600; cursor: pointer; }
           <div class="mini-list" id="mini-dict"></div>
           <span class="go">Tüm deyimler<svg class="icon" aria-hidden="true"><use href="#i-arrow"/></svg></span>
         </a>
-        <a class="tile t-pflege" href="#pflege">
-          <div class="tile-head"><span class="badge-ico"><svg class="icon" aria-hidden="true"><use href="#i-steth"/></svg></span><h3>Pflege Almancası</h3></div>
-          <p>Servis kelimeleri artikeliyle. Artikelleri gizleyip kendini dene.</p>
+        <a class="tile t-pflege" href="#saglik">
+          <div class="tile-head"><span class="badge-ico"><svg class="icon" aria-hidden="true"><use href="#i-steth"/></svg></span><h3>Sağlık Almancası</h3></div>
+          <p>Medizin, Pflege ve klinik terimleri artikeliyle. Artikelleri gizleyip kendini dene.</p>
           <div class="art-row" id="mini-pf"></div>
           <span class="go">Kelimelere git<svg class="icon" aria-hidden="true"><use href="#i-arrow"/></svg></span>
         </a>
         <a class="tile t-test" href="#test">
           <div class="tile-head"><span class="badge-ico"><svg class="icon" aria-hidden="true"><use href="#i-target"/></svg></span><h3>Kelime testi</h3></div>
-          <p>10 soru: deyim anlamı, Pflege kelimesi ya da der/die/das.</p>
+          <p>10 soru: deyim anlamı, sağlık terimi ya da der/die/das.</p>
           <span class="best" id="home-best"></span>
           <span class="go">Teste başla<svg class="icon" aria-hidden="true"><use href="#i-arrow"/></svg></span>
         </a>
@@ -513,7 +555,7 @@ footer a { color: var(--navy); font-weight: 600; cursor: pointer; }
       <div class="yt-band">
         <div>
           <h2 id="h-yt">YouTube'da izle</h2>
-          <p>Klinikte konuşulan Almanca, Pflegeprozess, hastane malzemeleri ve okuma çalışmaları. Videoları sitenin içinde izleyebilirsin.</p>
+          <p>Günlük konuşma dili, klinikte konuşulan Almanca, hasta devri, hastane malzemeleri ve okuma çalışmaları. Videoları sitenin içinde izleyebilirsin.</p>
           <div class="hero-actions">
             <a class="btn btn-navy" href="#videolar"><svg class="icon" aria-hidden="true"><use href="#i-video"/></svg>Tüm videolar</a>
             <a class="btn btn-yt" href="https://www.youtube.com/@Medideutschmith?sub_confirmation=1" target="_blank" rel="noopener">Abone ol</a>
@@ -529,8 +571,8 @@ footer a { color: var(--navy); font-weight: 600; cursor: pointer; }
       <div class="ig-band">
         <div>
           <h2>Her gün yenisi Instagram'da</h2>
-          <p>Sabah bir deyim kartı, öğlen mesai Almancası. Kaydet, tekrar et, arkadaşına gönder.</p>
-          <div class="times"><span><svg class="icon" aria-hidden="true" style="width:16px;height:16px"><use href="#i-clock"/></svg>08:30 Deyim</span><span><svg class="icon" aria-hidden="true" style="width:16px;height:16px"><use href="#i-clock"/></svg>12:30 Pflege</span></div>
+          <p>Sabah günlük hayattan bir deyim, öğlen sağlık Almancası. Kaydet, tekrar et, arkadaşına gönder.</p>
+          <div class="times"><span><svg class="icon" aria-hidden="true" style="width:16px;height:16px"><use href="#i-clock"/></svg>08:30 Deyim</span><span><svg class="icon" aria-hidden="true" style="width:16px;height:16px"><use href="#i-clock"/></svg>12:30 Sağlık Almancası</span></div>
         </div>
         <a class="btn" href="https://www.instagram.com/medideutschmith/" target="_blank" rel="noopener"><svg class="icon" aria-hidden="true"><use href="#i-insta"/></svg>@medideutschmith</a>
       </div>
@@ -628,7 +670,7 @@ footer a { color: var(--navy); font-weight: 600; cursor: pointer; }
       <div class="chips" role="group" aria-label="Filtre">
         <button class="chip" type="button" data-dcat="hepsi" aria-pressed="true">Hepsi</button>
         <button class="chip" type="button" data-dcat="gunluk" aria-pressed="false">Günlük hayat</button>
-        <button class="chip" type="button" data-dcat="is" aria-pressed="false">Mesaide</button>
+        <button class="chip" type="button" data-dcat="is" aria-pressed="false">İş hayatı</button>
         <button class="chip" type="button" data-dcat="yeni" aria-pressed="false">Öğrenmediklerim</button>
       </div>
       <span class="count" id="dcount" role="status"></span>
@@ -638,21 +680,21 @@ footer a { color: var(--navy); font-weight: 600; cursor: pointer; }
 </div>
 
 <!-- ===== PFLEGE ===== -->
-<div class="view" data-view="pflege" hidden>
+<div class="view" data-view="saglik" hidden>
   <div class="wrap">
     <div class="page-head">
-      <span class="crumb"><svg class="icon" aria-hidden="true" style="width:16px;height:16px"><use href="#i-steth"/></svg>Pflege Almancası</span>
-      <h1 id="h-pflege">Serviste her gün duyacağın kelimeler</h1>
-      <p>Kelimeyi artikeliyle öğren. „Artikelleri gizle“yi aç, artikeli tahmin et, kutuya dokunup kontrol et.</p>
+      <span class="crumb"><svg class="icon" aria-hidden="true" style="width:16px;height:16px"><use href="#i-steth"/></svg>Sağlık Almancası · Medizin &amp; Pflege</span>
+      <h1 id="h-pflege">Klinikte ve muayenehanede kullanılan terimler</h1>
+      <p>Hekim, hemşire ya da başka bir sağlık mesleğinde her gün duyacağın kelimeler, artikeli ve örnek cümlesiyle. „Artikelleri gizle“yi aç, artikeli tahmin et, kutuya dokunup kontrol et.</p>
       <div class="legend" aria-label="Artikel renkleri"><span><b class="art der">der</b>eril</span><span><b class="art die">die</b>dişil</span><span><b class="art das">das</b>nötr</span><span><b class="art pl">Pl.</b>çoğul (die)</span></div>
     </div>
     <div class="toolbar">
-      <label class="search" for="pq"><span class="sr">Pflege kelimesi ara</span><svg class="icon" aria-hidden="true"><use href="#i-search"/></svg><input id="pq" type="search" placeholder="ör. Blutdruck, tansiyon" autocomplete="off"></label>
-      <div class="chips" role="group" aria-label="Artikel filtresi">
+      <label class="search" for="pq"><span class="sr">Sağlık terimi ara</span><svg class="icon" aria-hidden="true"><use href="#i-search"/></svg><input id="pq" type="search" placeholder="ör. Anamnese, tansiyon" autocomplete="off"></label>
+      <div class="chips" role="group" aria-label="Alan filtresi">
         <button class="chip" type="button" data-part="hepsi" aria-pressed="true">Hepsi</button>
-        <button class="chip" type="button" data-part="der" aria-pressed="false">der</button>
-        <button class="chip" type="button" data-part="die" aria-pressed="false">die</button>
-        <button class="chip" type="button" data-part="das" aria-pressed="false">das</button>
+        <button class="chip" type="button" data-part="medizin" aria-pressed="false">Medizin</button>
+        <button class="chip" type="button" data-part="pflege" aria-pressed="false">Pflege</button>
+        <button class="chip" type="button" data-part="klinik" aria-pressed="false">Klinik &amp; Praxis</button>
       </div>
       <button class="chip" type="button" id="hide-art" aria-pressed="false"><svg class="icon" aria-hidden="true" style="width:16px;height:16px"><use href="#i-eye"/></svg>Artikelleri gizle</button>
       <span class="count" id="pcount" role="status"></span>
@@ -667,7 +709,7 @@ footer a { color: var(--navy); font-weight: 600; cursor: pointer; }
     <div class="page-head">
       <span class="crumb"><svg class="icon" aria-hidden="true" style="width:16px;height:16px"><use href="#i-video"/></svg>YouTube</span>
       <h1 id="h-videolar">Videolar</h1>
-      <p>Klinik Almancası, Pflege ve okuma dersleri. Yeni bir ders yüklendiğinde buraya kendiliğinden eklenir.</p>
+      <p>Günlük Almanca, klinik Almancası ve okuma dersleri. Yeni bir ders yüklendiğinde buraya kendiliğinden eklenir.</p>
     </div>
     <div class="player-wrap">
       <div class="player" id="player"><div class="skel" style="position:absolute;inset:0;border-radius:0"></div></div>
@@ -694,7 +736,7 @@ footer a { color: var(--navy); font-weight: 600; cursor: pointer; }
         <div class="chips" role="group" aria-label="Test konusu">
           <button class="chip" type="button" data-set="karisik" aria-pressed="true">Karışık</button>
           <button class="chip" type="button" data-set="deyim" aria-pressed="false">Deyimler</button>
-          <button class="chip" type="button" data-set="pflege" aria-pressed="false">Pflege</button>
+          <button class="chip" type="button" data-set="pflege" aria-pressed="false">Sağlık</button>
           <button class="chip" type="button" data-set="artikel" aria-pressed="false">der/die/das</button>
         </div>
         <span class="score" id="q-score" role="status"></span>
@@ -710,7 +752,7 @@ footer a { color: var(--navy); font-weight: 600; cursor: pointer; }
 <nav class="bottombar" aria-label="Bölümler (mobil)">
   <a href="#ana" data-route="ana"><svg class="icon" aria-hidden="true"><use href="#i-home"/></svg>Ana sayfa</a>
   <a href="#deyimler" data-route="deyimler"><svg class="icon" aria-hidden="true"><use href="#i-book"/></svg>Deyimler</a>
-  <a href="#pflege" data-route="pflege"><svg class="icon" aria-hidden="true"><use href="#i-steth"/></svg>Pflege</a>
+  <a href="#saglik" data-route="saglik"><svg class="icon" aria-hidden="true"><use href="#i-steth"/></svg>Sağlık</a>
   <a href="#videolar" data-route="videolar"><svg class="icon" aria-hidden="true"><use href="#i-video"/></svg>Videolar</a>
   <a href="#test" data-route="test"><svg class="icon" aria-hidden="true"><use href="#i-target"/></svg>Test</a>
 </nav>
@@ -754,24 +796,35 @@ footer a { color: var(--navy); font-weight: 600; cursor: pointer; }
     { de: "Bescheid sagen", tr: "Haber vermek", cat: "is", note: "Kime? Dativ: dem Arzt, der Kollegin, Ihnen.", ex: "Wenn Sie Schmerzen haben, sagen Sie bitte Bescheid." }
   ];
   var PFLEGE = [
-    { art: "die", w: "Übergabe", tr: "nöbet devri", ex: "Bei der Übergabe besprechen wir alle Patienten." },
-    { art: "pl", w: "Vitalzeichen", tr: "yaşamsal bulgular", ex: "Die Vitalzeichen sind stabil." },
-    { art: "der", w: "Blutdruck", tr: "tansiyon", ex: "Ich messe jetzt Ihren Blutdruck." },
-    { art: "der", w: "Puls", tr: "nabız", ex: "Der Puls ist etwas erhöht." },
-    { art: "der", w: "Blutzucker", tr: "kan şekeri", ex: "Der Blutzucker liegt bei 180 mg/dl." },
-    { art: "das", w: "Fieber", tr: "ateş", ex: "Die Patientin hat seit gestern Fieber." },
-    { art: "pl", w: "Schmerzen", tr: "ağrı", ex: "Haben Sie Schmerzen? Wo genau?" },
-    { art: "die", w: "Stationsleitung", tr: "servis sorumlusu", ex: "Ich sage der Stationsleitung kurz Bescheid." },
-    { art: "die", w: "Visite", tr: "vizit", ex: "Die Visite ist heute um zehn Uhr." },
-    { art: "der", w: "Verbandswechsel", tr: "pansuman", ex: "Der Verbandswechsel ist für heute Nachmittag geplant." },
-    { art: "die", w: "Infusion", tr: "serum, infüzyon", ex: "Die Infusion läuft noch eine Stunde." },
-    { art: "die", w: "Lagerung", tr: "pozisyon verme", ex: "Bitte alle zwei Stunden die Lagerung wechseln." },
-    { art: "der", w: "Dekubitus", tr: "bası yarası", ex: "Durch regelmäßige Lagerung beugen wir einem Dekubitus vor." },
-    { art: "die", w: "Körperpflege", tr: "vücut bakımı", ex: "Der Patient braucht Hilfe bei der Körperpflege." },
-    { art: "die", w: "Pflegedokumentation", tr: "bakım dokümantasyonu", ex: "Alles muss in der Pflegedokumentation stehen." },
-    { art: "der", w: "Dienstplan", tr: "nöbet çizelgesi", ex: "Hast du schon den Dienstplan für Dezember gesehen?" },
-    { art: "die", w: "Nachtschicht", tr: "gece vardiyası", ex: "Diese Woche habe ich drei Nachtschichten." },
-    { art: "das", w: "Medikament", tr: "ilaç", ex: "Bitte nehmen Sie das Medikament nach dem Essen." }
+    { area: "medizin", art: "die", w: "Anamnese", tr: "hasta öyküsü, anamnez", ex: "Zuerst erheben wir die Anamnese." },
+    { area: "medizin", art: "die", w: "Untersuchung", tr: "muayene", ex: "Für die Untersuchung machen Sie bitte den Oberkörper frei." },
+    { area: "medizin", art: "die", w: "Diagnose", tr: "tanı", ex: "Die Diagnose ist noch nicht gesichert." },
+    { area: "medizin", art: "der", w: "Befund", tr: "bulgu, tetkik sonucu", ex: "Der Befund vom Labor ist da." },
+    { area: "medizin", art: "die", w: "Blutabnahme", tr: "kan alma", ex: "Die Blutabnahme ist morgen früh, bitte nüchtern bleiben." },
+    { area: "medizin", art: "der", w: "Blutdruck", tr: "tansiyon", ex: "Ich messe jetzt Ihren Blutdruck." },
+    { area: "medizin", art: "der", w: "Puls", tr: "nabız", ex: "Der Puls ist etwas erhöht." },
+    { area: "medizin", art: "der", w: "Blutzucker", tr: "kan şekeri", ex: "Der Blutzucker liegt bei 180 mg/dl." },
+    { area: "medizin", art: "das", w: "Fieber", tr: "ateş", ex: "Die Patientin hat seit gestern Fieber." },
+    { area: "medizin", art: "pl", w: "Schmerzen", tr: "ağrı", ex: "Haben Sie Schmerzen? Wo genau?" },
+    { area: "medizin", art: "das", w: "Medikament", tr: "ilaç", ex: "Bitte nehmen Sie das Medikament nach dem Essen." },
+    { area: "medizin", art: "die", w: "Nebenwirkung", tr: "yan etki", ex: "Welche Nebenwirkungen kann das Medikament haben?" },
+    { area: "pflege", art: "die", w: "Übergabe", tr: "hasta devri, nöbet devri", ex: "Bei der Übergabe besprechen wir alle Patienten." },
+    { area: "pflege", art: "pl", w: "Vitalzeichen", tr: "yaşamsal bulgular", ex: "Die Vitalzeichen sind stabil." },
+    { area: "pflege", art: "der", w: "Verbandswechsel", tr: "pansuman", ex: "Der Verbandswechsel ist für heute Nachmittag geplant." },
+    { area: "pflege", art: "die", w: "Infusion", tr: "serum, infüzyon", ex: "Die Infusion läuft noch eine Stunde." },
+    { area: "pflege", art: "die", w: "Lagerung", tr: "pozisyon verme", ex: "Bitte alle zwei Stunden die Lagerung wechseln." },
+    { area: "pflege", art: "der", w: "Dekubitus", tr: "bası yarası", ex: "Durch regelmäßige Lagerung beugen wir einem Dekubitus vor." },
+    { area: "pflege", art: "die", w: "Körperpflege", tr: "vücut bakımı", ex: "Der Patient braucht Hilfe bei der Körperpflege." },
+    { area: "pflege", art: "die", w: "Pflegedokumentation", tr: "bakım dokümantasyonu", ex: "Alles muss in der Pflegedokumentation stehen." },
+    { area: "klinik", art: "die", w: "Notaufnahme", tr: "acil servis", ex: "Der Patient wurde über die Notaufnahme aufgenommen." },
+    { area: "klinik", art: "die", w: "Visite", tr: "vizit", ex: "Die Visite ist heute um zehn Uhr." },
+    { area: "klinik", art: "die", w: "Stationsleitung", tr: "servis sorumlusu", ex: "Ich sage der Stationsleitung kurz Bescheid." },
+    { area: "klinik", art: "der", w: "Facharzt", tr: "uzman hekim", ex: "Der Facharzt kommt am Nachmittag." },
+    { area: "klinik", art: "die", w: "Überweisung", tr: "sevk", ex: "Sie brauchen eine Überweisung zum Facharzt." },
+    { area: "klinik", art: "das", w: "Rezept", tr: "reçete", ex: "Ich stelle Ihnen ein Rezept aus." },
+    { area: "klinik", art: "die", w: "Arztpraxis", tr: "muayenehane", ex: "Die Arztpraxis ist mittwochnachmittags geschlossen." },
+    { area: "klinik", art: "der", w: "Dienstplan", tr: "nöbet çizelgesi", ex: "Hast du schon den Dienstplan für Dezember gesehen?" },
+    { area: "klinik", art: "die", w: "Nachtschicht", tr: "gece vardiyası", ex: "Diese Woche habe ich drei Nachtschichten." }
   ];
 
   /* ---- helpers ---- */
@@ -816,7 +869,7 @@ footer a { color: var(--navy); font-weight: 600; cursor: pointer; }
     $("#d-de").textContent = it.de; $("#d-tr").textContent = it.tr;
     $("#d-note").textContent = it.note; $("#d-ex").textContent = it.ex;
     $("#d-date").textContent = (dOff === 0 ? "Bugün · " : "") + fmt(d, { weekday: "long", day: "numeric", month: "long" });
-    $("#d-cat").textContent = it.cat === "is" ? "Mesaide" : "Günlük hayat";
+    $("#d-cat").textContent = it.cat === "is" ? "İş hayatı" : "Günlük hayat";
     $("#d-next").disabled = dOff >= 0; $("#d-next").style.opacity = dOff >= 0 ? .45 : 1;
     var w = "";
     for (var i = 0; i > -7; i--) {
@@ -842,7 +895,7 @@ footer a { color: var(--navy); font-weight: 600; cursor: pointer; }
     var total = IDIOMS.length + PFLEGE.length;
     $("#stats").innerHTML =
       "<div><b>" + IDIOMS.length + "</b><span>deyim, Türkçe karşılığıyla</span></div>" +
-      "<div><b>" + PFLEGE.length + "</b><span>Pflege kelimesi, artikeliyle</span></div>" +
+      "<div><b>" + PFLEGE.length + "</b><span>sağlık terimi, artikeliyle</span></div>" +
       "<div><b>156</b><span>fiil ücretsiz PDF'te</span></div>" +
       "<div><b>2</b><span>yeni gönderi her gün</span></div>";
     $("#mini-dict").innerHTML = [idiomFor(0), idiomFor(-1), idiomFor(-2)].map(function (i) { return "<span><b style='font-weight:600;color:var(--navy)'>" + esc(i.de) + "</b><i>" + esc(i.tr) + "</i></span>"; }).join("");
@@ -879,7 +932,7 @@ footer a { color: var(--navy); font-weight: 600; cursor: pointer; }
     $("#dcount").textContent = list.length + " deyim";
     $("#dlist").innerHTML = list.length ? list.map(function (it) {
       var k = "d:" + it.de;
-      return '<article class="entry' + (isLearned(k) ? " learned" : "") + '"><div class="entry-top"><span class="tag' + (it.cat === "is" ? " is" : "") + '">' + (it.cat === "is" ? "Mesaide" : "Günlük hayat") + "</span>" + learnBtn(k) + "</div>" +
+      return '<article class="entry' + (isLearned(k) ? " learned" : "") + '"><div class="entry-top"><span class="tag' + (it.cat === "is" ? " is" : "") + '">' + (it.cat === "is" ? "İş hayatı" : "Günlük hayat") + "</span>" + learnBtn(k) + "</div>" +
         '<p class="de">' + FL("de", "Almanca") + "<span>" + esc(it.de) + "</span></p>" +
         '<p class="tr">' + FL("tr", "Türkçe") + "<span>" + esc(it.tr) + "</span></p>" +
         '<p class="ex"><i>' + esc(it.ex) + "</i>" + esc(it.note) + "</p></article>";
@@ -891,12 +944,13 @@ footer a { color: var(--navy); font-weight: 600; cursor: pointer; }
   $("#dq").addEventListener("input", renderDict);
   $$("[data-dcat]").forEach(function (b) { b.onclick = function () { dcat = b.dataset.dcat; setChip("dcat", dcat); renderDict(); }; });
 
-  /* ---- pflege ---- */
+  /* ---- sağlık ---- */
+  var AREA = { medizin: "Medizin", pflege: "Pflege", klinik: "Klinik & Praxis" };
   var part = "hepsi", hideArt = false;
   function renderPf() {
     var q = norm($("#pq").value.trim());
     var list = PFLEGE.filter(function (p) {
-      var ok = part === "hepsi" || p.art === part || (part === "die" && p.art === "pl");
+      var ok = part === "hepsi" || p.area === part;
       return ok && (!q || norm(p.w + " " + p.tr + " " + p.ex).indexOf(q) > -1);
     });
     $("#pcount").textContent = list.length + " kelime";
@@ -905,7 +959,7 @@ footer a { color: var(--navy); font-weight: 600; cursor: pointer; }
       var k = "p:" + p.w;
       return '<article class="entry' + (isLearned(k) ? " learned" : "") + '"><div class="entry-top"><button class="art-slot" type="button" aria-label="' + (hideArt ? "Artikeli göster" : "Artikel: " + artLabel[p.art]) + '"><b class="art ' + p.art + '">' + artLabel[p.art] + "</b></button>" + learnBtn(k) + "</div>" +
         '<p class="de" style="font-size:1.15rem">' + esc(p.w) + "</p>" +
-        '<p class="tr">' + esc(p.tr) + "</p>" + '<p class="ex"><i>' + esc(p.ex) + "</i></p></article>";
+        '<p class="tr">' + esc(p.tr) + "</p>" + '<span class="tag' + (p.area === "pflege" ? " is" : "") + '" style="justify-self:start">' + AREA[p.area] + "</span>" + '<p class="ex"><i>' + esc(p.ex) + "</i></p></article>";
     }).join("") : '<div class="empty"><p>Bu aramayla eşleşen kelime yok.</p></div>';
     $$(".art-slot", $("#plist")).forEach(function (b) {
       b.onclick = function () { if (!hideArt) return; b.classList.add("shown"); b.setAttribute("aria-label", "Artikel: " + b.textContent); };
@@ -933,7 +987,7 @@ footer a { color: var(--navy); font-weight: 600; cursor: pointer; }
       if (item.kind === "artikel") return { q: item.q, a: item.a, hint: "„" + item.tr + "“ · Doğru artikel hangisi?", opts: ["der", "die", "das"], three: true };
       var same = POOL[item.kind];
       var wrong = shuffle(same.filter(function (x) { return x.a !== item.a; })).slice(0, 3).map(function (x) { return x.a; });
-      return { q: item.q, a: item.a, hint: (item.kind === "deyim" ? "Deyim" : "Pflege kelimesi") + " · Türkçe anlamı hangisi?", opts: shuffle(wrong.concat(item.a)) };
+      return { q: item.q, a: item.a, hint: (item.kind === "deyim" ? "Deyim" : "Sağlık terimi") + " · Türkçe anlamı hangisi?", opts: shuffle(wrong.concat(item.a)) };
     });
     idx = 0; right = 0; ask();
   }
@@ -1063,11 +1117,12 @@ footer a { color: var(--navy); font-weight: 600; cursor: pointer; }
   });
 
   /* ---- router ---- */
-  var ROUTES = ["ana", "gunluk", "pdf", "deyimler", "pflege", "videolar", "test"];
-  var TITLES = { videolar: "Videolar · Medideutschmit", ana: "Medideutschmit", gunluk: "Günün deyimi · Medideutschmit", pdf: "Ücretsiz PDF · Medideutschmit", deyimler: "Deyim sözlüğü · Medideutschmit", pflege: "Pflege Almancası · Medideutschmit", test: "Kelime testi · Medideutschmit" };
+  var ROUTES = ["ana", "gunluk", "pdf", "deyimler", "saglik", "videolar", "test"];
+  var TITLES = { videolar: "Videolar · Medideutschmit", ana: "Medideutschmit", gunluk: "Günün deyimi · Medideutschmit", pdf: "Ücretsiz PDF · Medideutschmit", deyimler: "Deyim sözlüğü · Medideutschmit", saglik: "Sağlık Almancası · Medideutschmit", test: "Kelime testi · Medideutschmit" };
   var current = null;
   function route(first) {
     var r = (location.hash || "").replace("#", "");
+    if (r === "pflege") r = "saglik";
     if (ROUTES.indexOf(r) < 0) {
       if (r === "main") return;
       r = "ana";
@@ -1079,7 +1134,7 @@ footer a { color: var(--navy); font-weight: 600; cursor: pointer; }
     document.title = TITLES[r];
     if (r === "gunluk") renderDaily(false);
     if (r === "deyimler") renderDict();
-    if (r === "pflege") renderPf();
+    if (r === "saglik") renderPf();
     if (r === "videolar") showVideosRoute();
     if (r !== "videolar" && curVid && $("#player iframe")) setPlayer(curVid, false);
     if (!first) {
