@@ -313,6 +313,48 @@ footer a { color: var(--navy); font-weight: 600; cursor: pointer; }
 .toast.show { opacity: 1; transform: translate(-50%, 0); }
 @media (max-width: 880px) { .toast { bottom: calc(var(--nav-h) + 24px + env(safe-area-inset-bottom, 0px)); } }
 
+/* ===== VIDEOLAR ===== */
+.player-wrap { display: grid; grid-template-columns: minmax(0, 1.55fr) minmax(0, 1fr); gap: clamp(1.2rem, 3vw, 2rem); align-items: start; margin-bottom: 2.4rem; }
+.player { position: relative; width: 100%; max-width: 100%; aspect-ratio: 16 / 9; border-radius: var(--r-lg); overflow: hidden; background: var(--navy); box-shadow: var(--clay-hi); }
+.player.is-short { aspect-ratio: 9 / 16; max-width: 380px; margin-inline: auto; }
+.player iframe { position: absolute; inset: 0; width: 100%; height: 100%; border: 0; }
+.player .poster { position: absolute; inset: 0; width: 100%; height: 100%; border: 0; padding: 0; cursor: pointer; background: var(--navy); }
+.player .poster img { width: 100%; height: 100%; object-fit: cover; display: block; opacity: .92; transition: opacity var(--t-fast); }
+.player .poster:hover img { opacity: 1; }
+.play-btn { position: absolute; left: 50%; top: 50%; transform: translate(-50%, -50%); width: 78px; height: 78px; border-radius: 50%; display: grid; place-items: center; background: rgba(255,255,255,.95); color: var(--navy); box-shadow: 0 10px 30px -8px rgba(0,0,0,.5); transition: transform var(--t-fast) var(--ease-out); }
+.play-btn svg { width: 30px; height: 30px; fill: currentColor; stroke: none; margin-left: 4px; }
+.player .poster:hover .play-btn { transform: translate(-50%, -50%) scale(1.06); }
+.now { display: grid; gap: .8rem; align-content: start; min-width: 0; }
+.now .kind { justify-self: start; }
+.now h2 { font-family: var(--font-body); font-weight: 600; font-size: clamp(1.2rem, 2.4vw, 1.55rem); line-height: 1.3; overflow-wrap: anywhere; }
+.now .meta { display: flex; flex-wrap: wrap; gap: .3rem 1rem; font-size: .88rem; color: var(--muted); font-variant-numeric: tabular-nums; }
+.now .meta span { display: inline-flex; align-items: center; gap: .35rem; }
+.now .meta .icon { width: 16px; height: 16px; }
+.now-actions { display: flex; flex-wrap: wrap; gap: .6rem; margin-top: .4rem; }
+.btn-yt { background: #CC0000; color: #fff; box-shadow: 0 6px 14px -8px rgba(0,0,0,.4); }
+.btn-yt:hover { background: #B30000; }
+.vgrid { display: grid; grid-template-columns: repeat(auto-fill, minmax(240px, 1fr)); gap: 1.2rem; padding-bottom: 3rem; }
+.vcard { display: grid; gap: .6rem; align-content: start; padding: 0; border: 0; background: none; text-align: left; font: inherit; color: inherit; cursor: pointer; min-width: 0; }
+.vthumb { position: relative; aspect-ratio: 16 / 9; border-radius: 16px; overflow: hidden; background: var(--wave); box-shadow: var(--clay); }
+.vthumb img { width: 100%; height: 100%; object-fit: cover; display: block; transition: transform var(--t) var(--ease-out); }
+.vcard:hover .vthumb img { transform: scale(1.04); }
+.vthumb .badge { position: absolute; left: 8px; bottom: 8px; display: inline-flex; align-items: center; gap: .3rem; padding: .2rem .55rem; border-radius: 7px; background: rgba(22,24,29,.82); color: #fff; font-size: .74rem; font-weight: 600; }
+.vthumb .badge svg { width: 12px; height: 12px; fill: currentColor; stroke: none; }
+.vcard[aria-current="true"] .vthumb { outline: 3px solid var(--teal); outline-offset: 3px; }
+.vcard[aria-current="true"] .vthumb::after { content: "Oynatılıyor"; position: absolute; right: 8px; top: 8px; padding: .2rem .55rem; border-radius: 7px; background: var(--teal); color: #fff; font-size: .74rem; font-weight: 600; }
+.vtitle { font-weight: 600; font-size: .95rem; line-height: 1.4; color: var(--ink); display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden; }
+.vmeta { font-size: .8rem; color: var(--muted); font-variant-numeric: tabular-nums; }
+.skel { border-radius: 16px; background: linear-gradient(90deg, var(--paper-2), #fff, var(--paper-2)); background-size: 200% 100%; animation: shimmer 1.2s linear infinite; }
+@keyframes shimmer { to { background-position: -200% 0; } }
+.yt-band { display: grid; grid-template-columns: minmax(0, .85fr) minmax(0, 1.15fr); gap: clamp(1.4rem, 4vw, 2.6rem); align-items: center; padding: clamp(1.4rem, 4vw, 2.4rem); border-radius: var(--r-lg); background: var(--card); border: 2px solid #fff; box-shadow: var(--clay); }
+.yt-band h2 { margin-bottom: .6rem; }
+.yt-band p { color: var(--muted); max-width: 30rem; }
+.yt-band .hero-actions { margin-top: 1.2rem; }
+.yt-mini { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: .8rem; }
+.yt-mini .vtitle { font-size: .84rem; }
+@media (max-width: 880px) { .player-wrap, .yt-band { grid-template-columns: 1fr; } }
+@media (max-width: 640px) { .yt-mini { grid-template-columns: 1fr 1fr; } .yt-mini .vcard:nth-child(3) { display: none; } }
+
 @media (prefers-reduced-motion: reduce) { *, *::before, *::after { animation: none !important; transition: none !important; scroll-behavior: auto !important; } }
 
 /* Responsive */
@@ -361,6 +403,10 @@ footer a { color: var(--navy); font-weight: 600; cursor: pointer; }
   <symbol id="i-redo" viewBox="0 0 24 24"><path d="M20 11a8 8 0 10-2.3 5.7"/><path d="M20 4v7h-7"/></symbol>
   <symbol id="i-eye" viewBox="0 0 24 24"><path d="M2.5 12S6 5.5 12 5.5 21.5 12 21.5 12 18 18.5 12 18.5 2.5 12 2.5 12z"/><circle cx="12" cy="12" r="3"/></symbol>
   <symbol id="i-trophy" viewBox="0 0 24 24"><path d="M7.5 4h9v5a4.5 4.5 0 01-9 0z"/><path d="M7.5 6H4.5a3 3 0 003 4M16.5 6h3a3 3 0 01-3 4M12 13.5V17M8.5 20.5h7M9.5 17h5v3.5h-5z"/></symbol>
+  <symbol id="i-cal" viewBox="0 0 24 24"><rect x="3.5" y="5" width="17" height="15.5" rx="2.5"/><path d="M3.5 10h17M8 3v4M16 3v4"/></symbol>
+  <symbol id="i-play" viewBox="0 0 24 24"><path d="M7 4.5v15l13-7.5z"/></symbol>
+  <symbol id="i-video" viewBox="0 0 24 24"><rect x="2.5" y="5.5" width="19" height="13" rx="3.5"/><path d="M10 9.2v5.6l4.8-2.8z"/></symbol>
+  <symbol id="i-eye2" viewBox="0 0 24 24"><path d="M2.5 12S6 5.5 12 5.5 21.5 12 21.5 12 18 18.5 12 18.5 2.5 12 2.5 12z"/><circle cx="12" cy="12" r="3"/></symbol>
   <symbol id="i-spark" viewBox="0 0 24 24"><path d="M12 3l1.8 5.2L19 10l-5.2 1.8L12 17l-1.8-5.2L5 10l5.2-1.8z"/></symbol>
 </svg>
 
@@ -374,6 +420,7 @@ footer a { color: var(--navy); font-weight: 600; cursor: pointer; }
       <a href="#gunluk" data-route="gunluk"><svg class="icon" aria-hidden="true"><use href="#i-sun"/></svg>Günlük</a>
       <a href="#deyimler" data-route="deyimler"><svg class="icon" aria-hidden="true"><use href="#i-book"/></svg>Deyimler</a>
       <a href="#pflege" data-route="pflege"><svg class="icon" aria-hidden="true"><use href="#i-steth"/></svg>Pflege</a>
+      <a href="#videolar" data-route="videolar"><svg class="icon" aria-hidden="true"><use href="#i-video"/></svg>Videolar</a>
       <a href="#test" data-route="test"><svg class="icon" aria-hidden="true"><use href="#i-target"/></svg>Test</a>
       <a href="#pdf" data-route="pdf"><svg class="icon" aria-hidden="true"><use href="#i-gift"/></svg>PDF</a>
     </nav>
@@ -457,6 +504,22 @@ footer a { color: var(--navy); font-weight: 600; cursor: pointer; }
         <div class="step"><h3>Oku</h3><p>Günün deyimini ve örnek cümlesini oku. Ne zaman kullanıldığına dikkat et.</p></div>
         <div class="step"><h3>İşaretle</h3><p>Sözlükte bildiklerini „Öğrendim“ diye işaretle, kalanlara odaklan.</p></div>
         <div class="step"><h3>Test et</h3><p>10 soruluk testle akılda kalanı ölç. En iyi skorun kaydedilir.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" style="padding-top:0" aria-labelledby="h-yt">
+    <div class="wrap">
+      <div class="yt-band">
+        <div>
+          <h2 id="h-yt">YouTube'da izle</h2>
+          <p>Klinikte konuşulan Almanca, Pflegeprozess, hastane malzemeleri ve okuma çalışmaları. Videoları sitenin içinde izleyebilirsin.</p>
+          <div class="hero-actions">
+            <a class="btn btn-navy" href="#videolar"><svg class="icon" aria-hidden="true"><use href="#i-video"/></svg>Tüm videolar</a>
+            <a class="btn btn-yt" href="https://www.youtube.com/@Medideutschmith?sub_confirmation=1" target="_blank" rel="noopener">Abone ol</a>
+          </div>
+        </div>
+        <div class="yt-mini" id="yt-mini" aria-label="Son videolar"></div>
       </div>
     </div>
   </section>
@@ -598,6 +661,30 @@ footer a { color: var(--navy); font-weight: 600; cursor: pointer; }
   </div>
 </div>
 
+<!-- ===== VİDEOLAR ===== -->
+<div class="view" data-view="videolar" hidden>
+  <div class="wrap">
+    <div class="page-head">
+      <span class="crumb"><svg class="icon" aria-hidden="true" style="width:16px;height:16px"><use href="#i-video"/></svg>YouTube</span>
+      <h1 id="h-videolar">Videolar</h1>
+      <p>Kanalımızın en yeni videoları. Yeni bir video yüklendiğinde buraya kendiliğinden eklenir.</p>
+    </div>
+    <div class="player-wrap">
+      <div class="player" id="player"><div class="skel" style="position:absolute;inset:0;border-radius:0"></div></div>
+      <div class="now" id="now" aria-live="polite"></div>
+    </div>
+    <div class="toolbar" style="position:static">
+      <div class="chips" role="group" aria-label="Video türü">
+        <button class="chip" type="button" data-vkind="hepsi" aria-pressed="true">Hepsi</button>
+        <button class="chip" type="button" data-vkind="uzun" aria-pressed="false">Videolar</button>
+        <button class="chip" type="button" data-vkind="short" aria-pressed="false">Shorts</button>
+      </div>
+      <a class="btn btn-yt btn-sm" style="margin-left:auto" href="https://www.youtube.com/@Medideutschmith?sub_confirmation=1" target="_blank" rel="noopener">Kanala abone ol</a>
+    </div>
+    <div class="vgrid" id="vgrid"></div>
+  </div>
+</div>
+
 <!-- ===== TEST ===== -->
 <div class="view" data-view="test" hidden>
   <div class="wrap">
@@ -626,9 +713,9 @@ footer a { color: var(--navy); font-weight: 600; cursor: pointer; }
 
 <nav class="bottombar" aria-label="Bölümler (mobil)">
   <a href="#ana" data-route="ana"><svg class="icon" aria-hidden="true"><use href="#i-home"/></svg>Ana sayfa</a>
-  <a href="#gunluk" data-route="gunluk"><svg class="icon" aria-hidden="true"><use href="#i-sun"/></svg>Günlük</a>
   <a href="#deyimler" data-route="deyimler"><svg class="icon" aria-hidden="true"><use href="#i-book"/></svg>Deyimler</a>
   <a href="#pflege" data-route="pflege"><svg class="icon" aria-hidden="true"><use href="#i-steth"/></svg>Pflege</a>
+  <a href="#videolar" data-route="videolar"><svg class="icon" aria-hidden="true"><use href="#i-video"/></svg>Videolar</a>
   <a href="#test" data-route="test"><svg class="icon" aria-hidden="true"><use href="#i-target"/></svg>Test</a>
 </nav>
 
@@ -906,9 +993,83 @@ footer a { color: var(--navy); font-weight: 600; cursor: pointer; }
   });
   $$("[data-set]").forEach(function (b) { b.onclick = function () { set = b.dataset.set; setChip("set", set); start(); }; });
 
+  /* ---- videolar ---- */
+  var VIDEOS = null, vkind = "hepsi", curVid = null;
+  var thumb = function (id) { return "https://i.ytimg.com/vi/" + id + "/hqdefault.jpg"; };
+  var vTitle = function (v) {
+    var t = v.title.replace(/#[^\s#]+/g, "").replace(/\s{2,}/g, " ").trim();
+    if (t) return t;
+    var tags = (v.title.match(/#([^\s#]+)/g) || []).slice(0, 2).map(function (x) { return x.slice(1); });
+    return tags.length ? tags.join(" · ") : "Kısa video";
+  };
+  var vDate = function (v) { return new Date(v.published).toLocaleDateString("tr-TR", { day: "numeric", month: "long", year: "numeric" }); };
+  var vViews = function (n) { return n.toLocaleString("tr-TR") + " görüntülenme"; };
+  function vCard(v, small) {
+    return '<button class="vcard" type="button" data-vid="' + v.id + '"' + (curVid && curVid.id === v.id && !small ? ' aria-current="true"' : "") + '>' +
+      '<span class="vthumb"><img src="' + thumb(v.id) + '" alt="" loading="lazy" width="480" height="360">' +
+      (v.short ? '<span class="badge"><svg aria-hidden="true"><use href="#i-play"/></svg>Shorts</span>' : "") + "</span>" +
+      '<span class="vtitle">' + esc(vTitle(v)) + "</span>" +
+      (small ? "" : '<span class="vmeta">' + vDate(v) + (v.views ? " · " + vViews(v.views) : "") + "</span>") + "</button>";
+  }
+  function setPlayer(v, play) {
+    curVid = v;
+    var p = $("#player");
+    p.classList.toggle("is-short", v.short);
+    if (play) {
+      p.innerHTML = '<iframe src="https://www.youtube-nocookie.com/embed/' + v.id + '?autoplay=1&rel=0&modestbranding=1" title="' + esc(vTitle(v)) + '" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>';
+    } else {
+      p.innerHTML = '<button class="poster" type="button" aria-label="Videoyu oynat: ' + esc(vTitle(v)) + '"><img src="' + thumb(v.id) + '" alt=""><span class="play-btn"><svg aria-hidden="true"><use href="#i-play"/></svg></span></button>';
+      $(".poster", p).onclick = function () { setPlayer(v, true); };
+    }
+    $("#now").innerHTML = '<span class="tag' + (v.short ? "" : " is") + ' kind">' + (v.short ? "Shorts" : "Video") + "</span>" +
+      "<h2>" + esc(vTitle(v)) + "</h2>" +
+      '<div class="meta"><span>' + ICO("i-cal") + vDate(v) + "</span>" + (v.views ? "<span>" + ICO("i-eye2") + vViews(v.views) + "</span>" : "") + "</div>" +
+      '<div class="now-actions"><a class="btn btn-soft btn-sm" href="https://www.youtube.com/watch?v=' + v.id + '" target="_blank" rel="noopener">YouTube\'da aç</a></div>';
+    $$("#vgrid .vcard").forEach(function (c) { c.setAttribute("aria-current", c.dataset.vid === v.id ? "true" : "false"); });
+  }
+  function renderVideos() {
+    if (!VIDEOS) return;
+    var list = VIDEOS.filter(function (v) { return vkind === "hepsi" || (vkind === "short" ? v.short : !v.short); });
+    $("#vgrid").innerHTML = list.length ? list.map(function (v) { return vCard(v); }).join("") : '<div class="empty"><p>Bu türde video yok.</p></div>';
+    $$("#vgrid .vcard").forEach(function (c) {
+      c.onclick = function () {
+        setPlayer(VIDEOS.filter(function (v) { return v.id === c.dataset.vid; })[0], true);
+        $("#player").scrollIntoView({ behavior: matchMedia("(prefers-reduced-motion: reduce)").matches ? "auto" : "smooth", block: "center" });
+      };
+    });
+    if (curVid) $$("#vgrid .vcard").forEach(function (c) { c.setAttribute("aria-current", c.dataset.vid === curVid.id ? "true" : "false"); });
+  }
+  function renderYtMini() {
+    if (!VIDEOS) return;
+    $("#yt-mini").innerHTML = VIDEOS.filter(function (v) { return !v.short; }).slice(0, 3).map(function (v) { return vCard(v, true); }).join("");
+    $$("#yt-mini .vcard").forEach(function (c) {
+      c.onclick = function () { pendingVid = c.dataset.vid; location.hash = "videolar"; };
+    });
+  }
+  var pendingVid = null;
+  function showVideosRoute() {
+    if (!VIDEOS) return;
+    var pick = pendingVid && VIDEOS.filter(function (v) { return v.id === pendingVid; })[0];
+    pendingVid = null;
+    if (pick) setPlayer(pick, true);
+    else if (!curVid) setPlayer(VIDEOS.filter(function (v) { return !v.short; })[0] || VIDEOS[0], false);
+    renderVideos();
+  }
+  $$("[data-vkind]").forEach(function (b) { b.onclick = function () { vkind = b.dataset.vkind; setChip("vkind", vkind); renderVideos(); }; });
+  $("#vgrid").innerHTML = new Array(6).join(".").split(".").map(function () { return '<div><div class="skel" style="aspect-ratio:16/9"></div></div>'; }).join("");
+  $("#yt-mini").innerHTML = new Array(4).join(".").split(".").map(function () { return '<div class="skel" style="aspect-ratio:16/9"></div>'; }).join("");
+  fetch("videos.json", { cache: "no-cache" }).then(function (r) { if (!r.ok) throw new Error(r.status); return r.json(); }).then(function (d) {
+    VIDEOS = d.videos || [];
+    renderYtMini();
+    if (current === "videolar") showVideosRoute();
+  }).catch(function () {
+    var msg = '<div class="empty"><p>Videolar şu an yüklenemedi. Kanalımızı YouTube\'da açabilirsin.</p><a class="btn btn-yt btn-sm" href="https://www.youtube.com/@Medideutschmith/videos" target="_blank" rel="noopener">YouTube\'da aç</a></div>';
+    $("#vgrid").innerHTML = msg; $("#yt-mini").innerHTML = msg; $("#player").innerHTML = ""; $("#player").style.display = "none";
+  });
+
   /* ---- router ---- */
-  var ROUTES = ["ana", "gunluk", "pdf", "deyimler", "pflege", "test"];
-  var TITLES = { ana: "Medideutschmit", gunluk: "Günün deyimi · Medideutschmit", pdf: "Ücretsiz PDF · Medideutschmit", deyimler: "Deyim sözlüğü · Medideutschmit", pflege: "Pflege Almancası · Medideutschmit", test: "Kelime testi · Medideutschmit" };
+  var ROUTES = ["ana", "gunluk", "pdf", "deyimler", "pflege", "videolar", "test"];
+  var TITLES = { videolar: "Videolar · Medideutschmit", ana: "Medideutschmit", gunluk: "Günün deyimi · Medideutschmit", pdf: "Ücretsiz PDF · Medideutschmit", deyimler: "Deyim sözlüğü · Medideutschmit", pflege: "Pflege Almancası · Medideutschmit", test: "Kelime testi · Medideutschmit" };
   var current = null;
   function route(first) {
     var r = (location.hash || "").replace("#", "");
@@ -924,6 +1085,8 @@ footer a { color: var(--navy); font-weight: 600; cursor: pointer; }
     if (r === "gunluk") renderDaily(false);
     if (r === "deyimler") renderDict();
     if (r === "pflege") renderPf();
+    if (r === "videolar") showVideosRoute();
+    if (r !== "videolar" && curVid && $("#player iframe")) setPlayer(curVid, false);
     if (!first) {
       window.scrollTo(0, 0);
       var h = $('[data-view="' + r + '"] h1'); if (h) { h.setAttribute("tabindex", "-1"); h.focus({ preventScroll: true }); }
