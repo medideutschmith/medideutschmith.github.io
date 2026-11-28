@@ -44,6 +44,7 @@
   .level-card { background: var(--p-surface); border-radius: var(--r-lg); padding: var(--s-6) var(--s-5); display: grid; gap: var(--s-3); align-content: start; min-height: 300px; text-decoration: none; color: inherit; }
   .level-card__lvl { font-size: clamp(3rem, 2rem + 3vw, 5rem); line-height: 1; letter-spacing: -0.04em; color: var(--p-accent); }
   .level-card h3, .level-card p { margin: 0; }
+  @media (max-width: 767px) { .level-card { min-height: 0; } }
   .lesson__meta { color: var(--muted); font-size: var(--t-small); }
   .pdf__cover { margin: 0; border-radius: var(--r-lg); overflow: hidden; height: min(600px, var(--ly-fit, 600px)); background: var(--p-surface); display: grid; place-items: center; }
   .pdf__cover img { max-height: 90%; max-width: 90%; width: auto; height: auto; object-fit: contain; box-shadow: 0 18px 40px -20px rgba(0,0,0,.28); border-radius: 6px; }
