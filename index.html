@@ -667,18 +667,14 @@ footer a { color: var(--navy); font-weight: 600; cursor: pointer; }
     <div class="page-head">
       <span class="crumb"><svg class="icon" aria-hidden="true" style="width:16px;height:16px"><use href="#i-video"/></svg>YouTube</span>
       <h1 id="h-videolar">Videolar</h1>
-      <p>Kanalımızın en yeni videoları. Yeni bir video yüklendiğinde buraya kendiliğinden eklenir.</p>
+      <p>Klinik Almancası, Pflege ve okuma dersleri. Yeni bir ders yüklendiğinde buraya kendiliğinden eklenir.</p>
     </div>
     <div class="player-wrap">
       <div class="player" id="player"><div class="skel" style="position:absolute;inset:0;border-radius:0"></div></div>
       <div class="now" id="now" aria-live="polite"></div>
     </div>
     <div class="toolbar" style="position:static">
-      <div class="chips" role="group" aria-label="Video türü">
-        <button class="chip" type="button" data-vkind="hepsi" aria-pressed="true">Hepsi</button>
-        <button class="chip" type="button" data-vkind="uzun" aria-pressed="false">Videolar</button>
-        <button class="chip" type="button" data-vkind="short" aria-pressed="false">Shorts</button>
-      </div>
+      <h2 style="font-size:1.5rem">Tüm dersler</h2>
       <a class="btn btn-yt btn-sm" style="margin-left:auto" href="https://www.youtube.com/@Medideutschmith?sub_confirmation=1" target="_blank" rel="noopener">Kanala abone ol</a>
     </div>
     <div class="vgrid" id="vgrid"></div>
@@ -1055,11 +1051,10 @@ footer a { color: var(--navy); font-weight: 600; cursor: pointer; }
     else if (!curVid) setPlayer(VIDEOS.filter(function (v) { return !v.short; })[0] || VIDEOS[0], false);
     renderVideos();
   }
-  $$("[data-vkind]").forEach(function (b) { b.onclick = function () { vkind = b.dataset.vkind; setChip("vkind", vkind); renderVideos(); }; });
   $("#vgrid").innerHTML = new Array(6).join(".").split(".").map(function () { return '<div><div class="skel" style="aspect-ratio:16/9"></div></div>'; }).join("");
   $("#yt-mini").innerHTML = new Array(4).join(".").split(".").map(function () { return '<div class="skel" style="aspect-ratio:16/9"></div>'; }).join("");
   fetch("videos.json", { cache: "no-cache" }).then(function (r) { if (!r.ok) throw new Error(r.status); return r.json(); }).then(function (d) {
-    VIDEOS = d.videos || [];
+    VIDEOS = (d.videos || []).filter(function (v) { return !v.short; });
     renderYtMini();
     if (current === "videolar") showVideosRoute();
   }).catch(function () {

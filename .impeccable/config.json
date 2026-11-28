@@ -1,0 +1,26 @@
+{
+  "detector": {
+    "ignoreRules": [],
+    "ignoreFiles": [],
+    "ignoreValues": [
+      {
+        "rule": "icon-tile-stack",
+        "value": "*",
+        "files": [
+          "index.html"
+        ],
+        "createdAt": "2026-11-28T17:39:32.209Z",
+        "reason": "Claude: .tile-head icon sits beside the h3; same finding already suppressed for this file from parent dir"
+      },
+      {
+        "rule": "hero-eyebrow-chip",
+        "value": "*",
+        "files": [
+          "index.html"
+        ],
+        "createdAt": "2026-11-28T17:39:32.220Z",
+        "reason": "Claude: brand slogan and ÜCRETSİZ PDF badge from the Instagram campaign"
+      }
+    ]
+  }
+}

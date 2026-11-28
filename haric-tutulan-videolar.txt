@@ -1,0 +1,5 @@
+# Sitede gösterilmeyecek YouTube videoları: her satıra bir video ID'si.
+# Video ID'si, linkte watch?v= sonrasındaki kısımdır (ör. youtube.com/watch?v=GkFLwEVUVA8 -> GkFLwEVUVA8).
+# Shorts, canlı yayınlar ve başlığında "Streetview" geçen videolar zaten otomatik olarak gösterilmez.
+GkFLwEVUVA8  # Dortmund Hörde Phoenix-See Streetview
+uS-5TpePOlE  # Medideutschmit Canlı Yayını

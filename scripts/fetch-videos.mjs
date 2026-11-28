@@ -28,6 +28,16 @@ const videos = [...xml.matchAll(/<entry>([\s\S]*?)<\/entry>/g)].map(([, e]) => {
   };
 }).filter((v) => v.id);
 
+// Only lesson videos: no Shorts, no live streams, nothing listed in haric-tutulan-videolar.txt.
+const EXCLUDE_FILE = new URL("../haric-tutulan-videolar.txt", import.meta.url);
+const excluded = existsSync(EXCLUDE_FILE)
+  ? readFileSync(EXCLUDE_FILE, "utf8").split("\n").map((l) => l.replace(/#.*/, "").trim()).filter(Boolean)
+  : [];
+const NOT_LESSON = /canl[ıi] yay[ıi]n|livestream|live stream|streetview/i;
+const lessons = videos.filter((v) => !v.short && !NOT_LESSON.test(v.title) && !excluded.includes(v.id));
+videos.length = 0;
+videos.push(...lessons);
+
 if (!videos.length) throw new Error("Feed returned no videos; keeping the old videos.json");
 
 const data = { channel: "https://www.youtube.com/@Medideutschmith", updated: new Date().toISOString(), videos };
