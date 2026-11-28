@@ -1,0 +1,35 @@
+{
+  "gunluk-almanca": {
+    "title": "Günlük Almanca – 1000 kelime ve kalıp",
+    "prefix": "GUNLUK",
+    "file": "pdf/gunluk-almanca.enc",
+    "name": "Medideutschmit_Gunluk_Almanca.pdf",
+    "size": 1525392,
+    "iter": 600000,
+    "salt": "5unjGgWMHQxqv55B9eWgCA==",
+    "iv": "KJf0mBuufUq3//Wy",
+    "v": "mx10nl3u"
+  },
+  "umgangssprache": {
+    "title": "Umgangssprache – Fiil Çalışma Defteri",
+    "prefix": "UMGANG",
+    "file": "pdf/umgangssprache.enc",
+    "name": "Medideutschmit_Umgangssprache.pdf",
+    "size": 826635,
+    "iter": 600000,
+    "salt": "O1pwL+GhLSy1BvrCIP60EA==",
+    "iv": "3e6x/fb4qbNCQ3vo",
+    "v": "mx10nl7a"
+  },
+  "zwoelf-geschichten": {
+    "title": "Zwölf kleine Geschichten A1–B2",
+    "prefix": "HIKAYE",
+    "file": "pdf/zwoelf-geschichten.enc",
+    "name": "Medideutschmit_Zwoelf_kleine_Geschichten.pdf",
+    "size": 4847655,
+    "iter": 600000,
+    "salt": "kr3itQz86tMex6QmUM/K1A==",
+    "iv": "/5AJDlLBoNAMWRpR",
+    "v": "mx10nlav"
+  }
+}
