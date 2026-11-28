@@ -1,1151 +1,284 @@
 <!doctype html>
-<html lang="tr">
+<html lang="tr" data-type="service" data-radius="soft" data-buttons="tonal" data-motion>
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<meta name="description" content="Günlük Almanca ve sağlık Almancası (Medizin &amp; Pflege): günün deyimi, tıbbi terimler, ders videoları, kelime testi ve ücretsiz PDF. Türkçe açıklamalı.">
-<meta property="og:title" content="Medideutschmit · Deutsch für deinen Alltag">
-<meta property="og:description" content="Günlük Almanca ve sağlık Almancası: deyimler, tıbbi terimler, ders videoları ve ücretsiz PDF. Türkçe açıklamalı.">
-<meta property="og:image" content="pdf-kapak.jpg">
-<meta name="theme-color" content="#F8F6F1">
-<link rel="icon" type="image/png" href="logo-sm.png">
-<link rel="apple-touch-icon" href="logo-sm.png">
-<style>:root{padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}body{margin:0}img{max-width:100%}[hidden]{display:none!important}</style>
-<title>Medideutschmit</title>
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Coiny&family=Poppins:wght@400;500;600;700&display=swap">
-</head><body><style>
-/* Layout: six hash-routed tabs (ana, gunluk, pdf, deyimler, pflege, test). Desktop: top tab bar. Phone: bottom tab bar.
-   World: the Instagram card — cream paper, soft blue waves, logo navy + teal. Soft clay surfaces: thick light borders, double soft shadow.
-   Single light theme by brand choice. */
-:root {
-  --paper: #F8F6F1;
-  --paper-2: #F1EEE6;
-  --card: #FFFFFF;
-  --navy: #1C2F5C;
-  --navy-2: #253C70;
-  --teal: #127C74;
-  --teal-soft: #DDEFEC;
-  --wave: #D5E2EE;
-  --wave-mid: #A9C1D8;
-  --wave-deep: #3E6690;
-  --sun: #FFD54A;
-  --sun-soft: #FFF3C4;
-  --ink: #16181D;
-  --muted: #545D6A;
-  --line: #E4E2DC;
-  --ok: #157A4A;
-  --ok-soft: #E3F4EA;
-  --bad: #B3332E;
-  --bad-soft: #FBE8E7;
-  --a-der: #2C5BA6; --a-die: #B0365A; --a-das: #2C8653; --a-pl: #6A5B9A;
-  --clay: 0 1px 0 rgba(255,255,255,.9) inset, 0 2px 4px rgba(28,47,92,.05), 0 14px 32px -10px rgba(28,47,92,.16);
-  --clay-hi: 0 1px 0 rgba(255,255,255,.9) inset, 0 4px 8px rgba(28,47,92,.06), 0 22px 44px -12px rgba(28,47,92,.24);
-  --font-display: "Coiny", "Arial Rounded MT Bold", "Trebuchet MS", sans-serif;
-  --font-body: "Poppins", "Segoe UI", "Helvetica Neue", Arial, sans-serif;
-  --r-sm: 12px; --r: 20px; --r-lg: 28px;
-  --t-fast: 160ms; --t: 240ms;
-  --ease-out: cubic-bezier(.2, .8, .3, 1);
-  --nav-h: 64px;
-  color-scheme: light;
-}
-*, *::before, *::after { box-sizing: border-box; }
-body { background: var(--paper); color: var(--ink); font: 400 1rem/1.6 var(--font-body); overflow-x: hidden; -webkit-font-smoothing: antialiased; touch-action: manipulation; }
-body::before { content: ""; position: fixed; inset: 0 0 auto; height: env(safe-area-inset-top, 0px); z-index: 40; background: var(--paper); }
-.wrap { width: 100%; max-width: 1140px; margin-inline: auto; padding-left: max(20px, env(safe-area-inset-left, 0px)); padding-right: max(20px, env(safe-area-inset-right, 0px)); }
-h1, h2, h3 { margin: 0; line-height: 1.12; text-wrap: balance; color: var(--navy); }
-h1, h2 { font-family: var(--font-display); font-weight: 400; letter-spacing: -.005em; }
-h1 { font-size: clamp(2.3rem, 5.6vw, 4rem); }
-h2 { font-size: clamp(1.8rem, 3.8vw, 2.6rem); }
-h3 { font-size: 1.12rem; font-weight: 600; }
-p { margin: 0; }
-a { color: inherit; }
-.muted { color: var(--muted); }
-:focus-visible { outline: 3px solid var(--teal); outline-offset: 3px; border-radius: 10px; }
-.icon { width: 20px; height: 20px; stroke: currentColor; fill: none; stroke-width: 1.8; stroke-linecap: round; stroke-linejoin: round; flex: none; }
-.flag { display: inline-block; width: 24px; height: 17px; border-radius: 4px; flex: none; box-shadow: 0 0 0 1px rgba(0,0,0,.08); }
-.skip { position: absolute; left: 12px; top: -60px; z-index: 60; background: var(--navy); color: #fff; padding: .6rem 1rem; border-radius: 10px; text-decoration: none; }
-.skip:focus { top: calc(env(safe-area-inset-top, 0px) + 12px); }
-.sr { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
-
-/* Buttons */
-.btn { display: inline-flex; align-items: center; justify-content: center; gap: .5rem; min-height: 48px; padding: .7rem 1.35rem; border-radius: 999px; border: 0; font: 600 .93rem var(--font-body); text-decoration: none; cursor: pointer; transition: transform var(--t-fast) var(--ease-out), box-shadow var(--t-fast) var(--ease-out), background-color var(--t-fast) var(--ease-out); }
-.btn:active { transform: scale(.97); }
-.btn-navy { background: var(--navy); color: #fff; box-shadow: 0 8px 20px -8px rgba(28,47,92,.6); }
-.btn-navy:hover { background: var(--navy-2); }
-.btn-sun { background: var(--sun); color: var(--navy); box-shadow: 0 6px 14px -8px rgba(0,0,0,.35); }
-.btn-sun:hover { background: #FFDD66; }
-.btn-soft { background: var(--card); color: var(--navy); box-shadow: inset 0 0 0 2px var(--line); }
-.btn-soft:hover { box-shadow: inset 0 0 0 2px var(--wave-mid); }
-.btn-sm { min-height: 40px; padding: .5rem 1rem; font-size: .85rem; }
-
-/* Top bar */
-header.top { position: sticky; top: env(safe-area-inset-top, 0px); z-index: 30; background: rgba(248,246,241,.92); backdrop-filter: saturate(1.2) blur(12px); -webkit-backdrop-filter: saturate(1.2) blur(12px); border-bottom: 1px solid var(--line); }
-.top .wrap { display: flex; align-items: center; gap: 1.2rem; min-height: 68px; }
-.brand { display: flex; align-items: center; gap: .65rem; text-decoration: none; font-weight: 700; font-size: 1.08rem; color: var(--navy); margin-right: auto; cursor: pointer; }
-.brand img { width: 42px; height: 42px; border-radius: 50%; background: #fff; box-shadow: 0 0 0 1px var(--line), 0 4px 10px -4px rgba(28,47,92,.3); }
-.brand b { color: var(--teal); font-weight: 700; }
-.tabbar { display: flex; gap: .2rem; padding: .3rem; background: var(--paper-2); border-radius: 999px; }
-.tabbar a { position: relative; display: inline-flex; align-items: center; gap: .45rem; min-height: 40px; padding: .4rem .9rem; border-radius: 999px; font-size: .86rem; font-weight: 500; color: var(--muted); text-decoration: none; cursor: pointer; transition: color var(--t-fast), background-color var(--t-fast), box-shadow var(--t-fast); }
-.tabbar a .icon { width: 18px; height: 18px; }
-.tabbar a:hover { color: var(--navy); }
-.tabbar a[aria-current="page"] { background: var(--card); color: var(--navy); font-weight: 600; box-shadow: 0 2px 8px -2px rgba(28,47,92,.22); }
-.ig-link { display: inline-flex; align-items: center; gap: .4rem; font-size: .85rem; font-weight: 600; color: var(--navy); text-decoration: none; padding: .45rem .2rem; cursor: pointer; }
-
-/* Bottom bar (phone) */
-.bottombar { display: none; }
-@media (max-width: 880px) {
-  .tabbar, .ig-link { display: none; }
-  .bottombar { display: grid; grid-template-columns: repeat(5, 1fr); position: fixed; left: 0; right: 0; bottom: 0; z-index: 30; background: rgba(255,255,255,.96); backdrop-filter: blur(12px); -webkit-backdrop-filter: blur(12px); border-top: 1px solid var(--line); padding: 6px max(8px, env(safe-area-inset-right, 0px)) calc(6px + env(safe-area-inset-bottom, 0px)) max(8px, env(safe-area-inset-left, 0px)); }
-  .bottombar a { display: grid; justify-items: center; gap: 2px; min-height: 52px; padding: 6px 2px; border-radius: 14px; font-size: .7rem; font-weight: 500; color: var(--muted); text-decoration: none; cursor: pointer; }
-  .bottombar a .icon { width: 22px; height: 22px; }
-  .bottombar a[aria-current="page"] { color: var(--navy); font-weight: 600; background: var(--teal-soft); }
-  main { padding-bottom: calc(var(--nav-h) + 24px + env(safe-area-inset-bottom, 0px)); }
-}
-
-/* Views */
-.view { animation: enter var(--t) var(--ease-out); }
-@keyframes enter { from { transform: translateY(10px); } to { transform: none; } }
-.page-head { padding-block: clamp(2.2rem, 5vw, 3.6rem) 1.6rem; display: grid; gap: .7rem; max-width: 44rem; }
-.page-head p { color: var(--muted); font-size: 1.02rem; }
-.crumb { display: inline-flex; align-items: center; gap: .4rem; font-size: .8rem; font-weight: 600; color: var(--teal); letter-spacing: .02em; }
-.section { padding-block: clamp(2.6rem, 6vw, 4.5rem); }
-.sec-head { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: end; gap: 1rem; margin-bottom: 1.6rem; }
-.sec-head > div { display: grid; gap: .45rem; max-width: 36rem; }
-.sec-head p { color: var(--muted); }
-
-/* Clay surfaces */
-.clay { background: var(--card); border-radius: var(--r-lg); box-shadow: var(--clay); border: 2px solid #fff; }
-
-/* ===== HOME ===== */
-.hero { position: relative; overflow: hidden; padding-block: clamp(2.6rem, 6vw, 4.8rem) clamp(3rem, 7vw, 5.5rem); }
-.hero-bg { position: absolute; inset: 0; z-index: 0; pointer-events: none; }
-.hero-bg svg { position: absolute; }
-.hero .wrap { position: relative; z-index: 1; display: grid; grid-template-columns: 1.08fr .92fr; gap: clamp(2rem, 5vw, 4.5rem); align-items: center; }
-.hero-copy { display: grid; gap: 1.3rem; min-width: 0; }
-.hero-copy h1 em { font-style: normal; color: var(--teal); }
-.hero-copy .lede { font-size: 1.08rem; color: var(--muted); max-width: 31rem; }
-.hero-actions { display: flex; flex-wrap: wrap; gap: .75rem; }
-.hero-meta { display: flex; flex-wrap: wrap; gap: .5rem 1.4rem; font-size: .86rem; color: var(--muted); }
-.hero-meta span { display: inline-flex; align-items: center; gap: .4rem; }
-.hero-meta .icon { width: 17px; height: 17px; color: var(--teal); }
-
-.deck { position: relative; width: 100%; max-width: 440px; aspect-ratio: 1 / 1.06; justify-self: center; }
-.ig { position: absolute; inset: 0 0 auto 0; aspect-ratio: 1 / 1; max-width: 100%; border-radius: 26px; background: var(--paper); overflow: hidden; border: 3px solid #fff; box-shadow: var(--clay-hi); display: grid; place-content: center; gap: 1rem; padding: 14% 10%; text-align: center; transition: transform var(--t) var(--ease-out); }
-.ig::before { content: ""; position: absolute; width: 64%; height: 46%; left: -24%; top: -20%; border-radius: 50%; background: var(--wave); }
-.ig::after { content: ""; position: absolute; width: 80%; height: 42%; right: -32%; bottom: -22%; border-radius: 50%; background: var(--wave-mid); opacity: .75; }
-.ig .script { position: absolute; z-index: 1; left: 7%; top: 7%; font-size: .74rem; font-style: italic; color: var(--wave-deep); transform: rotate(-12deg); line-height: 1.15; text-align: left; }
-.ig .logo { position: absolute; z-index: 1; right: 6%; top: 5%; width: 18%; aspect-ratio: 1; border-radius: 50%; background: #fff url("logo-sm.png") center / 88% no-repeat; box-shadow: 0 0 0 1px var(--line); }
-.ig .de, .ig .tr { position: relative; z-index: 1; font-family: var(--font-display); line-height: 1.18; display: flex; gap: .55rem; justify-content: center; align-items: baseline; color: var(--ink); }
-.ig .de { font-size: clamp(1.3rem, 3vw, 1.85rem); }
-.ig .tr { font-size: clamp(1rem, 2.2vw, 1.3rem); }
-.ig .flag { width: 28px; height: 20px; transform: translateY(2px); }
-.deck .ig:nth-child(1) { transform: rotate(-7deg) translate(-6%, 4%) scale(.9); opacity: .9; }
-.deck .ig:nth-child(2) { transform: rotate(5deg) translate(6%, 3%) scale(.94); }
-.deck .ig:nth-child(3) { transform: none; }
-.deck a.ig { text-decoration: none; cursor: pointer; }
-.deck a.ig:hover { transform: translateY(-6px); }
-.deck-tag { position: absolute; z-index: 3; left: 50%; bottom: 0; transform: translateX(-50%); display: inline-flex; align-items: center; gap: .45rem; white-space: nowrap; background: var(--navy); color: #fff; font-size: .8rem; font-weight: 600; padding: .5rem .95rem; border-radius: 999px; box-shadow: 0 10px 24px -10px rgba(28,47,92,.7); }
-.deck-tag .icon { width: 16px; height: 16px; color: var(--sun); }
-
-.stats { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 1px; background: var(--line); border-radius: var(--r); overflow: hidden; box-shadow: var(--clay); }
-.stats div { background: var(--card); padding: 1.3rem 1.2rem; display: grid; gap: .1rem; }
-.stats b { font-family: var(--font-display); font-weight: 400; font-size: clamp(1.7rem, 3.4vw, 2.3rem); color: var(--navy); line-height: 1.1; font-variant-numeric: tabular-nums; }
-.stats span { font-size: .84rem; color: var(--muted); }
-
-.bento { display: grid; grid-template-columns: repeat(6, minmax(0, 1fr)); gap: 1.1rem; }
-.tile { position: relative; display: flex; flex-direction: column; gap: .8rem; padding: 1.5rem; border-radius: var(--r-lg); background: var(--card); border: 2px solid #fff; box-shadow: var(--clay); text-decoration: none; color: inherit; cursor: pointer; min-width: 0; overflow: hidden; transition: transform var(--t) var(--ease-out), box-shadow var(--t) var(--ease-out); }
-.tile:hover { transform: translateY(-4px); box-shadow: var(--clay-hi); }
-.tile:active { transform: translateY(-1px) scale(.99); }
-.tile .go { margin-top: auto; display: inline-flex; align-items: center; gap: .35rem; font-size: .86rem; font-weight: 600; color: var(--teal); }
-.tile .go .icon { width: 17px; height: 17px; transition: transform var(--t-fast) var(--ease-out); }
-.tile:hover .go .icon { transform: translateX(3px); }
-.tile p { color: var(--muted); font-size: .93rem; }
-.tile-head { display: flex; align-items: center; gap: .7rem; }
-.tile-head .badge-ico { width: 40px; height: 40px; border-radius: 13px; display: grid; place-items: center; flex: none; background: var(--teal-soft); color: var(--teal); }
-.t-pdf { grid-column: span 3; grid-row: span 2; background: var(--navy); border-color: var(--navy); color: #fff; }
-.t-pdf h3 { color: #fff; font-family: var(--font-display); font-weight: 400; font-size: clamp(1.7rem, 3vw, 2.2rem); }
-.t-pdf p { color: #CBD6E6; }
-.t-pdf .go { color: var(--sun); }
-.t-pdf .pill { align-self: flex-start; background: var(--sun); color: var(--navy); font-size: .74rem; font-weight: 700; letter-spacing: .08em; padding: .3rem .8rem; border-radius: 999px; }
-.t-pdf img { width: 74%; max-width: 100%; height: auto; align-self: center; border-radius: 14px; margin-block: .4rem; transform: rotate(-2deg); box-shadow: 0 20px 40px -18px rgba(0,0,0,.6); }
-.t-dict { grid-column: span 3; }
-.t-pflege { grid-column: span 3; }
-.t-test { grid-column: span 3; }
-.t-prog { grid-column: span 3; background: var(--sun-soft); border-color: var(--sun-soft); }
-.mini-list { display: grid; gap: .45rem; }
-.mini-list span { display: flex; justify-content: space-between; gap: .8rem; font-size: .9rem; padding: .45rem .7rem; background: var(--paper); border-radius: 10px; }
-.mini-list span i { font-style: normal; color: var(--muted); text-align: right; }
-.art-row { display: flex; flex-wrap: wrap; gap: .4rem; }
-.art-chip { display: inline-flex; align-items: center; gap: .35rem; font-size: .86rem; padding: .3rem .65rem .3rem .35rem; border-radius: 999px; background: var(--paper); }
-.art { display: inline-grid; place-items: center; min-width: 2.5em; height: 1.55em; padding: 0 .4em; font-size: .74rem; font-weight: 700; border-radius: 7px; color: #fff; letter-spacing: .02em; }
-.art.der { background: var(--a-der); } .art.die { background: var(--a-die); } .art.das { background: var(--a-das); } .art.pl { background: var(--a-pl); }
-.meter { height: 10px; border-radius: 999px; background: rgba(28,47,92,.1); overflow: hidden; }
-.meter i { display: block; height: 100%; width: 0; border-radius: inherit; background: var(--teal); transition: width .5s var(--ease-out); }
-.prog-num { font-family: var(--font-display); font-size: 2.2rem; color: var(--navy); line-height: 1; font-variant-numeric: tabular-nums; }
-
-.steps3 { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 1.1rem; counter-reset: st; }
-.step { display: grid; gap: .55rem; align-content: start; padding: 1.4rem 1.4rem 1.5rem; border-radius: var(--r); background: var(--paper-2); }
-.step::before { counter-increment: st; content: counter(st); width: 36px; height: 36px; border-radius: 50%; display: grid; place-items: center; background: var(--navy); color: #fff; font-weight: 700; font-size: .92rem; }
-.step p { color: var(--muted); font-size: .93rem; }
-
-.ig-band { display: grid; grid-template-columns: 1fr auto; gap: 1.5rem; align-items: center; padding: clamp(1.5rem, 4vw, 2.4rem); border-radius: var(--r-lg); background: var(--teal); color: #fff; }
-.ig-band h2 { color: #fff; }
-.ig-band p { color: #D9F0EC; margin-top: .5rem; max-width: 34rem; }
-.ig-band .times { display: flex; gap: .5rem; flex-wrap: wrap; margin-top: .9rem; }
-.ig-band .times span { display: inline-flex; align-items: center; gap: .4rem; background: rgba(0,0,0,.2); padding: .35rem .8rem; border-radius: 999px; font-size: .84rem; font-weight: 600; font-variant-numeric: tabular-nums; }
-.ig-band .btn { background: #fff; color: var(--teal); }
-
-/* ===== GÜNLÜK ===== */
-.daily-layout { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, .9fr); gap: clamp(1.6rem, 4vw, 3rem); align-items: start; padding-bottom: 3rem; }
-.daily-card { display: grid; gap: 1.1rem; padding: clamp(1rem, 3vw, 1.5rem); }
-.daily-card .ig { position: relative; inset: auto; }
-.daily-top { display: flex; justify-content: space-between; align-items: center; gap: 1rem; font-size: .86rem; color: var(--muted); padding-inline: .3rem; }
-.daily-top b { color: var(--navy); font-weight: 600; }
-.daily-ctrl { display: flex; gap: .6rem; justify-content: space-between; flex-wrap: wrap; }
-.info { display: grid; gap: 1rem; }
-.info-block { padding: 1.3rem 1.4rem; border-radius: var(--r); background: var(--card); border: 2px solid #fff; box-shadow: var(--clay); display: grid; gap: .45rem; }
-.info-block .lbl { font-size: .76rem; font-weight: 600; letter-spacing: .08em; text-transform: uppercase; color: var(--teal); }
-.info-block .ex-de { font-size: 1.05rem; font-weight: 500; color: var(--ink); }
-.week { display: grid; gap: .5rem; }
-.week button { display: flex; justify-content: space-between; align-items: center; gap: 1rem; width: 100%; min-height: 50px; padding: .6rem .9rem; border: 0; border-radius: 12px; background: var(--paper); font: 500 .9rem var(--font-body); color: var(--ink); text-align: left; cursor: pointer; transition: background-color var(--t-fast); }
-.week button:hover { background: var(--wave); }
-.week button[aria-current="true"] { background: var(--teal-soft); color: var(--teal); font-weight: 600; }
-.week button small { color: var(--muted); font-size: .78rem; white-space: nowrap; font-variant-numeric: tabular-nums; }
-
-/* ===== PDF ===== */
-.pdf-hero { display: grid; grid-template-columns: .9fr 1.1fr; gap: clamp(1.8rem, 5vw, 3.5rem); align-items: center; background: var(--navy); color: #fff; border-radius: 32px; padding: clamp(1.4rem, 4vw, 3rem); margin-top: 1rem; }
-.pdf-hero img { width: 100%; max-width: 100%; height: auto; border-radius: 18px; display: block; box-shadow: 0 30px 60px -24px rgba(0,0,0,.6); }
-.pdf-copy { display: grid; gap: 1.1rem; min-width: 0; }
-.pdf-copy .pill { justify-self: start; background: var(--sun); color: var(--navy); font-weight: 700; font-size: .78rem; letter-spacing: .08em; padding: .35rem .9rem; border-radius: 999px; }
-.pdf-copy h1 { color: #fff; }
-.pdf-copy .sub { color: #A9DCF2; font-weight: 600; font-size: 1.1rem; }
-.facts { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: .7rem; }
-.facts div { background: rgba(255,255,255,.08); border-radius: 14px; padding: .85rem .6rem; text-align: center; }
-.facts b { display: block; font-family: var(--font-display); font-weight: 400; font-size: 1.8rem; color: var(--sun); line-height: 1.1; font-variant-numeric: tabular-nums; }
-.facts span { font-size: .78rem; color: #D7E1EE; }
-.checks { list-style: none; margin: 0; padding: 0; display: grid; gap: .5rem; font-size: .94rem; color: #E6ECF4; }
-.checks li { display: flex; gap: .6rem; }
-.checks .icon { color: var(--sun); margin-top: 3px; width: 18px; height: 18px; }
-.how { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 1rem; counter-reset: h; }
-.how div { padding: 1.3rem; border-radius: var(--r); background: var(--card); border: 2px solid #fff; box-shadow: var(--clay); display: grid; gap: .4rem; align-content: start; }
-.how div::before { counter-increment: h; content: counter(h); width: 34px; height: 34px; border-radius: 50%; display: grid; place-items: center; background: var(--sun); color: var(--navy); font-weight: 700; }
-.how p { color: var(--muted); font-size: .92rem; }
-.how code { font: 600 .9em var(--font-body); background: var(--sun-soft); padding: .05rem .4rem; border-radius: 6px; color: var(--navy); }
-.sample { border-radius: var(--r-lg); background: var(--card); box-shadow: var(--clay); border: 2px solid #fff; padding: clamp(1.3rem, 3.5vw, 2.2rem); display: grid; gap: 1.2rem; }
-.sample-head { display: flex; flex-wrap: wrap; justify-content: space-between; gap: .6rem; align-items: baseline; border-bottom: 1px solid var(--line); padding-bottom: 1rem; }
-.sample-head .lek { font-size: .82rem; font-weight: 600; color: #9A2B2B; letter-spacing: .04em; }
-.sample-head h3 { font-size: 1.35rem; }
-.verbs { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: .9rem 1.6rem; }
-.verb { display: grid; gap: .2rem; padding-bottom: .9rem; border-bottom: 1px dashed var(--line); min-width: 0; }
-.verb b { font-size: 1.02rem; color: var(--navy); }
-.verb .reg { font-size: .8rem; font-weight: 600; color: #9A2B2B; }
-.verb .ex { font-size: .88rem; color: var(--muted); font-style: italic; }
-
-/* ===== LISTS (deyimler, pflege) ===== */
-.toolbar { position: sticky; top: calc(env(safe-area-inset-top, 0px) + 68px); z-index: 10; display: flex; flex-wrap: wrap; gap: .7rem; align-items: center; padding-block: .8rem; margin-bottom: 1rem; background: var(--paper); }
-.search { flex: 1 1 260px; position: relative; min-width: 0; }
-.search .icon { position: absolute; left: 1rem; top: 50%; transform: translateY(-50%); color: var(--muted); pointer-events: none; }
-.search input { width: 100%; min-height: 50px; padding: .7rem 1rem .7rem 2.8rem; border-radius: 999px; border: 2px solid var(--line); background: var(--card); font: 400 1rem var(--font-body); color: var(--ink); transition: border-color var(--t-fast), box-shadow var(--t-fast); }
-.search input:focus { outline: none; border-color: var(--teal); box-shadow: 0 0 0 4px var(--teal-soft); }
-.chips { display: flex; flex-wrap: wrap; gap: .4rem; }
-.chip { display: inline-flex; align-items: center; gap: .35rem; min-height: 42px; padding: .4rem .95rem; border-radius: 999px; border: 2px solid var(--line); background: var(--card); font: 500 .86rem var(--font-body); color: var(--navy); cursor: pointer; transition: background-color var(--t-fast), border-color var(--t-fast), color var(--t-fast); }
-.chip:hover { border-color: var(--wave-mid); }
-.chip[aria-pressed="true"] { background: var(--navy); border-color: var(--navy); color: #fff; }
-.count { font-size: .84rem; color: var(--muted); font-variant-numeric: tabular-nums; margin-left: auto; }
-.grid2 { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 1rem; padding-bottom: 3rem; }
-.grid3 { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 1rem; padding-bottom: 3rem; }
-.entry { position: relative; display: grid; gap: .5rem; align-content: start; padding: 1.25rem 1.3rem; border-radius: var(--r); background: var(--card); border: 2px solid #fff; box-shadow: var(--clay); min-width: 0; transition: box-shadow var(--t-fast); }
-.entry.learned { background: #FBFDFC; box-shadow: var(--clay), inset 0 0 0 2px var(--teal-soft); }
-.entry-top { display: flex; justify-content: space-between; align-items: center; gap: .6rem; }
-.tag { font-size: .7rem; font-weight: 600; letter-spacing: .06em; text-transform: uppercase; padding: .2rem .6rem; border-radius: 999px; background: var(--wave); color: var(--wave-deep); }
-.tag.is { background: var(--teal-soft); color: var(--teal); }
-.entry .de { font-weight: 600; font-size: 1.07rem; color: var(--navy); display: flex; gap: .55rem; align-items: baseline; }
-.entry .tr { display: flex; gap: .55rem; align-items: baseline; }
-.entry .flag { width: 22px; height: 15px; transform: translateY(2px); }
-.entry .ex { font-size: .88rem; color: var(--muted); border-top: 1px dashed var(--line); padding-top: .55rem; margin-top: .15rem; }
-.entry .ex i { color: var(--ink); font-style: normal; display: block; margin-bottom: .2rem; }
-.learn { display: inline-flex; align-items: center; gap: .35rem; min-height: 36px; padding: .3rem .7rem; border-radius: 999px; border: 2px solid var(--line); background: var(--card); font: 600 .76rem var(--font-body); color: var(--muted); cursor: pointer; transition: all var(--t-fast); white-space: nowrap; }
-.learn .icon { width: 15px; height: 15px; }
-.learn:hover { border-color: var(--teal); color: var(--teal); }
-.learn[aria-pressed="true"] { background: var(--teal); border-color: var(--teal); color: #fff; }
-.empty { grid-column: 1 / -1; padding: 2.4rem 1.5rem; text-align: center; color: var(--muted); background: var(--card); border-radius: var(--r); box-shadow: var(--clay); display: grid; gap: .8rem; justify-items: center; }
-.hide-art .art-slot:not(.shown) .art { background: var(--paper-2); color: transparent; box-shadow: inset 0 0 0 2px var(--line); }
-.hide-art .art-slot:not(.shown) .art::after { content: "?"; color: var(--muted); position: absolute; }
-.art-slot { position: relative; display: inline-grid; place-items: center; background: none; border: 0; padding: 0; cursor: pointer; }
-.art-slot .art { position: relative; display: inline-grid; }
-.legend { display: flex; flex-wrap: wrap; gap: .5rem 1.1rem; font-size: .82rem; color: var(--muted); }
-.legend span { display: inline-flex; gap: .4rem; align-items: center; }
-
-/* ===== TEST ===== */
-.quiz { max-width: 760px; margin: 0 auto 3rem; padding: clamp(1.3rem, 4vw, 2.4rem); display: grid; gap: 1.2rem; }
-.quiz-top { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: .8rem; }
-.bar { height: 10px; border-radius: 999px; background: var(--wave); overflow: hidden; }
-.bar i { display: block; height: 100%; width: 0; background: var(--teal); border-radius: inherit; transition: width .35s var(--ease-out); }
-.score { font-size: .88rem; color: var(--muted); font-variant-numeric: tabular-nums; }
-.score b { color: var(--navy); }
-.q { font-family: var(--font-display); font-size: clamp(1.4rem, 3.4vw, 2rem); color: var(--ink); text-align: center; padding: 1.5rem .8rem; background: var(--paper); border-radius: 20px; display: flex; gap: .6rem; justify-content: center; align-items: baseline; flex-wrap: wrap; }
-.q .flag { transform: translateY(2px); }
-.q-hint { text-align: center; font-size: .86rem; color: var(--muted); }
-.opts { display: grid; grid-template-columns: 1fr 1fr; gap: .7rem; }
-.opts.three { grid-template-columns: repeat(3, 1fr); }
-.opt { min-height: 58px; padding: .7rem 1rem; border-radius: 16px; border: 2px solid var(--line); background: var(--card); text-align: left; font: 500 .96rem var(--font-body); color: var(--ink); cursor: pointer; display: flex; align-items: center; gap: .7rem; transition: border-color var(--t-fast), background-color var(--t-fast), transform var(--t-fast); }
-.opt:hover:not(:disabled) { border-color: var(--wave-mid); background: #FBFCFE; }
-.opt:active:not(:disabled) { transform: scale(.98); }
-.opt:disabled { cursor: default; }
-.opt kbd { font: 600 .72rem var(--font-body); color: var(--muted); border: 1.5px solid var(--line); border-radius: 6px; padding: .05rem .4rem; flex: none; }
-.opt .mark { margin-left: auto; width: 20px; height: 20px; flex: none; }
-.opt.right { border-color: var(--ok); background: var(--ok-soft); color: #0E4F30; }
-.opt.wrong { border-color: var(--bad); background: var(--bad-soft); color: #7A1F1B; }
-.feedback { min-height: 1.6em; text-align: center; font-weight: 600; }
-.feedback.ok { color: var(--ok); } .feedback.no { color: var(--bad); }
-.quiz-foot { display: flex; flex-wrap: wrap; justify-content: space-between; gap: .7rem; }
-.done { text-align: center; display: grid; gap: .9rem; justify-items: center; padding: 1rem 0; }
-.done .big { font-family: var(--font-display); font-size: 3.4rem; color: var(--teal); line-height: 1; font-variant-numeric: tabular-nums; }
-.best { display: inline-flex; align-items: center; gap: .4rem; font-size: .85rem; color: var(--muted); }
-
-footer { border-top: 1px solid var(--line); padding-block: 2rem; font-size: .85rem; color: var(--muted); }
-footer .wrap { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 1rem; align-items: center; }
-footer a { color: var(--navy); font-weight: 600; cursor: pointer; }
-
-.toast { position: fixed; left: 50%; bottom: calc(24px + env(safe-area-inset-bottom, 0px)); transform: translate(-50%, 20px); z-index: 50; background: var(--navy); color: #fff; padding: .7rem 1.1rem; border-radius: 999px; font-size: .88rem; font-weight: 500; box-shadow: 0 14px 30px -12px rgba(28,47,92,.6); opacity: 0; pointer-events: none; transition: opacity var(--t), transform var(--t) var(--ease-out); }
-.toast.show { opacity: 1; transform: translate(-50%, 0); }
-@media (max-width: 880px) { .toast { bottom: calc(var(--nav-h) + 24px + env(safe-area-inset-bottom, 0px)); } }
-
-.pillars { display: grid; grid-template-columns: 1fr 1fr; gap: 1.2rem; }
-.pillar { display: flex; flex-direction: column; gap: .8rem; padding: clamp(1.4rem, 3.5vw, 2.2rem); border-radius: var(--r-lg); background: var(--card); border: 2px solid #fff; box-shadow: var(--clay); text-decoration: none; color: inherit; cursor: pointer; min-width: 0; transition: transform var(--t) var(--ease-out), box-shadow var(--t) var(--ease-out); }
-.pillar:hover { transform: translateY(-4px); box-shadow: var(--clay-hi); }
-.pillar.alt { background: var(--navy); border-color: var(--navy); color: #fff; }
-.pillar h3 { font-family: var(--font-display); font-weight: 400; font-size: clamp(1.5rem, 2.8vw, 1.9rem); }
-.pillar h3 small { display: block; font-family: var(--font-body); font-size: .85rem; font-weight: 600; color: var(--teal); margin-top: .3rem; letter-spacing: .02em; }
-.pillar.alt h3 { color: #fff; }
-.pillar.alt h3 small { color: #8FD8CF; }
-.pillar p { color: var(--muted); }
-.pillar.alt p { color: #CBD6E6; }
-.pillar ul { list-style: none; margin: 0; padding: 0; display: grid; gap: .45rem; }
-.pillar li { position: relative; padding-left: 1.4rem; font-size: .93rem; }
-.pillar li::before { content: ""; position: absolute; left: 0; top: .55em; width: .6rem; height: .6rem; border-radius: 50%; background: var(--teal); }
-.pillar.alt li::before { background: var(--sun); }
-.pillar-ico { width: 48px; height: 48px; border-radius: 15px; display: grid; place-items: center; background: var(--teal-soft); color: var(--teal); }
-.pillar.alt .pillar-ico { background: rgba(255,255,255,.12); color: var(--sun); }
-.pillar .go { margin-top: auto; padding-top: .4rem; display: inline-flex; align-items: center; gap: .35rem; font-size: .9rem; font-weight: 600; color: var(--teal); }
-.pillar.alt .go { color: var(--sun); }
-@media (max-width: 760px) { .pillars { grid-template-columns: 1fr; } }
-
-/* ===== VIDEOLAR ===== */
-.player-wrap { display: grid; grid-template-columns: minmax(0, 1.55fr) minmax(0, 1fr); gap: clamp(1.2rem, 3vw, 2rem); align-items: start; margin-bottom: 2.4rem; }
-.player { position: relative; width: 100%; max-width: 100%; aspect-ratio: 16 / 9; border-radius: var(--r-lg); overflow: hidden; background: var(--navy); box-shadow: var(--clay-hi); }
-.player.is-short { aspect-ratio: 9 / 16; max-width: 380px; margin-inline: auto; }
-.player iframe { position: absolute; inset: 0; width: 100%; height: 100%; border: 0; }
-.player .poster { position: absolute; inset: 0; width: 100%; height: 100%; border: 0; padding: 0; cursor: pointer; background: var(--navy); }
-.player .poster img { width: 100%; height: 100%; object-fit: cover; display: block; opacity: .92; transition: opacity var(--t-fast); }
-.player .poster:hover img { opacity: 1; }
-.play-btn { position: absolute; left: 50%; top: 50%; transform: translate(-50%, -50%); width: 78px; height: 78px; border-radius: 50%; display: grid; place-items: center; background: rgba(255,255,255,.95); color: var(--navy); box-shadow: 0 10px 30px -8px rgba(0,0,0,.5); transition: transform var(--t-fast) var(--ease-out); }
-.play-btn svg { width: 30px; height: 30px; fill: currentColor; stroke: none; margin-left: 4px; }
-.player .poster:hover .play-btn { transform: translate(-50%, -50%) scale(1.06); }
-.now { display: grid; gap: .8rem; align-content: start; min-width: 0; }
-.now .kind { justify-self: start; }
-.now h2 { font-family: var(--font-body); font-weight: 600; font-size: clamp(1.2rem, 2.4vw, 1.55rem); line-height: 1.3; overflow-wrap: anywhere; }
-.now .meta { display: flex; flex-wrap: wrap; gap: .3rem 1rem; font-size: .88rem; color: var(--muted); font-variant-numeric: tabular-nums; }
-.now .meta span { display: inline-flex; align-items: center; gap: .35rem; }
-.now .meta .icon { width: 16px; height: 16px; }
-.now-actions { display: flex; flex-wrap: wrap; gap: .6rem; margin-top: .4rem; }
-.btn-yt { background: #CC0000; color: #fff; box-shadow: 0 6px 14px -8px rgba(0,0,0,.4); }
-.btn-yt:hover { background: #B30000; }
-.vgrid { display: grid; grid-template-columns: repeat(auto-fill, minmax(240px, 1fr)); gap: 1.2rem; padding-bottom: 3rem; }
-.vcard { display: grid; gap: .6rem; align-content: start; padding: 0; border: 0; background: none; text-align: left; font: inherit; color: inherit; cursor: pointer; min-width: 0; }
-.vthumb { position: relative; aspect-ratio: 16 / 9; border-radius: 16px; overflow: hidden; background: var(--wave); box-shadow: var(--clay); }
-.vthumb img { width: 100%; height: 100%; object-fit: cover; display: block; transition: transform var(--t) var(--ease-out); }
-.vcard:hover .vthumb img { transform: scale(1.04); }
-.vthumb .badge { position: absolute; left: 8px; bottom: 8px; display: inline-flex; align-items: center; gap: .3rem; padding: .2rem .55rem; border-radius: 7px; background: rgba(22,24,29,.82); color: #fff; font-size: .74rem; font-weight: 600; }
-.vthumb .badge svg { width: 12px; height: 12px; fill: currentColor; stroke: none; }
-.vcard[aria-current="true"] .vthumb { outline: 3px solid var(--teal); outline-offset: 3px; }
-.vcard[aria-current="true"] .vthumb::after { content: "Oynatılıyor"; position: absolute; right: 8px; top: 8px; padding: .2rem .55rem; border-radius: 7px; background: var(--teal); color: #fff; font-size: .74rem; font-weight: 600; }
-.vtitle { font-weight: 600; font-size: .95rem; line-height: 1.4; color: var(--ink); display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden; }
-.vmeta { font-size: .8rem; color: var(--muted); font-variant-numeric: tabular-nums; }
-.skel { border-radius: 16px; background: linear-gradient(90deg, var(--paper-2), #fff, var(--paper-2)); background-size: 200% 100%; animation: shimmer 1.2s linear infinite; }
-@keyframes shimmer { to { background-position: -200% 0; } }
-.yt-band { display: grid; grid-template-columns: minmax(0, .85fr) minmax(0, 1.15fr); gap: clamp(1.4rem, 4vw, 2.6rem); align-items: center; padding: clamp(1.4rem, 4vw, 2.4rem); border-radius: var(--r-lg); background: var(--card); border: 2px solid #fff; box-shadow: var(--clay); }
-.yt-band h2 { margin-bottom: .6rem; }
-.yt-band p { color: var(--muted); max-width: 30rem; }
-.yt-band .hero-actions { margin-top: 1.2rem; }
-.yt-mini { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: .8rem; }
-.yt-mini .vtitle { font-size: .84rem; }
-@media (max-width: 880px) { .player-wrap, .yt-band { grid-template-columns: 1fr; } }
-@media (max-width: 640px) { .yt-mini { grid-template-columns: 1fr 1fr; } .yt-mini .vcard:nth-child(3) { display: none; } }
-
-@media (prefers-reduced-motion: reduce) { *, *::before, *::after { animation: none !important; transition: none !important; scroll-behavior: auto !important; } }
-
-/* Responsive */
-@media (max-width: 1024px) {
-  .grid3 { grid-template-columns: repeat(2, minmax(0, 1fr)); }
-}
-@media (max-width: 880px) {
-  .hero .wrap, .pdf-hero, .daily-layout { grid-template-columns: 1fr; }
-  .deck { max-width: 360px; margin-top: .5rem; }
-  .bento { grid-template-columns: 1fr 1fr; }
-  .t-pdf { grid-column: 1 / -1; grid-row: auto; }
-  .t-dict, .t-pflege, .t-test, .t-prog { grid-column: span 1; }
-  .stats { grid-template-columns: repeat(2, minmax(0, 1fr)); }
-  .pdf-hero img { max-width: 420px; margin-inline: auto; }
-  .toolbar { top: calc(env(safe-area-inset-top, 0px) + 68px); }
-}
-@media (max-width: 640px) {
-  .bento, .steps3, .how, .verbs, .grid2, .grid3, .opts { grid-template-columns: 1fr; }
-  .t-dict, .t-pflege, .t-test, .t-prog { grid-column: 1 / -1; }
-  .ig-band { grid-template-columns: 1fr; }
-  .opts.three { grid-template-columns: repeat(3, 1fr); }
-  .brand span { display: none; }
-  .t-pdf img { width: 88%; }
-  .count { margin-left: 0; width: 100%; }
-}
+<title>Medideutschmit: gündelik hayat ve sağlık için Almanca dersleri</title>
+<meta name="description" content="Türkçe açıklamalı Almanca dersleri: YouTube'da ders videoları, ücretsiz 43 sayfalık Umgangssprache PDF'i, deyim ve sağlık sözlüğü, kelime testi.">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Medideutschmit: gündelik hayat ve sağlık için Almanca">
+<meta property="og:description" content="Ders videoları, ücretsiz PDF, deyim ve sağlık sözlüğü. Türkçe açıklamalı.">
+<meta property="og:image" content="share.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="logo-sm.png" type="image/png">
+<meta name="theme-color" content="#ffffff">
+<meta name="site-kind" content="other">
+<meta name="page-type" content="service">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Schibsted+Grotesk:wght@400..700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/system.css">
+<link rel="stylesheet" href="assets/ui/cards.css">
+<link rel="stylesheet" href="assets/motion/motion.css">
+<link rel="stylesheet" href="assets/backgrounds/backgrounds.css">
+<link rel="stylesheet" href="assets/layout/layout.css">
+<link rel="stylesheet" href="assets/icons/icon.css">
+<style>:root { --p-bg:#ffffff; --p-surface:#f4f2ed; --p-ink:#1c2f5c; --p-muted:#5e6d8f; --p-accent:#127c74; --p-accent-ink:#ffffff; --p-action:#127c74; --p-action-ink:#ffffff; --p-inv-bg:#1c2f5c; --p-inv-surface:#293c67; --p-inv-ink:#ffffff; --p-inv-muted:#a1abc0; --p-inv-accent:#ffffff; --p-inv-accent-ink:#1c2f5c; --p-inv-action:#ffffff; --p-inv-action-ink:#1c2f5c; --font-display:"Schibsted Grotesk",system-ui,sans-serif; --font-text:"Schibsted Grotesk",system-ui,sans-serif; --display-weight:400; --display-tracking:-0.035em; --display-tracking-xl:-0.042em; --ly-scale:0.98; }</style>
+<script>document.documentElement.classList.add('m-enter');setTimeout(()=>document.documentElement.classList.add('m-enter-done'),700)</script>
+<script src="assets/backgrounds/backgrounds.js"></script>
+<script>document.documentElement.classList.add('mo-js');setTimeout(()=>document.documentElement.classList.add('mo-safe'),2500)</script>
+<link rel="modulepreload" href="assets/moments/moments.js">
+<link rel="modulepreload" href="assets/moments/lib.js">
+<link rel="modulepreload" href="assets/moments/pinned-chapters/moment.js">
+<script>
+  /* old tab links (site/#deyimler, #pflege ...) now live on app.html */
+  (function () {
+    var h = location.hash.replace("#", ""), tools = { gunluk: 1, deyimler: 1, saglik: 1, pflege: 1, videolar: 1, test: 1, paylasimlar: 1, ana: 0 };
+    if (tools[h]) location.replace("app.html#" + (h === "pflege" ? "saglik" : h));
+  })();
+</script>
+<style>
+  .nav__logo img { width: 38px; height: 38px; border-radius: 50%; display: block; }
+  .nav__logo { display: inline-flex; align-items: center; gap: 10px; }
+  #alanlar .panel, #dersler .panel { --p-h: 300px; }
+  #dersler .panel { --p-h: 220px; }
+  .level-card { background: var(--p-surface); border-radius: var(--r-lg); padding: var(--s-6) var(--s-5); display: grid; gap: var(--s-3); align-content: start; min-height: 300px; text-decoration: none; color: inherit; }
+  .level-card__lvl { font-size: clamp(3rem, 2rem + 3vw, 5rem); line-height: 1; letter-spacing: -0.04em; color: var(--p-accent); }
+  .level-card h3, .level-card p { margin: 0; }
+  .lesson__meta { color: var(--muted); font-size: var(--t-small); }
+  .pdf__cover { margin: 0; border-radius: var(--r-lg); overflow: hidden; height: min(600px, var(--ly-fit, 600px)); background: var(--p-surface); display: grid; place-items: center; }
+  .pdf__cover img { max-height: 90%; max-width: 90%; width: auto; height: auto; object-fit: contain; box-shadow: 0 18px 40px -20px rgba(0,0,0,.28); border-radius: 6px; }
+  .tools__photo { margin: 0; border-radius: var(--r-lg); overflow: hidden; height: min(580px, var(--ly-fit, 580px)); }
+  .tools__photo img { width: 100%; height: 100%; object-fit: cover; display: block; }
+  .rows a.rows__name { text-decoration: none; color: inherit; }
+  .rows .rows__name small { display: block; font-weight: 400; color: var(--muted); font-size: var(--t-small); }
+  .socials a { display: inline-flex; width: 36px; height: 36px; align-items: center; justify-content: center; color: inherit; }
+  .socials .ic { width: 20px; height: 20px; }
+  @media (max-width: 1023px) {
+    .pdf__cover, .tools__photo { height: auto; aspect-ratio: 4 / 3; margin-top: var(--s-7); }
+    .pdf__cover { aspect-ratio: auto; padding: 8% 0; }
+    .pdf__cover img { max-height: none; width: 64%; }
+  }
+  @media (max-width: 479px) { .nav__actions .btn { display: none; } }
+  @media (max-width: 639px) { #alanlar .panel { --p-h: 200px; } #dersler .panel { --p-h: 180px; } }
+  .credits > summary::after { content: "Kaynaklar"; }
+  #dersler .card h3 { margin-top: var(--s-4, 16px); }
 </style>
+</head>
+<body>
+<!-- type: service (site-kind other): Türkçe açıklamalı Almanca dersleri, gündelik hayat ve sağlık
+     deal: hero film, nav nav-split, close close-type, footer footer-dark, rhythm space, buttons tonal, mark initial (the client's logo in its place), grounds none
+     palette: the client's own colours (logo navy #1C2F5C, teal #127C74), start.mjs brand; Schibsted Grotesk
+     moments: pinned-chapters in #yol (three study steps, each with its own picture) -->
 
-<svg width="0" height="0" style="position:absolute" aria-hidden="true">
-  <symbol id="f-de" viewBox="0 0 30 21"><rect width="30" height="7" fill="#000"/><rect y="7" width="30" height="7" fill="#DD0000"/><rect y="14" width="30" height="7" fill="#FFCE00"/></symbol>
-  <symbol id="f-tr" viewBox="0 0 30 21"><rect width="30" height="21" fill="#E30A17"/><circle cx="11.5" cy="10.5" r="5.2" fill="#fff"/><circle cx="12.9" cy="10.5" r="4.2" fill="#E30A17"/><path d="M17.4 10.5l3.6-1.2-2.2 3.1v-3.8l2.2 3.1z" fill="#fff"/></symbol>
-  <symbol id="i-home" viewBox="0 0 24 24"><path d="M3.5 10.5L12 4l8.5 6.5V20a1 1 0 01-1 1H15v-6h-6v6H4.5a1 1 0 01-1-1z"/></symbol>
-  <symbol id="i-sun" viewBox="0 0 24 24"><circle cx="12" cy="12" r="4"/><path d="M12 2.5v2M12 19.5v2M2.5 12h2M19.5 12h2M5.3 5.3l1.4 1.4M17.3 17.3l1.4 1.4M5.3 18.7l1.4-1.4M17.3 6.7l1.4-1.4"/></symbol>
-  <symbol id="i-gift" viewBox="0 0 24 24"><rect x="3.5" y="8" width="17" height="4" rx="1"/><path d="M5 12v8.5h14V12M12 8v12.5M12 8S10.5 3.5 8 4.2 8.5 8 12 8zM12 8s1.5-4.5 4-3.8S15.5 8 12 8z"/></symbol>
-  <symbol id="i-book" viewBox="0 0 24 24"><path d="M12 6.5C10.5 5 8 4.5 4 4.5v14c4 0 6.5.5 8 2 1.5-1.5 4-2 8-2v-14c-4 0-6.5.5-8 2z"/><path d="M12 6.5v14"/></symbol>
-  <symbol id="i-steth" viewBox="0 0 24 24"><path d="M6 3.5v5a4 4 0 008 0v-5"/><path d="M10 12.5v2a5 5 0 0010 0v-2"/><circle cx="20" cy="10.5" r="2"/></symbol>
-  <symbol id="i-target" viewBox="0 0 24 24"><circle cx="12" cy="12" r="8.5"/><circle cx="12" cy="12" r="4.5"/><circle cx="12" cy="12" r=".8" fill="currentColor"/></symbol>
-  <symbol id="i-search" viewBox="0 0 24 24"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.5-3.5"/></symbol>
-  <symbol id="i-left" viewBox="0 0 24 24"><path d="M15 6l-6 6 6 6"/></symbol>
-  <symbol id="i-right" viewBox="0 0 24 24"><path d="M9 6l6 6-6 6"/></symbol>
-  <symbol id="i-arrow" viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></symbol>
-  <symbol id="i-check" viewBox="0 0 24 24"><path d="M5 12.5l4.5 4.5L19 7.5"/></symbol>
-  <symbol id="i-x" viewBox="0 0 24 24"><path d="M6 6l12 12M18 6L6 18"/></symbol>
-  <symbol id="i-insta" viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r=".6" fill="currentColor"/></symbol>
-  <symbol id="i-clock" viewBox="0 0 24 24"><circle cx="12" cy="12" r="8.5"/><path d="M12 7.5V12l3 2"/></symbol>
-  <symbol id="i-copy" viewBox="0 0 24 24"><rect x="8" y="8" width="12" height="12" rx="2.5"/><path d="M16 8V6a2 2 0 00-2-2H6a2 2 0 00-2 2v8a2 2 0 002 2h2"/></symbol>
-  <symbol id="i-redo" viewBox="0 0 24 24"><path d="M20 11a8 8 0 10-2.3 5.7"/><path d="M20 4v7h-7"/></symbol>
-  <symbol id="i-eye" viewBox="0 0 24 24"><path d="M2.5 12S6 5.5 12 5.5 21.5 12 21.5 12 18 18.5 12 18.5 2.5 12 2.5 12z"/><circle cx="12" cy="12" r="3"/></symbol>
-  <symbol id="i-trophy" viewBox="0 0 24 24"><path d="M7.5 4h9v5a4.5 4.5 0 01-9 0z"/><path d="M7.5 6H4.5a3 3 0 003 4M16.5 6h3a3 3 0 01-3 4M12 13.5V17M8.5 20.5h7M9.5 17h5v3.5h-5z"/></symbol>
-  <symbol id="i-cal" viewBox="0 0 24 24"><rect x="3.5" y="5" width="17" height="15.5" rx="2.5"/><path d="M3.5 10h17M8 3v4M16 3v4"/></symbol>
-  <symbol id="i-play" viewBox="0 0 24 24"><path d="M7 4.5v15l13-7.5z"/></symbol>
-  <symbol id="i-video" viewBox="0 0 24 24"><rect x="2.5" y="5.5" width="19" height="13" rx="3.5"/><path d="M10 9.2v5.6l4.8-2.8z"/></symbol>
-  <symbol id="i-eye2" viewBox="0 0 24 24"><path d="M2.5 12S6 5.5 12 5.5 21.5 12 21.5 12 18 18.5 12 18.5 2.5 12 2.5 12z"/><circle cx="12" cy="12" r="3"/></symbol>
-  <symbol id="i-spark" viewBox="0 0 24 24"><path d="M12 3l1.8 5.2L19 10l-5.2 1.8L12 17l-1.8-5.2L5 10l5.2-1.8z"/></symbol>
-</svg>
-
-<a class="skip" href="#main">İçeriğe geç</a>
-
-<header class="top">
-  <div class="wrap">
-    <a class="brand" href="#ana"><img src="logo-sm.png" alt="" width="42" height="42"><span>Medideutsch<b>mit</b></span><span class="sr">Ana sayfa</span></a>
-    <nav class="tabbar" aria-label="Bölümler">
-      <a href="#ana" data-route="ana"><svg class="icon" aria-hidden="true"><use href="#i-home"/></svg>Ana sayfa</a>
-      <a href="#gunluk" data-route="gunluk"><svg class="icon" aria-hidden="true"><use href="#i-sun"/></svg>Günlük</a>
-      <a href="#deyimler" data-route="deyimler"><svg class="icon" aria-hidden="true"><use href="#i-book"/></svg>Deyimler</a>
-      <a href="#saglik" data-route="saglik"><svg class="icon" aria-hidden="true"><use href="#i-steth"/></svg>Sağlık</a>
-      <a href="#videolar" data-route="videolar"><svg class="icon" aria-hidden="true"><use href="#i-video"/></svg>Videolar</a>
-      <a href="#test" data-route="test"><svg class="icon" aria-hidden="true"><use href="#i-target"/></svg>Test</a>
-      <a href="#pdf" data-route="pdf"><svg class="icon" aria-hidden="true"><use href="#i-gift"/></svg>PDF</a>
+<header class="nav nav--split">
+  <div class="wrap nav__bar">
+    <a class="skip-link" href="#top">İçeriğe geç</a>
+    <a class="nav__logo" href="#top"><img src="logo-sm.png" alt="" width="38" height="38">Medideutschmit</a>
+    <nav class="nav__links" aria-label="Ana menü">
+      <div class="nav__item"><a class="nav__link" href="#alanlar">İki alan</a></div>
+      <div class="nav__item"><a class="nav__link" href="#dersler">Dersler</a></div>
+      <div class="nav__item"><a class="nav__link" href="#sinav">Sınav hazırlığı</a></div>
+      <div class="nav__item"><a class="nav__link" href="#araclar">Sözlük</a></div>
+      <div class="nav__item"><a class="nav__link" href="#pdf">PDF</a></div>
     </nav>
-    <a class="ig-link" href="https://www.instagram.com/medideutschmith/" target="_blank" rel="noopener"><svg class="icon" aria-hidden="true"><use href="#i-insta"/></svg>Instagram</a>
+    <div class="nav__actions">
+      <a class="nav__link" href="https://www.youtube.com/@Medideutschmith" target="_blank" rel="noopener">YouTube</a>
+      <a class="btn btn--primary" href="#pdf">Ücretsiz PDF'i al</a>
+    </div>
+    <button class="nav__toggle" type="button" aria-expanded="false" aria-label="Menü"><svg width="18" height="18" viewBox="0 0 18 18" aria-hidden="true"><path d="M2 5h14M2 13h14" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg></button>
   </div>
 </header>
 
-<main id="main" tabindex="-1">
-
-<!-- ===== ANA SAYFA ===== -->
-<div class="view" data-view="ana">
-  <section class="hero" aria-labelledby="h-ana">
-    <div class="hero-bg" aria-hidden="true">
-      <svg viewBox="0 0 600 500" style="left:-180px;top:-140px;width:620px;height:520px"><path fill="#D5E2EE" d="M85 70c90-80 260-90 360-20s130 170 70 250-200 160-320 140S-20 330 10 230 -5 150 85 70z"/></svg>
-      <svg viewBox="0 0 600 500" style="right:-220px;bottom:-260px;width:680px;height:560px"><path fill="#A9C1D8" opacity=".55" d="M120 60c110-60 290-40 380 50s60 250-40 320-260 70-360 10S-30 300 10 200 10 120 120 60z"/></svg>
-    </div>
-    <div class="wrap">
-      <div class="hero-copy">
-        <span class="crumb"><svg class="icon" aria-hidden="true" style="width:16px;height:16px"><use href="#i-spark"/></svg>Deutsch für deinen Alltag</span>
-        <h1 id="h-ana">Günlük hayat ve sağlık alanı için <em>gerçek Almanca</em></h1>
-        <p class="lede">Almanya'da yaşayan, sağlık alanında çalışan ya da buna hazırlanan herkes için: hekimler, hemşireler, ebeler, fizyoterapistler, sağlık teknisyenleri ve öğrenciler. Günlük konuşma dilini ve klinikte kullanılan Almancayı Türkçe açıklamalarla öğretiyoruz.</p>
-        <div class="hero-actions">
-          <a class="btn btn-navy" href="#gunluk">Bugünün deyimini gör<svg class="icon" aria-hidden="true"><use href="#i-arrow"/></svg></a>
-          <a class="btn btn-soft" href="#test"><svg class="icon" aria-hidden="true"><use href="#i-target"/></svg>Kendini test et</a>
-        </div>
-        <div class="hero-meta">
-          <span><svg class="icon" aria-hidden="true"><use href="#i-clock"/></svg>Her gün 08:30 ve 12:30'da yeni gönderi</span>
-          <span><svg class="icon" aria-hidden="true"><use href="#i-check"/></svg>Almanca ve Türkçe kontrol edilmiş</span>
-        </div>
-      </div>
-      <div class="deck" id="deck" aria-label="Bugünün deyim kartı"></div>
-    </div>
-  </section>
-
-  <div class="wrap">
-    <div class="stats" id="stats" aria-label="İçerik sayıları"></div>
-  </div>
-
-  <section class="section" aria-labelledby="h-what">
-    <div class="wrap">
-      <div class="sec-head"><div><h2 id="h-what">İki alanda Almanca</h2><p>Günlük hayatta rahat konuşmak ve işte güvenle iletişim kurmak için.</p></div></div>
-      <div class="pillars">
-        <a class="pillar" href="#deyimler">
-          <span class="pillar-ico"><svg class="icon" aria-hidden="true"><use href="#i-book"/></svg></span>
-          <h3>Günlük Almanca</h3>
-          <p>Kursta öğretilmeyen ama Almanların her gün kullandığı deyimler, konuşma dili ve doğal kalıplar.</p>
-          <ul><li>Redewendungen ve deyimler</li><li>Umgangssprache: konuşma dilindeki fiiller</li><li>Okuma ve dinleme çalışmaları</li></ul>
-          <span class="go">Deyim sözlüğü<svg class="icon" aria-hidden="true"><use href="#i-arrow"/></svg></span>
-        </a>
-        <a class="pillar alt" href="#saglik">
-          <span class="pillar-ico"><svg class="icon" aria-hidden="true"><use href="#i-steth"/></svg></span>
-          <h3>Sağlık Almancası <small>Medizin &amp; Pflege</small></h3>
-          <p>Hekimlik, hemşirelik ve diğer sağlık meslekleri için klinik iletişim ve tıbbi terimler.</p>
-          <ul><li>Anamnez, muayene ve hasta görüşmesi</li><li>Hasta devri (Übergabe) ve dokümantasyon</li><li>Klinik ve muayenehane terimleri</li></ul>
-          <span class="go">Sağlık terimleri<svg class="icon" aria-hidden="true"><use href="#i-arrow"/></svg></span>
-        </a>
-      </div>
-    </div>
-  </section>
-
-  <section class="section" style="padding-top:0" aria-labelledby="h-start">
-    <div class="wrap">
-      <div class="sec-head"><div><h2 id="h-start">Nereden başlamak istersin?</h2><p>Her bölüm kendi sekmesinde. İlerlemen bu tarayıcıda kayıtlı kalır.</p></div></div>
-      <div class="bento">
-        <a class="tile t-pdf" href="#pdf">
-          <span class="pill">ÜCRETSİZ PDF</span>
-          <h3>Umgangssprache</h3>
-          <p>Konuşma dilinde 156 fiil ve kalıp: 26 ders, 5 tekrar çalışması ve cevap anahtarı.</p>
-          <img src="pdf-kapak.jpg" alt="Umgangssprache PDF kapağı" width="640" height="800" loading="lazy">
-          <span class="go">Nasıl alırım?<svg class="icon" aria-hidden="true"><use href="#i-arrow"/></svg></span>
-        </a>
-        <a class="tile t-dict" href="#deyimler">
-          <div class="tile-head"><span class="badge-ico"><svg class="icon" aria-hidden="true"><use href="#i-book"/></svg></span><h3>Deyim sözlüğü</h3></div>
-          <div class="mini-list" id="mini-dict"></div>
-          <span class="go">Tüm deyimler<svg class="icon" aria-hidden="true"><use href="#i-arrow"/></svg></span>
-        </a>
-        <a class="tile t-pflege" href="#saglik">
-          <div class="tile-head"><span class="badge-ico"><svg class="icon" aria-hidden="true"><use href="#i-steth"/></svg></span><h3>Sağlık Almancası</h3></div>
-          <p>Medizin, Pflege ve klinik terimleri artikeliyle. Artikelleri gizleyip kendini dene.</p>
-          <div class="art-row" id="mini-pf"></div>
-          <span class="go">Kelimelere git<svg class="icon" aria-hidden="true"><use href="#i-arrow"/></svg></span>
-        </a>
-        <a class="tile t-test" href="#test">
-          <div class="tile-head"><span class="badge-ico"><svg class="icon" aria-hidden="true"><use href="#i-target"/></svg></span><h3>Kelime testi</h3></div>
-          <p>10 soru: deyim anlamı, sağlık terimi ya da der/die/das.</p>
-          <span class="best" id="home-best"></span>
-          <span class="go">Teste başla<svg class="icon" aria-hidden="true"><use href="#i-arrow"/></svg></span>
-        </a>
-        <a class="tile t-prog" href="#deyimler">
-          <div class="tile-head"><span class="badge-ico" style="background:#fff;color:var(--navy)"><svg class="icon" aria-hidden="true"><use href="#i-trophy"/></svg></span><h3>İlerlemen</h3></div>
-          <div style="display:flex;align-items:baseline;gap:.5rem"><span class="prog-num" id="prog-num">0</span><span class="muted" id="prog-of"></span></div>
-          <div class="meter" aria-hidden="true"><i id="prog-bar"></i></div>
-          <p id="prog-txt">Bir kartta „Öğrendim“e bastığında burada sayılır.</p>
-        </a>
-      </div>
-    </div>
-  </section>
-
-  <section class="section" style="padding-top:0" aria-labelledby="h-how">
-    <div class="wrap">
-      <div class="sec-head"><div><h2 id="h-how">Günde 5 dakika yeter</h2></div></div>
-      <div class="steps3">
-        <div class="step"><h3>Oku</h3><p>Günün deyimini ve örnek cümlesini oku. Ne zaman kullanıldığına dikkat et.</p></div>
-        <div class="step"><h3>İşaretle</h3><p>Sözlükte bildiklerini „Öğrendim“ diye işaretle, kalanlara odaklan.</p></div>
-        <div class="step"><h3>Test et</h3><p>10 soruluk testle akılda kalanı ölç. En iyi skorun kaydedilir.</p></div>
-      </div>
-    </div>
-  </section>
-
-  <section class="section" style="padding-top:0" aria-labelledby="h-yt">
-    <div class="wrap">
-      <div class="yt-band">
-        <div>
-          <h2 id="h-yt">YouTube'da izle</h2>
-          <p>Günlük konuşma dili, klinikte konuşulan Almanca, hasta devri, hastane malzemeleri ve okuma çalışmaları. Videoları sitenin içinde izleyebilirsin.</p>
-          <div class="hero-actions">
-            <a class="btn btn-navy" href="#videolar"><svg class="icon" aria-hidden="true"><use href="#i-video"/></svg>Tüm videolar</a>
-            <a class="btn btn-yt" href="https://www.youtube.com/@Medideutschmith?sub_confirmation=1" target="_blank" rel="noopener">Abone ol</a>
+<main id="top">
+  <section class="hero hero--film" data-enter aria-labelledby="hero-h">
+    <div class="wrap"><div class="hero-text hero__in">
+      <div class="hero__media hero__fill">
+        <img src="assets/img/photo-f191578901-1280.jpg" srcset="assets/img/photo-f191578901-960.jpg 960w, assets/img/photo-f191578901-1280.jpg 1280w, assets/img/photo-f191578901.jpg 1920w" sizes="100vw" alt="Ameliyathanede büyüteçli gözlük ve maske takmış bir cerrah, mavi ışık altında" style="--ly-pos: 50% 40%; --ly-pos-phone: 72% 58%" fetchpriority="high" data-source="library" data-subject="hastanede çalışan bir hekim">
+        <div class="hero__over">
+          <div>
+            <h1 id="hero-h">Gündelik hayat ve sağlık için Almanca</h1>
+            <p class="hero__lead">Klinikte, muayenehanede ve sokakta konuşulan Almanca, Türkçe açıklamalarla. A1'den B2'ye sınav hazırlığı, ders videoları ve ücretsiz 43 sayfalık PDF.</p>
+            <div class="btn-row"><a class="btn btn--primary" href="#pdf">Ücretsiz PDF'i al<svg class="m-arrow" viewBox="0 0 12 12" aria-hidden="true"><path class="m-arrow__stem" d="M1 6h8"/><path class="m-arrow__head" d="M4.5 2.5 8 6l-3.5 3.5"/></svg></a><a class="btn btn--secondary" href="#dersler">Dersleri izle</a></div>
           </div>
+          <a class="ly-play" href="app.html#videolar">
+            <span class="ly-play__disc"><svg viewBox="0 0 18 18" aria-hidden="true"><path d="M4.5 2.6v12.8c0 .8.9 1.3 1.6.9l10.3-6.4c.6-.4.6-1.3 0-1.7L6.1 1.7c-.7-.4-1.6.1-1.6.9Z" fill="currentColor"/></svg></span>
+            <span class="ly-play__label">Son dersi izle<small data-latest-title>SO SPRICHT MAN IM KRANKENHAUS | Günlük klinik almanca</small></span>
+          </a>
         </div>
-        <div class="yt-mini" id="yt-mini" aria-label="Son videolar"></div>
       </div>
-    </div>
+    </div></div>
   </section>
 
-  <section class="section" style="padding-top:0">
+  <section class="section" id="alanlar" aria-labelledby="alanlar-h">
     <div class="wrap">
-      <div class="ig-band">
-        <div>
-          <h2>Her gün yenisi Instagram'da</h2>
-          <p>Sabah günlük hayattan bir deyim, öğlen sağlık Almancası. Kaydet, tekrar et, arkadaşına gönder.</p>
-          <div class="times"><span><svg class="icon" aria-hidden="true" style="width:16px;height:16px"><use href="#i-clock"/></svg>08:30 Deyim</span><span><svg class="icon" aria-hidden="true" style="width:16px;height:16px"><use href="#i-clock"/></svg>12:30 Sağlık Almancası</span></div>
-        </div>
-        <a class="btn" href="https://www.instagram.com/medideutschmith/" target="_blank" rel="noopener"><svg class="icon" aria-hidden="true"><use href="#i-insta"/></svg>@medideutschmith</a>
+      <div class="section-head">
+        <h2 id="alanlar-h">İki alanda Almanca. <span class="muted">Hekimler, hemşireler, ebeler, fizyoterapistler, teknisyenler ve öğrenciler için; Almanya'da yaşayan herkes için.</span></h2>
+      </div>
+      <div class="grid">
+        <a class="card card--row card--open span-6" href="app.html#gunluk">
+          <h3>Gündelik Almanca</h3>
+          <p>Ders kitabında olmayan konuşma dili: kafede, komşuyla, iş yerinde. 40 deyim, örnek cümleler ve Türkçe anlamları.</p>
+          <div class="panel"><img class="frame__img" src="assets/img/photo-f29680576-960.jpg" alt="Kütüphanede bir masada defter ve kitaplarla çalışan iki öğrenci" loading="lazy" data-source="library" data-subject="ders çalışan öğrenciler"></div>
+        </a>
+        <a class="card card--row card--open span-6" href="app.html#saglik">
+          <h3>Sağlık Almancası</h3>
+          <p>Anamnez, vizit, hasta devri ve reçete. Medizin, Pflege ve klinik düzeninden 29 terim, artikeli ve örnek cümlesiyle.</p>
+          <div class="panel"><img class="frame__img" src="assets/img/photo-f200472104-960.jpg" alt="Masasında dizüstü bilgisayarla hastasıyla görüşen bir kadın hekim" loading="lazy" data-source="library" data-subject="hastasıyla konuşan bir hekim"></div>
+        </a>
       </div>
     </div>
   </section>
-</div>
 
-<!-- ===== GÜNLÜK ===== -->
-<div class="view" data-view="gunluk" hidden>
-  <div class="wrap">
-    <div class="page-head">
-      <span class="crumb"><svg class="icon" aria-hidden="true" style="width:16px;height:16px"><use href="#i-sun"/></svg>Günlük Almanca</span>
-      <h1 id="h-gunluk">Günün deyimi</h1>
-      <p>Her gün yeni bir deyim. Önceki günlere dönebilir, son 7 günü aşağıdan açabilirsin.</p>
-    </div>
-    <div class="daily-layout">
-      <div class="clay daily-card">
-        <div class="daily-top"><b id="d-date"></b><span id="d-cat"></span></div>
-        <div class="ig" id="d-card" aria-live="polite">
-          <span class="script" aria-hidden="true">Deutsch<br>für deinen<br>Alltag</span>
-          <span class="logo" aria-hidden="true"></span>
-          <p class="de"><svg class="flag" aria-label="Almanca"><use href="#f-de"/></svg><span id="d-de"></span></p>
-          <p class="tr"><svg class="flag" aria-label="Türkçe"><use href="#f-tr"/></svg><span id="d-tr"></span></p>
-        </div>
-        <div class="daily-ctrl">
-          <button class="btn btn-soft btn-sm" type="button" id="d-prev"><svg class="icon" aria-hidden="true"><use href="#i-left"/></svg>Önceki gün</button>
-          <button class="btn btn-soft btn-sm" type="button" id="d-copy"><svg class="icon" aria-hidden="true"><use href="#i-copy"/></svg>Kopyala</button>
-          <button class="btn btn-soft btn-sm" type="button" id="d-next">Sonraki gün<svg class="icon" aria-hidden="true"><use href="#i-right"/></svg></button>
-        </div>
+  <section class="section" id="sinav" aria-labelledby="sinav-h">
+    <div class="wrap">
+      <div class="section-head section-head--split">
+        <h2 id="sinav-h">A1'den B2'ye sınav hazırlığı. <span class="muted">Okuma, dinleme, yazma ve konuşma; her soruda Türkçe açıklama.</span></h2>
+        <a class="btn btn--secondary" href="app.html#sinav">Alıştırmaları aç</a>
       </div>
-      <div class="info">
-        <div class="info-block"><span class="lbl">Ne zaman kullanılır?</span><p id="d-note"></p></div>
-        <div class="info-block"><span class="lbl">Örnek cümle</span><p class="ex-de" id="d-ex"></p></div>
-        <div class="info-block"><span class="lbl">Son 7 gün</span><div class="week" id="d-week"></div></div>
+      <div class="grid">
+        <a class="card card--row span-3 level-card" href="app.html#sinav"><span class="level-card__lvl">A1</span><h3>İlk adımlar</h3><p>Muayenehane tabelası, kısa mesajlar, kendini tanıtma.</p><p class="lesson__meta">6 alıştırma · Goethe ve ÖSD örnek sınavı</p></a>
+        <a class="card card--row span-3 level-card" href="app.html#sinav"><span class="level-card__lvl">A2</span><h3>Gündelik işler</h3><p>Eczane mesajı, randevu erteleme, istasyon anonsu.</p><p class="lesson__meta">6 alıştırma · Goethe ve ÖSD örnek sınavı</p></a>
+        <a class="card card--row span-3 level-card" href="app.html#sinav"><span class="level-card__lvl">B1</span><h3>Serviste ve şehirde</h3><p>Sabah devri dinleme, bağlaçlar, forum yazısı, sunum.</p><p class="lesson__meta">6 alıştırma · Goethe ve telc örnek sınavı</p></a>
+        <a class="card card--row span-3 level-card" href="app.html#sinav"><span class="level-card__lvl">B2</span><h3>Meslek dili</h3><p>Video muayene metni, edat kalıpları, şikâyet mektubu, tartışma.</p><p class="lesson__meta">6 alıştırma · telc Pflege örnek sınavı</p></a>
       </div>
     </div>
-  </div>
-</div>
+  </section>
 
-<!-- ===== PDF ===== -->
-<div class="view" data-view="pdf" hidden>
-  <div class="wrap">
-    <div class="pdf-hero">
-      <img src="pdf-kapak.jpg" alt="Umgangssprache PDF kapağı ve iç sayfaları" width="640" height="800">
-      <div class="pdf-copy">
-        <span class="pill">ÜCRETSİZ PDF</span>
-        <h1 id="h-pdf">Umgangssprache</h1>
-        <p class="sub">Konuşma dilinde 156 fiil ve kalıp</p>
-        <div class="facts"><div><b>43</b><span>sayfa</span></div><div><b>26</b><span>ders</span></div><div><b>5</b><span>tekrar çalışması</span></div></div>
-        <ul class="checks">
-          <li><svg class="icon" aria-hidden="true"><use href="#i-check"/></svg>Her fiilde Almanca örnek cümle ve Türkçe çevirisi</li>
-          <li><svg class="icon" aria-hidden="true"><use href="#i-check"/></svg>Her fiilin nötr karşılığı: arkadaşa mı, iş görüşmesinde mi söylenir?</li>
-          <li><svg class="icon" aria-hidden="true"><use href="#i-check"/></svg>Cevap anahtarı, karıştırılan fiiller, alfabetik fiil dizini</li>
-          <li><svg class="icon" aria-hidden="true"><use href="#i-check"/></svg>Yazdırıp elle ya da tablette doğrudan doldurabilirsin</li>
+  <section class="section" id="yol" style="--h: 2" data-moment="pinned-chapters" aria-labelledby="yol-h">
+    <div class="wrap mo-pc__grid">
+      <div class="mo-pc__text">
+        <h2 id="yol-h">Bir konuyu üç adımda öğrenin</h2>
+        <ol class="mo-pc__steps">
+          <li class="mo-pc__step">
+            <h3>Videoyu izleyin</h3>
+            <p>Her ders gerçek bir durumdan başlar: hasta devri, bir malzemenin adı, vizitte sorulan soru. Almanca söylenir, Türkçe açıklanır.</p>
+            <figure class="mo-pc__visual"><img src="assets/img/photo-f190482295-960.jpg" alt="Ameliyat sırasında maske ve büyüteçli gözlükle çalışan bir cerrahın yakın planı" width="960" height="640" loading="lazy" data-source="library" data-subject="çalışan bir cerrah"></figure>
+          </li>
+          <li class="mo-pc__step">
+            <h3>Kelimeleri çalışın</h3>
+            <p>Sözlükte her terim artikeli, Türkçesi ve bir örnek cümleyle durur. Öğrendiklerinizi işaretleyin; tarayıcınız hatırlar.</p>
+            <figure class="mo-pc__visual"><img src="assets/img/photo-f58896311-960.jpg" alt="Kütüphanede bilgisayar başında not alan bir öğrenci" width="960" height="640" loading="lazy" data-source="library" data-subject="ders çalışan bir öğrenci"></figure>
+          </li>
+          <li class="mo-pc__step">
+            <h3>Kendinizi test edin</h3>
+            <p>Kelime testi on soruda neyi bildiğinizi gösterir. En iyi puanınız kaydedilir, eksik kalanları sözlükte tekrar edersiniz.</p>
+            <figure class="mo-pc__visual"><img src="assets/img/photo-f131818264-960.jpg" alt="Bir masa çevresinde dizüstü bilgisayar ve kitaplarla birlikte çalışan öğrenciler" width="960" height="640" loading="lazy" data-source="library" data-subject="birlikte çalışan öğrenciler"></figure>
+          </li>
+        </ol>
+      </div>
+      <div class="mo-pc__visuals frame"></div>
+    </div>
+  </section>
+
+  <section class="section" id="dersler" aria-labelledby="dersler-h">
+    <div class="wrap">
+      <div class="section-head section-head--split">
+        <h2 id="dersler-h">Son ders videoları. <span class="muted">Liste her gün YouTube kanalından kendiliğinden güncellenir.</span></h2>
+        <a class="btn btn--secondary" href="app.html#videolar">Tüm dersleri izle</a>
+      </div>
+      <div class="grid" data-lessons>
+        <a class="card card--row card--open span-4" href="app.html#videolar">
+          <div class="panel"><img class="frame__img" src="https://i.ytimg.com/vi/vGiwNT7sBNE/hqdefault.jpg" alt="Ders videosunun kapak görseli" loading="lazy" data-source="client"></div>
+          <h3>SO SPRICHT MAN IM KRANKENHAUS | Günlük klinik almanca</h3>
+          <p class="lesson__meta">10 Mayıs 2026</p>
+        </a>
+        <a class="card card--row card--open span-4" href="app.html#videolar">
+          <div class="panel"><img class="frame__img" src="https://i.ytimg.com/vi/DbksH62Ax7s/hqdefault.jpg" alt="Ders videosunun kapak görseli" loading="lazy" data-source="client"></div>
+          <h3>Leseverstehen - Waffeln waren einst eine antike römische Spezialität</h3>
+          <p class="lesson__meta">7 Mayıs 2026</p>
+        </a>
+        <a class="card card--row card--open span-4" href="app.html#videolar">
+          <div class="panel"><img class="frame__img" src="https://i.ytimg.com/vi/rl4J5UiQlvI/hqdefault.jpg" alt="Ders videosunun kapak görseli" loading="lazy" data-source="client"></div>
+          <h3>Pflegeprozess nach Fiechter und Meier Smart ile hemşirelik bakımı planlama süreci</h3>
+          <p class="lesson__meta">6 Mayıs 2026</p>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="pdf" aria-labelledby="pdf-h">
+    <div class="wrap grid grid--top">
+      <div class="span-6">
+        <div class="section-head">
+          <h2 id="pdf-h">Ücretsiz PDF: Umgangssprache</h2>
+          <p>Almanların gerçekten konuştuğu dil: 43 sayfa, 26 ders, 156 fiil ve cevap anahtarı. Lektion 1 „Ins Gespräch kommen“ ile başlar: quatschen, labern, babbeln, schnacken.</p>
+        </div>
+        <ul class="rows">
+          <li><span class="rows__name">Instagram'da takip edin<small>@medideutschmith hesabını</small></span><span class="rows__value">Adım 1</span></li>
+          <li><span class="rows__name">Kampanya gönderisine yorum yazın<small>„PDF“ yazın ve 3 arkadaşınızı etiketleyin</small></span><span class="rows__value">Adım 2</span></li>
+          <li><span class="rows__name">PDF DM ile gelir<small>24 ile 48 saat içinde</small></span><span class="rows__value">Adım 3</span></li>
         </ul>
-        <a class="btn btn-sun" style="justify-self:start" href="https://www.instagram.com/medideutschmith/p/DgLlLL9jbb6/" target="_blank" rel="noopener"><svg class="icon" aria-hidden="true"><use href="#i-insta"/></svg>Kampanya gönderisine git</a>
+        <div class="btn-row"><a class="btn btn--primary" href="https://www.instagram.com/medideutschmith/p/DgLlLL9jbb6/" target="_blank" rel="noopener">Ücretsiz PDF'i al<svg class="m-arrow" viewBox="0 0 12 12" aria-hidden="true"><path class="m-arrow__stem" d="M1 6h8"/><path class="m-arrow__head" d="M4.5 2.5 8 6l-3.5 3.5"/></svg></a></div>
       </div>
+      <figure class="pdf__cover span-6 start-7"><img src="pdf-kapak.jpg" alt="Umgangssprache PDF'inin kapağı" loading="lazy" data-source="client" data-subject="PDF kapağı"></figure>
     </div>
+  </section>
 
-    <section class="section" aria-labelledby="h-how-pdf">
-      <div class="sec-head"><div><h2 id="h-how-pdf">PDF'i nasıl alırsın?</h2><p>Üç adım. PDF Instagram'dan DM ile gelir.</p></div></div>
-      <div class="how">
-        <div><h3>Takip et</h3><p>@medideutschmith sayfasını takip et.</p></div>
-        <div><h3>Yorum yaz</h3><p>Kampanya gönderisine <code>PDF</code> yaz ve 3 arkadaşını etiketle.</p></div>
-        <div><h3>DM'ni kontrol et</h3><p>PDF 24–48 saat içinde mesaj kutuna gelir.</p></div>
-      </div>
-    </section>
-
-    <section class="section" style="padding-top:0" aria-labelledby="h-sample">
-      <div class="sec-head"><div><h2 id="h-sample">İçinden bir ders</h2><p>Her fiilin yanında hangi ortamda kullanıldığı yazıyor: günlük, samimi ya da bölgesel.</p></div></div>
-      <div class="sample">
-        <div class="sample-head"><div><span class="lek">Lektion 1</span><h3>Ins Gespräch kommen</h3></div><span class="muted">Laflamak ve sohbet etmek</span></div>
-        <div class="verbs">
-          <div class="verb"><b>quatschen</b><span class="reg">günlük</span><span>sohbet etmek, laflamak</span><span class="ex">Hast du nach dem Kurs noch Zeit, kurz zu quatschen?</span></div>
-          <div class="verb"><b>labern</b><span class="reg">samimi</span><span>çene çalmak, lafı uzatmak</span><span class="ex">Wir wollten nur kurz telefonieren und haben eine Stunde gelabert.</span></div>
-          <div class="verb"><b>babbeln</b><span class="reg">bölgesel · Hessen</span><span>çene çalmak, sohbet etmek</span><span class="ex">Bei meiner Tante in Hessen sitzen wir am Fenster und babbeln.</span></div>
-          <div class="verb"><b>schnacken</b><span class="reg">bölgesel · Kuzey Almanya</span><span>laflamak, sohbet etmek</span><span class="ex">Nach Feierabend schnacken wir oft noch fünf Minuten an der Tür.</span></div>
+  <section class="section" id="araclar" aria-labelledby="araclar-h">
+    <div class="wrap grid grid--middle">
+      <div class="span-6">
+        <div class="section-head">
+          <h2 id="araclar-h">Sözlük ve test. <span class="muted">Ücretsiz, kayıt yok, telefonda da çalışır.</span></h2>
         </div>
-        <p class="muted" style="font-size:.88rem">Nötr karşılık: <b style="color:var(--navy)">sich unterhalten</b>. Kursta bunu öğrenirsin, sokakta yukarıdakileri duyarsın.</p>
+        <ul class="rows">
+          <li><a class="rows__name" href="app.html#deyimler">Deyim sözlüğü<small>Günlük hayat, iş ve sağlık deyimleri, anlamı ve örneğiyle</small></a><span class="rows__value">40 deyim</span></li>
+          <li><a class="rows__name" href="app.html#saglik">Sağlık sözlüğü<small>Medizin, Pflege ve klinik terimleri, artikelleriyle</small></a><span class="rows__value">29 terim</span></li>
+          <li><a class="rows__name" href="app.html#paylasimlar">Paylaşımlar<small>Instagram kartlarımız, cümleleri ve ipuçlarıyla</small></a><span class="rows__value">6 kart</span></li>
+          <li><a class="rows__name" href="app.html#test">Kelime testi<small>On soru, en iyi puanınız kaydedilir</small></a><span class="rows__value">10 soru</span></li>
+        </ul>
+        <div class="btn-row"><a class="btn btn--secondary" href="app.html#test">Testi başlat</a></div>
       </div>
-    </section>
-  </div>
-</div>
-
-<!-- ===== DEYİMLER ===== -->
-<div class="view" data-view="deyimler" hidden>
-  <div class="wrap">
-    <div class="page-head">
-      <span class="crumb"><svg class="icon" aria-hidden="true" style="width:16px;height:16px"><use href="#i-book"/></svg>Deyim sözlüğü</span>
-      <h1 id="h-deyimler">Almanların gerçekten kullandığı deyimler</h1>
-      <p>Almanca ya da Türkçe ara. Bildiklerini „Öğrendim“ diye işaretle, sonra sadece öğrenmediklerine bak.</p>
+      <figure class="tools__photo span-5 start-8"><img src="assets/img/photo-f81858103-960.jpg" alt="Yeşil bir yüzeyde yan yana duran üç stetoskop" loading="lazy" data-source="library" data-subject="stetoskoplar"></figure>
     </div>
-    <div class="toolbar">
-      <label class="search" for="dq"><span class="sr">Deyim ara</span><svg class="icon" aria-hidden="true"><use href="#i-search"/></svg><input id="dq" type="search" placeholder="ör. Faden, pot, sinir" autocomplete="off"></label>
-      <div class="chips" role="group" aria-label="Filtre">
-        <button class="chip" type="button" data-dcat="hepsi" aria-pressed="true">Hepsi</button>
-        <button class="chip" type="button" data-dcat="gunluk" aria-pressed="false">Günlük hayat</button>
-        <button class="chip" type="button" data-dcat="is" aria-pressed="false">İş hayatı</button>
-        <button class="chip" type="button" data-dcat="yeni" aria-pressed="false">Öğrenmediklerim</button>
-      </div>
-      <span class="count" id="dcount" role="status"></span>
-    </div>
-    <div class="grid2" id="dlist"></div>
-  </div>
-</div>
-
-<!-- ===== PFLEGE ===== -->
-<div class="view" data-view="saglik" hidden>
-  <div class="wrap">
-    <div class="page-head">
-      <span class="crumb"><svg class="icon" aria-hidden="true" style="width:16px;height:16px"><use href="#i-steth"/></svg>Sağlık Almancası · Medizin &amp; Pflege</span>
-      <h1 id="h-pflege">Klinikte ve muayenehanede kullanılan terimler</h1>
-      <p>Hekim, hemşire ya da başka bir sağlık mesleğinde her gün duyacağın kelimeler, artikeli ve örnek cümlesiyle. „Artikelleri gizle“yi aç, artikeli tahmin et, kutuya dokunup kontrol et.</p>
-      <div class="legend" aria-label="Artikel renkleri"><span><b class="art der">der</b>eril</span><span><b class="art die">die</b>dişil</span><span><b class="art das">das</b>nötr</span><span><b class="art pl">Pl.</b>çoğul (die)</span></div>
-    </div>
-    <div class="toolbar">
-      <label class="search" for="pq"><span class="sr">Sağlık terimi ara</span><svg class="icon" aria-hidden="true"><use href="#i-search"/></svg><input id="pq" type="search" placeholder="ör. Anamnese, tansiyon" autocomplete="off"></label>
-      <div class="chips" role="group" aria-label="Alan filtresi">
-        <button class="chip" type="button" data-part="hepsi" aria-pressed="true">Hepsi</button>
-        <button class="chip" type="button" data-part="medizin" aria-pressed="false">Medizin</button>
-        <button class="chip" type="button" data-part="pflege" aria-pressed="false">Pflege</button>
-        <button class="chip" type="button" data-part="klinik" aria-pressed="false">Klinik &amp; Praxis</button>
-      </div>
-      <button class="chip" type="button" id="hide-art" aria-pressed="false"><svg class="icon" aria-hidden="true" style="width:16px;height:16px"><use href="#i-eye"/></svg>Artikelleri gizle</button>
-      <span class="count" id="pcount" role="status"></span>
-    </div>
-    <div class="grid3" id="plist"></div>
-  </div>
-</div>
-
-<!-- ===== VİDEOLAR ===== -->
-<div class="view" data-view="videolar" hidden>
-  <div class="wrap">
-    <div class="page-head">
-      <span class="crumb"><svg class="icon" aria-hidden="true" style="width:16px;height:16px"><use href="#i-video"/></svg>YouTube</span>
-      <h1 id="h-videolar">Videolar</h1>
-      <p>Günlük Almanca, klinik Almancası ve okuma dersleri. Yeni bir ders yüklendiğinde buraya kendiliğinden eklenir.</p>
-    </div>
-    <div class="player-wrap">
-      <div class="player" id="player"><div class="skel" style="position:absolute;inset:0;border-radius:0"></div></div>
-      <div class="now" id="now" aria-live="polite"></div>
-    </div>
-    <div class="toolbar" style="position:static">
-      <h2 style="font-size:1.5rem">Tüm dersler</h2>
-      <a class="btn btn-yt btn-sm" style="margin-left:auto" href="https://www.youtube.com/@Medideutschmith?sub_confirmation=1" target="_blank" rel="noopener">Kanala abone ol</a>
-    </div>
-    <div class="vgrid" id="vgrid"></div>
-  </div>
-</div>
-
-<!-- ===== TEST ===== -->
-<div class="view" data-view="test" hidden>
-  <div class="wrap">
-    <div class="page-head" style="margin-inline:auto;text-align:center;justify-items:center">
-      <span class="crumb"><svg class="icon" aria-hidden="true" style="width:16px;height:16px"><use href="#i-target"/></svg>Kelime testi</span>
-      <h1 id="h-test">10 soruda kendini dene</h1>
-      <p>Bir konu seç ve başla. Klavyede 1–4 tuşlarıyla da cevaplayabilirsin.</p>
-    </div>
-    <div class="clay quiz" id="quiz">
-      <div class="quiz-top">
-        <div class="chips" role="group" aria-label="Test konusu">
-          <button class="chip" type="button" data-set="karisik" aria-pressed="true">Karışık</button>
-          <button class="chip" type="button" data-set="deyim" aria-pressed="false">Deyimler</button>
-          <button class="chip" type="button" data-set="pflege" aria-pressed="false">Sağlık</button>
-          <button class="chip" type="button" data-set="artikel" aria-pressed="false">der/die/das</button>
-        </div>
-        <span class="score" id="q-score" role="status"></span>
-      </div>
-      <div class="bar" aria-hidden="true"><i id="q-bar"></i></div>
-      <div id="q-body"></div>
-    </div>
-  </div>
-</div>
-
+  </section>
 </main>
 
-<nav class="bottombar" aria-label="Bölümler (mobil)">
-  <a href="#ana" data-route="ana"><svg class="icon" aria-hidden="true"><use href="#i-home"/></svg>Ana sayfa</a>
-  <a href="#deyimler" data-route="deyimler"><svg class="icon" aria-hidden="true"><use href="#i-book"/></svg>Deyimler</a>
-  <a href="#saglik" data-route="saglik"><svg class="icon" aria-hidden="true"><use href="#i-steth"/></svg>Sağlık</a>
-  <a href="#videolar" data-route="videolar"><svg class="icon" aria-hidden="true"><use href="#i-video"/></svg>Videolar</a>
-  <a href="#test" data-route="test"><svg class="icon" aria-hidden="true"><use href="#i-target"/></svg>Test</a>
-</nav>
-
-<footer>
+<footer class="footer closing footer--dark ground-inverse" id="contact" aria-labelledby="close-h">
   <div class="wrap">
-    <span>© 2026 Medideutschmit · Sprache · Fachwissen · Neue Möglichkeiten</span>
-    <span><a href="#pdf">Ücretsiz PDF</a> · <a href="https://www.instagram.com/medideutschmith/" target="_blank" rel="noopener">Instagram</a></span>
+    <div class="closing__cta close--type">
+      <div class="section-head">
+        <h2 id="close-h">Ücretsiz PDF'i al</h2>
+        <p>Instagram'daki kampanya gönderisine „PDF“ yazın; 43 sayfalık PDF 24 ile 48 saat içinde DM ile gelir.</p>
+      </div>
+      <a class="btn btn--primary btn--xl btn--wide" href="https://www.instagram.com/medideutschmith/p/DgLlLL9jbb6/" target="_blank" rel="noopener">Ücretsiz PDF'i al<svg class="m-arrow" viewBox="0 0 12 12" aria-hidden="true"><path class="m-arrow__stem" d="M1 6h8"/><path class="m-arrow__head" d="M4.5 2.5 8 6l-3.5 3.5"/></svg></a>
+    </div>
+    <div class="closing__links">
+      <div class="grid">
+        <div class="span-4 stack-4">
+          <a class="nav__logo" href="#top"><img src="logo-sm.png" alt="" width="30" height="30">Medideutschmit</a>
+          <p class="footer__lede">Gündelik hayat ve sağlık alanı için Almanca, Türkçe açıklamalı.</p>
+        </div>
+        <div class="span-2 start-7 footer__col"><h3>Öğren</h3><ul><li><a href="#dersler">Dersler</a></li><li><a href="#pdf">Ücretsiz PDF</a></li><li><a href="#alanlar">İki alan</a></li></ul></div>
+        <div class="span-2 footer__col"><h3>Araçlar</h3><ul><li><a href="app.html#sinav">Sınav hazırlığı</a></li><li><a href="app.html#deyimler">Deyim sözlüğü</a></li><li><a href="app.html#saglik">Sağlık sözlüğü</a></li><li><a href="app.html#test">Kelime testi</a></li></ul></div>
+        <div class="span-2 footer__col"><h3>Kanallar</h3><ul><li><a href="https://www.instagram.com/medideutschmith/" target="_blank" rel="noopener">Instagram</a></li><li><a href="https://www.youtube.com/@Medideutschmith" target="_blank" rel="noopener">YouTube</a></li></ul></div>
+      </div>
+      <div class="footer__legal">
+        <span>&copy; 2026 Medideutschmit</span>
+        <div class="socials"><a href="https://www.instagram.com/medideutschmith/" aria-label="Instagram" target="_blank" rel="noopener"><svg class="ic" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="24" height="24" fill="#FF0069"><path d="M7.0301.084c-1.2768.0602-2.1487.264-2.911.5634-.7888.3075-1.4575.72-2.1228 1.3877-.6652.6677-1.075 1.3368-1.3802 2.127-.2954.7638-.4956 1.6365-.552 2.914-.0564 1.2775-.0689 1.6882-.0626 4.947.0062 3.2586.0206 3.6671.0825 4.9473.061 1.2765.264 2.1482.5635 2.9107.308.7889.72 1.4573 1.388 2.1228.6679.6655 1.3365 1.0743 2.1285 1.38.7632.295 1.6361.4961 2.9134.552 1.2773.056 1.6884.069 4.9462.0627 3.2578-.0062 3.668-.0207 4.9478-.0814 1.28-.0607 2.147-.2652 2.9098-.5633.7889-.3086 1.4578-.72 2.1228-1.3881.665-.6682 1.0745-1.3378 1.3795-2.1284.2957-.7632.4966-1.636.552-2.9124.056-1.2809.0692-1.6898.063-4.948-.0063-3.2583-.021-3.6668-.0817-4.9465-.0607-1.2797-.264-2.1487-.5633-2.9117-.3084-.7889-.72-1.4568-1.3876-2.1228C21.2982 1.33 20.628.9208 19.8378.6165 19.074.321 18.2017.1197 16.9244.0645 15.6471.0093 15.236-.005 11.977.0014 8.718.0076 8.31.0215 7.0301.0839m.1402 21.6932c-1.17-.0509-1.8053-.2453-2.2287-.408-.5606-.216-.96-.4771-1.3819-.895-.422-.4178-.6811-.8186-.9-1.378-.1644-.4234-.3624-1.058-.4171-2.228-.0595-1.2645-.072-1.6442-.079-4.848-.007-3.2037.0053-3.583.0607-4.848.05-1.169.2456-1.805.408-2.2282.216-.5613.4762-.96.895-1.3816.4188-.4217.8184-.6814 1.3783-.9003.423-.1651 1.0575-.3614 2.227-.4171 1.2655-.06 1.6447-.072 4.848-.079 3.2033-.007 3.5835.005 4.8495.0608 1.169.0508 1.8053.2445 2.228.408.5608.216.96.4754 1.3816.895.4217.4194.6816.8176.9005 1.3787.1653.4217.3617 1.056.4169 2.2263.0602 1.2655.0739 1.645.0796 4.848.0058 3.203-.0055 3.5834-.061 4.848-.051 1.17-.245 1.8055-.408 2.2294-.216.5604-.4763.96-.8954 1.3814-.419.4215-.8181.6811-1.3783.9-.4224.1649-1.0577.3617-2.2262.4174-1.2656.0595-1.6448.072-4.8493.079-3.2045.007-3.5825-.006-4.848-.0608M16.953 5.5864A1.44 1.44 0 1 0 18.39 4.144a1.44 1.44 0 0 0-1.437 1.4424M5.8385 12.012c.0067 3.4032 2.7706 6.1557 6.173 6.1493 3.4026-.0065 6.157-2.7701 6.1506-6.1733-.0065-3.4032-2.771-6.1565-6.174-6.1498-3.403.0067-6.156 2.771-6.1496 6.1738M8 12.0077a4 4 0 1 1 4.008 3.9921A3.9996 3.9996 0 0 1 8 12.0077"/></svg></a><a href="https://www.youtube.com/@Medideutschmith" aria-label="YouTube" target="_blank" rel="noopener"><svg class="ic" xmlns="http://www.w3.org/2000/svg" viewBox="-0.48 3.065 24.96 17.87" width="24.96" height="17.87" fill="#FF0000"><path d="M23.498 6.186a3.016 3.016 0 0 0-2.122-2.136C19.505 3.545 12 3.545 12 3.545s-7.505 0-9.377.505A3.017 3.017 0 0 0 .502 6.186C0 8.07 0 12 0 12s0 3.93.502 5.814a3.016 3.016 0 0 0 2.122 2.136c1.871.505 9.376.505 9.376.505s7.505 0 9.377-.505a3.015 3.015 0 0 0 2.122-2.136C24 15.93 24 12 24 12s0-3.93-.502-5.814zM9.545 15.568V8.432L15.818 12l-6.273 3.568z"/></svg></a></div>
+        <details class="credits"><summary>Fotoğraflar: Tyler Frew, Shixart1985, Tulane Public Relations, KSULib, melvil, Richard Balikian ve University of Illinois Library, Wikimedia Commons üzerinden</summary><p>Ameliyathane fotoğrafları Tyler Frew MD (CC BY-SA 4.0) ve Richard Balikian MD (CC BY 4.0); hekim görüşmesi Shixart1985 (CC BY 2.0); kütüphane ve çalışma fotoğrafları Tulane Public Relations, KSULib ve University of Illinois Library (CC BY 2.0); stetoskoplar melvil (CC BY-SA 4.0). Hepsi Wikimedia Commons üzerinden.</p></details>
+      </div>
+    </div>
   </div>
 </footer>
 
-<div class="toast" id="toast" role="status" aria-live="polite"></div>
-
 <script>
-(function () {
-  var IDIOMS = [
-    { de: "Ich stehe auf dem Schlauch.", tr: "Jeton düşmedi.", cat: "gunluk", note: "Bir şeyi o an anlayamadığında söylenir.", ex: "Sorry, ich stehe gerade auf dem Schlauch. Kannst du das noch mal erklären?" },
-    { de: "Das liegt mir auf der Zunge.", tr: "Dilimin ucunda.", cat: "gunluk", note: "Bildiğin ama o an hatırlayamadığın bir kelime için.", ex: "Wie heißt der Kollege noch mal? Der Name liegt mir auf der Zunge." },
-    { de: "Ich verstehe nur Bahnhof.", tr: "Hiçbir şey anlamıyorum.", cat: "gunluk", note: "Konuşulanlardan tek kelime anlamadığında.", ex: "Der Arzt hat so schnell gesprochen, ich habe nur Bahnhof verstanden." },
-    { de: "Da ist der Wurm drin.", tr: "Bu işte bir terslik var.", cat: "gunluk", note: "Bir şey sürekli ters gidiyorsa.", ex: "Der Drucker geht schon wieder nicht. Da ist der Wurm drin." },
-    { de: "Ich drücke dir die Daumen.", tr: "Sana şans diliyorum.", cat: "gunluk", note: "Sınav veya iş görüşmesi öncesi söylenir.", ex: "Morgen ist deine Prüfung? Ich drücke dir die Daumen!" },
-    { de: "Ich bin ganz Ohr.", tr: "Can kulağıyla dinliyorum.", cat: "gunluk", note: "Karşındakini tüm dikkatinle dinlediğini söylemek için.", ex: "Erzähl mal, was ist passiert? Ich bin ganz Ohr." },
-    { de: "Da führt kein Weg dran vorbei.", tr: "Bunun başka yolu yok.", cat: "is", note: "Kaçınılmaz bir iş için.", ex: "Die Dokumentation muss heute fertig werden. Da führt kein Weg dran vorbei." },
-    { de: "Ich bin fix und fertig.", tr: "Bittim, tükendim.", cat: "is", note: "Çok yorgun olduğunda, örneğin uzun bir nöbetten sonra.", ex: "Nach der Doppelschicht bin ich fix und fertig." },
-    { de: "Ich habe Tomaten auf den Augen.", tr: "Gözümün önündekini göremiyorum.", cat: "gunluk", note: "Apaçık bir şeyi fark etmediğinde.", ex: "Der Schlüssel lag direkt vor mir. Ich hatte wohl Tomaten auf den Augen." },
-    { de: "Ich habe keinen blassen Schimmer.", tr: "En ufak bir fikrim yok.", cat: "gunluk", note: "Bir konuda hiçbir şey bilmediğinde.", ex: "Wo der Ordner ist? Keinen blassen Schimmer." },
-    { de: "Ich bin ins Fettnäpfchen getreten.", tr: "Pot kırdım.", cat: "gunluk", note: "Yanlışlıkla uygunsuz bir şey söylediğinde.", ex: "Ich habe nach ihrem Mann gefragt, dabei sind sie geschieden. Da bin ich voll ins Fettnäpfchen getreten." },
-    { de: "Da bin ich überfragt.", tr: "Orası benim bilgimi aşar.", cat: "is", note: "„Weiß ich nicht“ yerine kibar ve profesyonel. Ardından ekle: „Ich frage gerne nach.“", ex: "Wann die Visite kommt? Da bin ich überfragt, aber ich frage gerne nach." },
-    { de: "Das geht mir auf den Keks.", tr: "Sinirime dokunuyor.", cat: "gunluk", note: "Bir şey seni sürekli rahatsız ediyorsa.", ex: "Das ständige Piepen geht mir echt auf den Keks." },
-    { de: "Ich habe den Faden verloren.", tr: "Lafın ucunu kaçırdım.", cat: "is", note: "Konuşurken biri araya girince. Ardından sor: „Wo waren wir stehen geblieben?“", ex: "Entschuldigung, ich habe den Faden verloren. Wo waren wir stehen geblieben?" },
-    { de: "Das ist nur ein Katzensprung.", tr: "Taş atsan yetişir.", cat: "gunluk", note: "Bir yer çok yakınsa.", ex: "Die Apotheke? Das ist nur ein Katzensprung von hier." },
-    { de: "Das ist nicht mein Bier.", tr: "O benim sorunum değil.", cat: "gunluk", note: "Samimi ortamda. İş yerinde dikkatli kullan.", ex: "Wie die anderen das machen, ist nicht mein Bier." },
-    { de: "Red nicht um den heißen Brei herum!", tr: "Lafı dolandırma!", cat: "gunluk", note: "Birinden konuya doğrudan girmesini istediğinde.", ex: "Red nicht um den heißen Brei herum! Was ist los?" },
-    { de: "Das ist mir Wurst.", tr: "Bana göre hava hoş.", cat: "gunluk", note: "Bir şey senin için fark etmiyorsa. Samimi.", ex: "Ob wir um sieben oder um acht essen, ist mir Wurst." },
-    { de: "Ich bin ein Morgenmuffel.", tr: "Sabahları huysuzumdur.", cat: "gunluk", note: "Sabahları zor uyanan, keyifsiz olan kişi için.", ex: "Sprich mich vor dem ersten Kaffee nicht an. Ich bin ein Morgenmuffel." },
-    { de: "Das bringt mich auf die Palme.", tr: "Beni çileden çıkarıyor.", cat: "gunluk", note: "„Auf den Keks gehen“den daha güçlü bir öfke.", ex: "Wenn jemand im Dienst ständig zu spät kommt, bringt mich das auf die Palme." },
-    { de: "Gib dir einen Ruck!", tr: "Bir cesaret et!", cat: "gunluk", note: "Birini kararsızlığını aşmaya teşvik ederken.", ex: "Gib dir einen Ruck und frag die Stationsleitung einfach." },
-    { de: "Schwein haben", tr: "Şansı yaver gitmek", cat: "gunluk", note: "Beklenmedik bir şans için.", ex: "Ich habe den letzten Bus noch erwischt. Da hatte ich Schwein!" },
-    { de: "die Suppe auslöffeln", tr: "Ettiğini çekmek", cat: "gunluk", note: "Kendi hatanın sonucuna katlanmak.", ex: "Du hast den Fehler gemacht, jetzt musst du die Suppe auch auslöffeln." },
-    { de: "etwas im Auge behalten", tr: "Bir şeyi sürekli takip etmek", cat: "is", note: "Übergabe'de çok kullanılır.", ex: "Bitte den Blutzucker im Auge behalten." },
-    { de: "Bescheid sagen", tr: "Haber vermek", cat: "is", note: "Kime? Dativ: dem Arzt, der Kollegin, Ihnen.", ex: "Wenn Sie Schmerzen haben, sagen Sie bitte Bescheid." }
-  ];
-  var PFLEGE = [
-    { area: "medizin", art: "die", w: "Anamnese", tr: "hasta öyküsü, anamnez", ex: "Zuerst erheben wir die Anamnese." },
-    { area: "medizin", art: "die", w: "Untersuchung", tr: "muayene", ex: "Für die Untersuchung machen Sie bitte den Oberkörper frei." },
-    { area: "medizin", art: "die", w: "Diagnose", tr: "tanı", ex: "Die Diagnose ist noch nicht gesichert." },
-    { area: "medizin", art: "der", w: "Befund", tr: "bulgu, tetkik sonucu", ex: "Der Befund vom Labor ist da." },
-    { area: "medizin", art: "die", w: "Blutabnahme", tr: "kan alma", ex: "Die Blutabnahme ist morgen früh, bitte nüchtern bleiben." },
-    { area: "medizin", art: "der", w: "Blutdruck", tr: "tansiyon", ex: "Ich messe jetzt Ihren Blutdruck." },
-    { area: "medizin", art: "der", w: "Puls", tr: "nabız", ex: "Der Puls ist etwas erhöht." },
-    { area: "medizin", art: "der", w: "Blutzucker", tr: "kan şekeri", ex: "Der Blutzucker liegt bei 180 mg/dl." },
-    { area: "medizin", art: "das", w: "Fieber", tr: "ateş", ex: "Die Patientin hat seit gestern Fieber." },
-    { area: "medizin", art: "pl", w: "Schmerzen", tr: "ağrı", ex: "Haben Sie Schmerzen? Wo genau?" },
-    { area: "medizin", art: "das", w: "Medikament", tr: "ilaç", ex: "Bitte nehmen Sie das Medikament nach dem Essen." },
-    { area: "medizin", art: "die", w: "Nebenwirkung", tr: "yan etki", ex: "Welche Nebenwirkungen kann das Medikament haben?" },
-    { area: "pflege", art: "die", w: "Übergabe", tr: "hasta devri, nöbet devri", ex: "Bei der Übergabe besprechen wir alle Patienten." },
-    { area: "pflege", art: "pl", w: "Vitalzeichen", tr: "yaşamsal bulgular", ex: "Die Vitalzeichen sind stabil." },
-    { area: "pflege", art: "der", w: "Verbandswechsel", tr: "pansuman", ex: "Der Verbandswechsel ist für heute Nachmittag geplant." },
-    { area: "pflege", art: "die", w: "Infusion", tr: "serum, infüzyon", ex: "Die Infusion läuft noch eine Stunde." },
-    { area: "pflege", art: "die", w: "Lagerung", tr: "pozisyon verme", ex: "Bitte alle zwei Stunden die Lagerung wechseln." },
-    { area: "pflege", art: "der", w: "Dekubitus", tr: "bası yarası", ex: "Durch regelmäßige Lagerung beugen wir einem Dekubitus vor." },
-    { area: "pflege", art: "die", w: "Körperpflege", tr: "vücut bakımı", ex: "Der Patient braucht Hilfe bei der Körperpflege." },
-    { area: "pflege", art: "die", w: "Pflegedokumentation", tr: "bakım dokümantasyonu", ex: "Alles muss in der Pflegedokumentation stehen." },
-    { area: "klinik", art: "die", w: "Notaufnahme", tr: "acil servis", ex: "Der Patient wurde über die Notaufnahme aufgenommen." },
-    { area: "klinik", art: "die", w: "Visite", tr: "vizit", ex: "Die Visite ist heute um zehn Uhr." },
-    { area: "klinik", art: "die", w: "Stationsleitung", tr: "servis sorumlusu", ex: "Ich sage der Stationsleitung kurz Bescheid." },
-    { area: "klinik", art: "der", w: "Facharzt", tr: "uzman hekim", ex: "Der Facharzt kommt am Nachmittag." },
-    { area: "klinik", art: "die", w: "Überweisung", tr: "sevk", ex: "Sie brauchen eine Überweisung zum Facharzt." },
-    { area: "klinik", art: "das", w: "Rezept", tr: "reçete", ex: "Ich stelle Ihnen ein Rezept aus." },
-    { area: "klinik", art: "die", w: "Arztpraxis", tr: "muayenehane", ex: "Die Arztpraxis ist mittwochnachmittags geschlossen." },
-    { area: "klinik", art: "der", w: "Dienstplan", tr: "nöbet çizelgesi", ex: "Hast du schon den Dienstplan für Dezember gesehen?" },
-    { area: "klinik", art: "die", w: "Nachtschicht", tr: "gece vardiyası", ex: "Diese Woche habe ich drei Nachtschichten." }
-  ];
-
-  /* ---- helpers ---- */
-  var $ = function (s, r) { return (r || document).querySelector(s); };
-  var $$ = function (s, r) { return Array.prototype.slice.call((r || document).querySelectorAll(s)); };
-  var esc = function (s) { return String(s).replace(/[&<>"]/g, function (c) { return { "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]; }); };
-  var norm = function (s) { return s.toLocaleLowerCase("tr").replace(/ı/g, "i").normalize("NFD").replace(/[̀-ͯ]/g, "").replace(/ß/g, "ss"); };
-  var FL = function (id, lbl) { return '<svg class="flag"' + (lbl ? ' aria-label="' + lbl + '"' : ' aria-hidden="true"') + '><use href="#f-' + id + '"/></svg>'; };
-  var ICO = function (id, st) { return '<svg class="icon" aria-hidden="true"' + (st ? ' style="' + st + '"' : "") + '><use href="#' + id + '"/></svg>'; };
-  var store = {
-    get: function (k, d) { try { var v = localStorage.getItem("mdm-" + k); return v ? JSON.parse(v) : d; } catch (e) { return d; } },
-    set: function (k, v) { try { localStorage.setItem("mdm-" + k, JSON.stringify(v)); } catch (e) {} }
-  };
-  var learned = store.get("learned", []);
-  var isLearned = function (key) { return learned.indexOf(key) > -1; };
-  function toggleLearned(key) {
-    var i = learned.indexOf(key);
-    if (i > -1) learned.splice(i, 1); else learned.push(key);
-    store.set("learned", learned); renderHome();
-    return i === -1;
-  }
-  var toastT;
-  function toast(msg) { var t = $("#toast"); t.textContent = msg; t.classList.add("show"); clearTimeout(toastT); toastT = setTimeout(function () { t.classList.remove("show"); }, 2600); }
-  var artLabel = { der: "der", die: "die", das: "das", pl: "Pl." };
-  var artWord = function (p) { return (p.art === "pl" ? "die " : p.art + " ") + p.w; };
-
-  /* ---- daily ---- */
-  var today = new Date(); today.setHours(0, 0, 0, 0);
-  var dayNum = Math.round((today.getTime() - today.getTimezoneOffset() * 6e4) / 864e5);
-  var idiomFor = function (off) { var n = IDIOMS.length; return IDIOMS[(((dayNum + off) % n) + n) % n]; };
-  var dateFor = function (off) { var d = new Date(today); d.setDate(d.getDate() + off); return d; };
-  var fmt = function (d, o) { return d.toLocaleDateString("tr-TR", o); };
-  function igCard(it, tag, href) {
-    return (href ? '<a class="ig" href="' + href + '"' : '<div class="ig"') + ' aria-label="' + esc(it.de + " – " + it.tr) + '">' +
-      '<span class="script" aria-hidden="true">Deutsch<br>für deinen<br>Alltag</span><span class="logo" aria-hidden="true"></span>' +
-      '<p class="de" aria-hidden="true">' + FL("de") + "<span>" + esc(it.de) + "</span></p>" +
-      '<p class="tr" aria-hidden="true">' + FL("tr") + "<span>" + esc(it.tr) + "</span></p>" + (href ? "</a>" : "</div>");
-  }
-  var dOff = 0;
-  function renderDaily(anim) {
-    var it = idiomFor(dOff), d = dateFor(dOff);
-    $("#d-de").textContent = it.de; $("#d-tr").textContent = it.tr;
-    $("#d-note").textContent = it.note; $("#d-ex").textContent = it.ex;
-    $("#d-date").textContent = (dOff === 0 ? "Bugün · " : "") + fmt(d, { weekday: "long", day: "numeric", month: "long" });
-    $("#d-cat").textContent = it.cat === "is" ? "İş hayatı" : "Günlük hayat";
-    $("#d-next").disabled = dOff >= 0; $("#d-next").style.opacity = dOff >= 0 ? .45 : 1;
-    var w = "";
-    for (var i = 0; i > -7; i--) {
-      var x = idiomFor(i);
-      w += '<button type="button" data-off="' + i + '" aria-current="' + (i === dOff) + '"><span>' + esc(x.de) + "</span><small>" + (i === 0 ? "Bugün" : fmt(dateFor(i), { day: "numeric", month: "short" })) + "</small></button>";
-    }
-    $("#d-week").innerHTML = w;
-    $$("#d-week button").forEach(function (b) { b.onclick = function () { dOff = +b.dataset.off; renderDaily(true); }; });
-    if (anim) { var c = $("#d-card"); c.style.animation = "none"; void c.offsetWidth; c.style.animation = "enter var(--t) var(--ease-out)"; }
-  }
-  $("#d-prev").onclick = function () { dOff--; renderDaily(true); };
-  $("#d-next").onclick = function () { if (dOff < 0) { dOff++; renderDaily(true); } };
-  $("#d-copy").onclick = function () {
-    var it = idiomFor(dOff), txt = it.de + " = " + it.tr;
-    try { navigator.clipboard.writeText(txt).then(function () { toast("Kopyalandı: " + it.de); }, function () { toast("Kopyalanamadı, metni seçip kopyala."); }); }
-    catch (e) { toast("Kopyalanamadı, metni seçip kopyala."); }
-  };
-
-  /* ---- home ---- */
-  function renderHome() {
-    $("#deck").innerHTML = igCard(idiomFor(-2)) + igCard(idiomFor(-1)) + igCard(idiomFor(0), true, "#gunluk") +
-      '<span class="deck-tag">' + ICO("i-spark") + "Bugünün deyimi · " + fmt(today, { day: "numeric", month: "long" }) + "</span>";
-    var total = IDIOMS.length + PFLEGE.length;
-    $("#stats").innerHTML =
-      "<div><b>" + IDIOMS.length + "</b><span>deyim, Türkçe karşılığıyla</span></div>" +
-      "<div><b>" + PFLEGE.length + "</b><span>sağlık terimi, artikeliyle</span></div>" +
-      "<div><b>156</b><span>fiil ücretsiz PDF'te</span></div>" +
-      "<div><b>2</b><span>yeni gönderi her gün</span></div>";
-    $("#mini-dict").innerHTML = [idiomFor(0), idiomFor(-1), idiomFor(-2)].map(function (i) { return "<span><b style='font-weight:600;color:var(--navy)'>" + esc(i.de) + "</b><i>" + esc(i.tr) + "</i></span>"; }).join("");
-    $("#mini-pf").innerHTML = PFLEGE.slice(0, 6).map(function (p) { return '<span class="art-chip"><b class="art ' + p.art + '">' + artLabel[p.art] + "</b>" + esc(p.w) + "</span>"; }).join("");
-    var n = learned.length;
-    $("#prog-num").textContent = n; $("#prog-of").textContent = "/ " + total + " öğrenildi";
-    $("#prog-bar").style.width = (n / total * 100) + "%";
-    $("#prog-txt").textContent = n === 0 ? "Bir kartta „Öğrendim“e bastığında burada sayılır." : n >= total ? "Hepsini öğrendin. Toll gemacht!" : "Devam et, " + (total - n) + " kelime kaldı.";
-    var best = store.get("best", null);
-    $("#home-best").innerHTML = best ? ICO("i-trophy", "width:16px;height:16px;color:var(--teal)") + "En iyi skorun: <b style='color:var(--navy)'>" + best + " / 10</b>" : "";
-  }
-
-  /* ---- deyimler ---- */
-  var dcat = "hepsi";
-  function learnBtn(key) {
-    var on = isLearned(key);
-    return '<button class="learn" type="button" data-key="' + esc(key) + '" aria-pressed="' + on + '">' + ICO("i-check") + (on ? "Öğrendim" : "Öğrendim mi?") + "</button>";
-  }
-  function bindLearn(root, rerender) {
-    $$(".learn", root).forEach(function (b) {
-      b.onclick = function () {
-        var now = toggleLearned(b.dataset.key);
-        toast(now ? "Öğrendiklerine eklendi" : "Öğrendiklerinden çıkarıldı");
-        rerender();
-      };
+  /* the three newest lessons from videos.json (the daily GitHub Action keeps it current) */
+  fetch("videos.json", { cache: "no-cache" }).then(function (r) { return r.json(); }).then(function (d) {
+    var v = (d.videos || []).filter(function (x) { return !x.short; }).slice(0, 3), box = document.querySelector("[data-lessons]");
+    if (!v.length || !box) return;
+    var cards = box.querySelectorAll(".card");
+    v.forEach(function (x, i) {
+      var c = cards[i]; if (!c) return;
+      c.querySelector("img").src = "https://i.ytimg.com/vi/" + x.id + "/hqdefault.jpg";
+      c.querySelector("h3").textContent = x.title;
+      var d = new Date(x.published); c.querySelector(".lesson__meta").textContent = d.toLocaleDateString("tr-TR", { day: "numeric", month: "long", year: "numeric" });
+      c.href = "app.html#videolar";
     });
-  }
-  function renderDict() {
-    var q = norm($("#dq").value.trim());
-    var list = IDIOMS.filter(function (it) {
-      var ok = dcat === "hepsi" || (dcat === "yeni" ? !isLearned("d:" + it.de) : it.cat === dcat);
-      return ok && (!q || norm(it.de + " " + it.tr + " " + it.ex).indexOf(q) > -1);
-    }).sort(function (a, b) { return a.de.localeCompare(b.de, "de"); });
-    $("#dcount").textContent = list.length + " deyim";
-    $("#dlist").innerHTML = list.length ? list.map(function (it) {
-      var k = "d:" + it.de;
-      return '<article class="entry' + (isLearned(k) ? " learned" : "") + '"><div class="entry-top"><span class="tag' + (it.cat === "is" ? " is" : "") + '">' + (it.cat === "is" ? "İş hayatı" : "Günlük hayat") + "</span>" + learnBtn(k) + "</div>" +
-        '<p class="de">' + FL("de", "Almanca") + "<span>" + esc(it.de) + "</span></p>" +
-        '<p class="tr">' + FL("tr", "Türkçe") + "<span>" + esc(it.tr) + "</span></p>" +
-        '<p class="ex"><i>' + esc(it.ex) + "</i>" + esc(it.note) + "</p></article>";
-    }).join("") : '<div class="empty"><p>' + (dcat === "yeni" && !q ? "Hepsini öğrenmişsin. Şimdi teste ne dersin?" : "Bu aramayla eşleşen deyim yok.") + '</p><a class="btn btn-soft btn-sm" href="' + (dcat === "yeni" && !q ? "#test" : "#deyimler") + '" id="dempty">' + (dcat === "yeni" && !q ? "Teste git" : "Aramayı temizle") + "</a></div>";
-    bindLearn($("#dlist"), renderDict);
-    var de = $("#dempty"); if (de && de.getAttribute("href") === "#deyimler") de.onclick = function (e) { e.preventDefault(); $("#dq").value = ""; setChip("dcat", "hepsi"); dcat = "hepsi"; renderDict(); $("#dq").focus(); };
-  }
-  function setChip(attr, val) { $$("[data-" + attr + "]").forEach(function (x) { x.setAttribute("aria-pressed", x.dataset[attr] === val ? "true" : "false"); }); }
-  $("#dq").addEventListener("input", renderDict);
-  $$("[data-dcat]").forEach(function (b) { b.onclick = function () { dcat = b.dataset.dcat; setChip("dcat", dcat); renderDict(); }; });
-
-  /* ---- sağlık ---- */
-  var AREA = { medizin: "Medizin", pflege: "Pflege", klinik: "Klinik & Praxis" };
-  var part = "hepsi", hideArt = false;
-  function renderPf() {
-    var q = norm($("#pq").value.trim());
-    var list = PFLEGE.filter(function (p) {
-      var ok = part === "hepsi" || p.area === part;
-      return ok && (!q || norm(p.w + " " + p.tr + " " + p.ex).indexOf(q) > -1);
-    });
-    $("#pcount").textContent = list.length + " kelime";
-    $("#plist").classList.toggle("hide-art", hideArt);
-    $("#plist").innerHTML = list.length ? list.map(function (p) {
-      var k = "p:" + p.w;
-      return '<article class="entry' + (isLearned(k) ? " learned" : "") + '"><div class="entry-top"><button class="art-slot" type="button" aria-label="' + (hideArt ? "Artikeli göster" : "Artikel: " + artLabel[p.art]) + '"><b class="art ' + p.art + '">' + artLabel[p.art] + "</b></button>" + learnBtn(k) + "</div>" +
-        '<p class="de" style="font-size:1.15rem">' + esc(p.w) + "</p>" +
-        '<p class="tr">' + esc(p.tr) + "</p>" + '<span class="tag' + (p.area === "pflege" ? " is" : "") + '" style="justify-self:start">' + AREA[p.area] + "</span>" + '<p class="ex"><i>' + esc(p.ex) + "</i></p></article>";
-    }).join("") : '<div class="empty"><p>Bu aramayla eşleşen kelime yok.</p></div>';
-    $$(".art-slot", $("#plist")).forEach(function (b) {
-      b.onclick = function () { if (!hideArt) return; b.classList.add("shown"); b.setAttribute("aria-label", "Artikel: " + b.textContent); };
-    });
-    bindLearn($("#plist"), renderPf);
-  }
-  $("#pq").addEventListener("input", renderPf);
-  $$("[data-part]").forEach(function (b) { b.onclick = function () { part = b.dataset.part; setChip("part", part); renderPf(); }; });
-  $("#hide-art").onclick = function () { hideArt = !hideArt; this.setAttribute("aria-pressed", hideArt); renderPf(); };
-
-  /* ---- test ---- */
-  var POOL = {
-    deyim: IDIOMS.map(function (i) { return { q: i.de, a: i.tr, kind: "deyim" }; }),
-    pflege: PFLEGE.map(function (p) { return { q: artWord(p), a: p.tr, kind: "pflege" }; }),
-    artikel: PFLEGE.filter(function (p) { return p.art !== "pl"; }).map(function (p) { return { q: "___ " + p.w, a: p.art, kind: "artikel", tr: p.tr }; })
-  };
-  POOL.karisik = POOL.deyim.concat(POOL.pflege);
-  var set = "karisik", qs = [], idx = 0, right = 0, locked = false, N = 10;
-  var body = $("#q-body");
-  function shuffle(a) { a = a.slice(); for (var i = a.length - 1; i > 0; i--) { var j = Math.floor(Math.random() * (i + 1)); var t = a[i]; a[i] = a[j]; a[j] = t; } return a; }
-  function start() {
-    var pool = POOL[set];
-    N = Math.min(10, pool.length);
-    qs = shuffle(pool).slice(0, N).map(function (item) {
-      if (item.kind === "artikel") return { q: item.q, a: item.a, hint: "„" + item.tr + "“ · Doğru artikel hangisi?", opts: ["der", "die", "das"], three: true };
-      var same = POOL[item.kind];
-      var wrong = shuffle(same.filter(function (x) { return x.a !== item.a; })).slice(0, 3).map(function (x) { return x.a; });
-      return { q: item.q, a: item.a, hint: (item.kind === "deyim" ? "Deyim" : "Sağlık terimi") + " · Türkçe anlamı hangisi?", opts: shuffle(wrong.concat(item.a)) };
-    });
-    idx = 0; right = 0; ask();
-  }
-  function status() {
-    $("#q-score").innerHTML = "Soru <b>" + Math.min(idx + 1, N) + "</b> / " + N + " · Doğru <b>" + right + "</b>";
-    $("#q-bar").style.width = (idx / N * 100) + "%";
-  }
-  function ask() {
-    locked = false; status();
-    var c = qs[idx];
-    body.innerHTML = '<div style="display:grid;gap:1.1rem">' +
-      '<p class="q">' + FL("de", "Almanca") + "<span>" + esc(c.q) + "</span></p>" +
-      '<p class="q-hint">' + esc(c.hint) + "</p>" +
-      '<div class="opts' + (c.three ? " three" : "") + '">' + c.opts.map(function (o, i) {
-        return '<button class="opt" type="button" data-i="' + i + '"' + (c.three ? ' style="justify-content:center"' : "") + "><kbd>" + (i + 1) + "</kbd><span>" + esc(o) + "</span></button>";
-      }).join("") + "</div>" +
-      '<p class="feedback" id="q-fb" aria-live="polite"></p>' +
-      '<div class="quiz-foot"><button class="btn btn-soft btn-sm" type="button" id="q-restart">' + ICO("i-redo") + "Baştan başla</button>" +
-      '<button class="btn btn-navy" type="button" id="q-next" hidden>' + (idx === N - 1 ? "Sonucu gör" : "Sonraki soru") + ICO("i-arrow") + "</button></div></div>";
-    $$(".opt", body).forEach(function (b) { b.onclick = function () { answer(+b.dataset.i); }; });
-    $("#q-restart").onclick = start; $("#q-next").onclick = next;
-  }
-  function answer(i) {
-    if (locked) return; locked = true;
-    var c = qs[idx], btns = $$(".opt", body), ok = c.opts[i] === c.a;
-    btns.forEach(function (b, k) {
-      b.disabled = true;
-      if (c.opts[k] === c.a) { b.classList.add("right"); b.insertAdjacentHTML("beforeend", '<svg class="icon mark" aria-hidden="true"><use href="#i-check"/></svg>'); }
-    });
-    var fb = $("#q-fb");
-    if (ok) { right++; fb.className = "feedback ok"; fb.textContent = "Richtig! Doğru cevap."; }
-    else { btns[i].classList.add("wrong"); btns[i].insertAdjacentHTML("beforeend", '<svg class="icon mark" aria-hidden="true"><use href="#i-x"/></svg>'); fb.className = "feedback no"; fb.textContent = "Doğrusu: " + c.a; }
-    status();
-    var n = $("#q-next"); n.hidden = false; n.focus({ preventScroll: true });
-  }
-  function next() {
-    idx++;
-    if (idx < N) { ask(); return; }
-    $("#q-bar").style.width = "100%";
-    $("#q-score").innerHTML = "Bitti · Doğru <b>" + right + "</b> / " + N;
-    var best = store.get("best", 0), rec = N === 10 && right > best;
-    if (rec) store.set("best", right);
-    renderHome();
-    var msg = right >= 9 ? "Super gemacht! Neredeyse hepsini biliyorsun." : right >= 6 ? "Gut! Birkaç tekrar daha, tamamdır." : "Weiter so! Sözlüğe göz at ve tekrar dene.";
-    body.innerHTML = '<div class="done"><span class="big">' + right + " / " + N + "</span><p>" + msg + "</p>" +
-      (rec ? '<span class="best">' + ICO("i-trophy", "width:16px;height:16px;color:var(--teal)") + "Yeni rekor!</span>" : "") +
-      '<div style="display:flex;gap:.6rem;flex-wrap:wrap;justify-content:center"><button class="btn btn-navy" type="button" id="q-again">' + ICO("i-redo") + 'Tekrar dene</button><a class="btn btn-soft" href="#deyimler">Sözlüğe git</a></div></div>';
-    var a = $("#q-again"); a.onclick = start; a.focus({ preventScroll: true });
-  }
-  document.addEventListener("keydown", function (e) {
-    if (current !== "test" || /input|textarea|select/i.test(e.target.tagName)) return;
-    var n = +e.key; if (n >= 1 && n <= 4 && !locked && $$(".opt", body)[n - 1]) answer(n - 1);
-  });
-  $$("[data-set]").forEach(function (b) { b.onclick = function () { set = b.dataset.set; setChip("set", set); start(); }; });
-
-  /* ---- videolar ---- */
-  var VIDEOS = null, vkind = "hepsi", curVid = null;
-  var thumb = function (id) { return "https://i.ytimg.com/vi/" + id + "/hqdefault.jpg"; };
-  var vTitle = function (v) {
-    var t = v.title.replace(/#[^\s#]+/g, "").replace(/\s{2,}/g, " ").trim();
-    if (t) return t;
-    var tags = (v.title.match(/#([^\s#]+)/g) || []).slice(0, 2).map(function (x) { return x.slice(1); });
-    return tags.length ? tags.join(" · ") : "Kısa video";
-  };
-  var vDate = function (v) { return new Date(v.published).toLocaleDateString("tr-TR", { day: "numeric", month: "long", year: "numeric" }); };
-  var vViews = function (n) { return n.toLocaleString("tr-TR") + " görüntülenme"; };
-  function vCard(v, small) {
-    return '<button class="vcard" type="button" data-vid="' + v.id + '"' + (curVid && curVid.id === v.id && !small ? ' aria-current="true"' : "") + '>' +
-      '<span class="vthumb"><img src="' + thumb(v.id) + '" alt="" loading="lazy" width="480" height="360">' +
-      (v.short ? '<span class="badge"><svg aria-hidden="true"><use href="#i-play"/></svg>Shorts</span>' : "") + "</span>" +
-      '<span class="vtitle">' + esc(vTitle(v)) + "</span>" +
-      (small ? "" : '<span class="vmeta">' + vDate(v) + (v.views ? " · " + vViews(v.views) : "") + "</span>") + "</button>";
-  }
-  function setPlayer(v, play) {
-    curVid = v;
-    var p = $("#player");
-    p.classList.toggle("is-short", v.short);
-    if (play) {
-      p.innerHTML = '<iframe src="https://www.youtube-nocookie.com/embed/' + v.id + '?autoplay=1&rel=0&modestbranding=1" title="' + esc(vTitle(v)) + '" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>';
-    } else {
-      p.innerHTML = '<button class="poster" type="button" aria-label="Videoyu oynat: ' + esc(vTitle(v)) + '"><img src="' + thumb(v.id) + '" alt=""><span class="play-btn"><svg aria-hidden="true"><use href="#i-play"/></svg></span></button>';
-      $(".poster", p).onclick = function () { setPlayer(v, true); };
-    }
-    $("#now").innerHTML = '<span class="tag' + (v.short ? "" : " is") + ' kind">' + (v.short ? "Shorts" : "Video") + "</span>" +
-      "<h2>" + esc(vTitle(v)) + "</h2>" +
-      '<div class="meta"><span>' + ICO("i-cal") + vDate(v) + "</span>" + (v.views ? "<span>" + ICO("i-eye2") + vViews(v.views) + "</span>" : "") + "</div>" +
-      '<div class="now-actions"><a class="btn btn-soft btn-sm" href="https://www.youtube.com/watch?v=' + v.id + '" target="_blank" rel="noopener">YouTube\'da aç</a></div>';
-    $$("#vgrid .vcard").forEach(function (c) { c.setAttribute("aria-current", c.dataset.vid === v.id ? "true" : "false"); });
-  }
-  function renderVideos() {
-    if (!VIDEOS) return;
-    var list = VIDEOS.filter(function (v) { return vkind === "hepsi" || (vkind === "short" ? v.short : !v.short); });
-    $("#vgrid").innerHTML = list.length ? list.map(function (v) { return vCard(v); }).join("") : '<div class="empty"><p>Bu türde video yok.</p></div>';
-    $$("#vgrid .vcard").forEach(function (c) {
-      c.onclick = function () {
-        setPlayer(VIDEOS.filter(function (v) { return v.id === c.dataset.vid; })[0], true);
-        $("#player").scrollIntoView({ behavior: matchMedia("(prefers-reduced-motion: reduce)").matches ? "auto" : "smooth", block: "center" });
-      };
-    });
-    if (curVid) $$("#vgrid .vcard").forEach(function (c) { c.setAttribute("aria-current", c.dataset.vid === curVid.id ? "true" : "false"); });
-  }
-  function renderYtMini() {
-    if (!VIDEOS) return;
-    $("#yt-mini").innerHTML = VIDEOS.filter(function (v) { return !v.short; }).slice(0, 3).map(function (v) { return vCard(v, true); }).join("");
-    $$("#yt-mini .vcard").forEach(function (c) {
-      c.onclick = function () { pendingVid = c.dataset.vid; location.hash = "videolar"; };
-    });
-  }
-  var pendingVid = null;
-  function showVideosRoute() {
-    if (!VIDEOS) return;
-    var pick = pendingVid && VIDEOS.filter(function (v) { return v.id === pendingVid; })[0];
-    pendingVid = null;
-    if (pick) setPlayer(pick, true);
-    else if (!curVid) setPlayer(VIDEOS.filter(function (v) { return !v.short; })[0] || VIDEOS[0], false);
-    renderVideos();
-  }
-  $("#vgrid").innerHTML = new Array(6).join(".").split(".").map(function () { return '<div><div class="skel" style="aspect-ratio:16/9"></div></div>'; }).join("");
-  $("#yt-mini").innerHTML = new Array(4).join(".").split(".").map(function () { return '<div class="skel" style="aspect-ratio:16/9"></div>'; }).join("");
-  fetch("videos.json", { cache: "no-cache" }).then(function (r) { if (!r.ok) throw new Error(r.status); return r.json(); }).then(function (d) {
-    VIDEOS = (d.videos || []).filter(function (v) { return !v.short; });
-    renderYtMini();
-    if (current === "videolar") showVideosRoute();
-  }).catch(function () {
-    var msg = '<div class="empty"><p>Videolar şu an yüklenemedi. Kanalımızı YouTube\'da açabilirsin.</p><a class="btn btn-yt btn-sm" href="https://www.youtube.com/@Medideutschmith/videos" target="_blank" rel="noopener">YouTube\'da aç</a></div>';
-    $("#vgrid").innerHTML = msg; $("#yt-mini").innerHTML = msg; $("#player").innerHTML = ""; $("#player").style.display = "none";
-  });
-
-  /* ---- router ---- */
-  var ROUTES = ["ana", "gunluk", "pdf", "deyimler", "saglik", "videolar", "test"];
-  var TITLES = { videolar: "Videolar · Medideutschmit", ana: "Medideutschmit", gunluk: "Günün deyimi · Medideutschmit", pdf: "Ücretsiz PDF · Medideutschmit", deyimler: "Deyim sözlüğü · Medideutschmit", saglik: "Sağlık Almancası · Medideutschmit", test: "Kelime testi · Medideutschmit" };
-  var current = null;
-  function route(first) {
-    var r = (location.hash || "").replace("#", "");
-    if (r === "pflege") r = "saglik";
-    if (ROUTES.indexOf(r) < 0) {
-      if (r === "main") return;
-      r = "ana";
-    }
-    if (r === current) return;
-    current = r;
-    $$(".view").forEach(function (v) { v.hidden = v.dataset.view !== r; });
-    $$("[data-route]").forEach(function (a) { if (a.dataset.route === r) a.setAttribute("aria-current", "page"); else a.removeAttribute("aria-current"); });
-    document.title = TITLES[r];
-    if (r === "gunluk") renderDaily(false);
-    if (r === "deyimler") renderDict();
-    if (r === "saglik") renderPf();
-    if (r === "videolar") showVideosRoute();
-    if (r !== "videolar" && curVid && $("#player iframe")) setPlayer(curVid, false);
-    if (!first) {
-      window.scrollTo(0, 0);
-      var h = $('[data-view="' + r + '"] h1'); if (h) { h.setAttribute("tabindex", "-1"); h.focus({ preventScroll: true }); }
-    }
-  }
-  window.addEventListener("hashchange", function () { route(false); });
-
-  renderHome(); renderDaily(false); renderDict(); renderPf(); start();
-  route(true);
-})();
+    var t = document.querySelector("[data-latest-title]"); if (t) t.textContent = v[0].title;
+  }).catch(function () {});
 </script>
-</body></html>
+<script type="module" src="assets/system.js"></script>
+<script type="module" src="assets/motion/motion.js"></script>
+<script type="module" src="assets/layout/layout.js"></script>
+</body>
+</html>

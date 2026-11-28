@@ -1,0 +1,319 @@
+<!doctype html>
+<html lang="tr" data-type="service" data-radius="soft" data-buttons="tonal" data-motion>
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Çalışma alanı · Medideutschmit</title>
+<meta name="description" content="A1'den B2'ye sınav hazırlığı, deyim ve sağlık sözlüğü, Instagram paylaşımları, ders videoları ve kelime testi. Türkçe açıklamalı.">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Medideutschmit çalışma alanı: A1–B2 sınav hazırlığı ve sözlükler">
+<meta property="og:description" content="Türkçe açıklamalı alıştırmalar, resmî örnek sınavlar, deyimler ve sağlık terimleri.">
+<meta property="og:image" content="share.jpg">
+<link rel="icon" href="logo-sm.png" type="image/png">
+<meta name="theme-color" content="#ffffff">
+<meta name="site-kind" content="other">
+<meta name="page-type" content="service">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Schibsted+Grotesk:wght@400..700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/system.css">
+<link rel="stylesheet" href="assets/motion/motion.css">
+<style>:root { --p-bg:#ffffff; --p-surface:#f4f2ed; --p-ink:#1c2f5c; --p-muted:#5e6d8f; --p-accent:#127c74; --p-accent-ink:#ffffff; --p-action:#127c74; --p-action-ink:#ffffff; --p-inv-bg:#1c2f5c; --p-inv-surface:#293c67; --p-inv-ink:#ffffff; --p-inv-muted:#a1abc0; --p-inv-accent:#ffffff; --p-inv-accent-ink:#1c2f5c; --p-inv-action:#ffffff; --p-inv-action-ink:#1c2f5c; --font-display:"Schibsted Grotesk",system-ui,sans-serif; --font-text:"Schibsted Grotesk",system-ui,sans-serif; --display-weight:400; --display-tracking:-0.035em; --display-tracking-xl:-0.042em; --ly-scale:0.98; }</style>
+<script>
+  (function () { var h = location.hash.replace("#", ""); if (h === "ana") location.replace("index.html"); if (h === "pdf") location.replace("index.html#pdf"); })();
+</script>
+<style>
+  body { background: var(--bg); }
+  .nav__logo { display: inline-flex; align-items: center; gap: 10px; }
+  .nav__logo img { width: 38px; height: 38px; border-radius: 50%; display: block; }
+
+  /* app shell */
+  .app { padding-top: calc(var(--nav-h, 72px) + var(--s-7)); padding-bottom: var(--s-10); min-height: 100vh; }
+  .app-head { display: flex; flex-wrap: wrap; align-items: end; justify-content: space-between; gap: var(--s-5); margin-bottom: var(--s-6); }
+  .app-head h1 { font-size: clamp(2rem, 1.2rem + 2.6vw, 3.4rem); margin: 0; }
+  .app-head p { margin: var(--s-3) 0 0; color: var(--muted); max-width: 60ch; font-size: var(--t-lead); }
+  .tabs { position: sticky; top: var(--nav-h, 72px); z-index: 5; background: var(--bg); border-bottom: 1px solid var(--line); margin-bottom: var(--s-7); }
+  .tabs__row { display: flex; gap: var(--s-1); overflow-x: auto; scrollbar-width: none; }
+  .tabs__row::-webkit-scrollbar { display: none; }
+  .tabs a { flex: none; padding: 14px 14px 12px; color: var(--muted); text-decoration: none; font-weight: 500; border-bottom: 2px solid transparent; transition: color .2s, border-color .2s; }
+  .tabs a:hover { color: var(--ink); }
+  .tabs a[aria-current="page"] { color: var(--ink); border-bottom-color: var(--accent); }
+  .view[hidden] { display: none; }
+
+  /* chips */
+  .chips { display: flex; flex-wrap: wrap; gap: var(--s-2); }
+  .chip { appearance: none; border: 1px solid var(--line-strong); background: var(--bg); color: var(--ink); font: inherit; font-size: .95rem; padding: 9px 16px; border-radius: 999px; cursor: pointer; transition: background .2s, border-color .2s, transform .15s; display: inline-flex; gap: 8px; align-items: baseline; }
+  .chip small { color: var(--muted); font-size: .8rem; }
+  .chip:hover { border-color: var(--ink); }
+  .chip:active { transform: scale(.97); }
+  .chip[aria-pressed="true"] { background: var(--ink); border-color: var(--ink); color: #fff; }
+  .chip[aria-pressed="true"] small { color: #c9d1e3; }
+  .levels .chip { padding: 12px 22px; font-size: 1.05rem; font-weight: 600; }
+  .filter-row { display: grid; gap: var(--s-4); margin-bottom: var(--s-7); }
+  .filter-row .t-label { color: var(--muted); margin: 0 0 var(--s-2); }
+
+  /* exam */
+  .ex-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(280px, 1fr)); gap: var(--s-4); }
+  .ex-card { text-align: left; font: inherit; color: inherit; background: var(--surface); border: 1px solid transparent; border-radius: var(--r-lg); padding: var(--s-5); cursor: pointer; display: grid; gap: var(--s-2); align-content: start; transition: transform .2s, border-color .2s, background .2s; }
+  .ex-card:hover { transform: translateY(-2px); border-color: var(--line-strong); }
+  .ex-card[aria-current="true"] { background: var(--bg); border-color: var(--accent); }
+  .ex-card .meta { display: flex; gap: var(--s-2); flex-wrap: wrap; color: var(--muted); font-size: .85rem; }
+  .ex-card h3 { margin: 0; font-size: 1.15rem; line-height: 1.3; }
+  .tag { display: inline-block; font-size: .78rem; font-weight: 600; letter-spacing: .02em; padding: 3px 9px; border-radius: 999px; background: #e3efed; color: #0d5c56; }
+  .tag--navy { background: #e4e8f1; color: var(--ink); }
+  .ex-panel { margin-top: var(--s-7); border: 1px solid var(--line); border-radius: var(--r-lg); padding: clamp(20px, 3vw, 40px); display: grid; gap: var(--s-6); scroll-margin-top: 140px; }
+  .ex-panel h2 { margin: 0; font-size: clamp(1.5rem, 1.1rem + 1.2vw, 2.2rem); }
+  .ex-text { background: var(--surface); border-radius: var(--r-md); padding: var(--s-5); white-space: pre-line; font-size: 1.05rem; line-height: 1.65; max-width: 72ch; }
+  .ex-task { white-space: pre-line; font-size: 1.05rem; line-height: 1.6; max-width: 72ch; }
+  .q-list { display: grid; gap: var(--s-5); counter-reset: q; }
+  .q-item { display: grid; gap: var(--s-3); }
+  .q-item > p { margin: 0; font-weight: 600; font-size: 1.05rem; }
+  .q-item > p::before { counter-increment: q; content: counter(q) ". "; color: var(--accent); }
+  .opts { display: grid; gap: var(--s-2); grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); }
+  .opt { text-align: left; font: inherit; color: var(--ink); background: var(--bg); border: 1px solid var(--line-strong); border-radius: var(--r-md); padding: 12px 14px; cursor: pointer; transition: border-color .2s, background .2s, transform .15s; }
+  .opt:hover:not([disabled]) { border-color: var(--ink); }
+  .opt:active:not([disabled]) { transform: scale(.99); }
+  .opt.is-right { background: #e3f3ef; border-color: #127c74; }
+  .opt.is-wrong { background: #fbe9e7; border-color: #b3412f; }
+  .opt[disabled] { cursor: default; }
+  .why { margin: 0; padding: 10px 14px; border-left: 3px solid var(--accent); background: #f2f8f7; border-radius: 0 var(--r-sm) var(--r-sm) 0; font-size: .97rem; }
+  .why b { color: #0d5c56; }
+  .why.no { border-left-color: #b3412f; background: #fcf1ef; }
+  .why.no b { color: #8f3021; }
+  .score { font-weight: 600; }
+  .tts { display: flex; flex-wrap: wrap; gap: var(--s-2); align-items: center; }
+  .tts .note { color: var(--muted); font-size: .9rem; }
+  .phrases { display: grid; gap: 0; border-top: 1px solid var(--line); max-width: 80ch; }
+  .phrases li { list-style: none; display: grid; grid-template-columns: 1fr 1fr; gap: var(--s-4); padding: 12px 0; border-bottom: 1px solid var(--line); }
+  .phrases li span:first-child { font-weight: 600; }
+  .phrases li span:last-child { color: var(--muted); }
+  .tips { margin: 0; padding-left: 1.2em; display: grid; gap: 6px; max-width: 72ch; }
+  details.model { border: 1px solid var(--line); border-radius: var(--r-md); padding: var(--s-4) var(--s-5); max-width: 80ch; }
+  details.model summary { cursor: pointer; font-weight: 600; }
+  details.model p { white-space: pre-line; line-height: 1.65; margin: var(--s-4) 0 0; }
+  .official { margin-top: var(--s-9); display: grid; gap: var(--s-4); }
+  .official h2 { margin: 0; font-size: clamp(1.5rem, 1.1rem + 1.2vw, 2.2rem); }
+  .official > p { margin: 0; color: var(--muted); max-width: 70ch; }
+  .res-list { display: grid; gap: 0; border-top: 1px solid var(--line); }
+  .res { display: grid; grid-template-columns: 1fr auto; gap: var(--s-4); align-items: center; padding: 16px 0; border-bottom: 1px solid var(--line); color: inherit; text-decoration: none; }
+  .res strong { display: block; font-weight: 600; }
+  .res small { color: var(--muted); }
+  .res .kind { font-size: .85rem; color: var(--accent); font-weight: 600; white-space: nowrap; }
+  .res:hover strong { text-decoration: underline; text-underline-offset: 3px; }
+
+  /* dictionaries */
+  .search { width: 100%; max-width: 460px; font: inherit; font-size: 1rem; padding: 12px 16px; border-radius: var(--r-md); border: 1px solid var(--line-strong); background: var(--bg); color: var(--ink); }
+  .search:focus { outline: 2px solid var(--accent); outline-offset: 1px; }
+  .cards { display: grid; grid-template-columns: repeat(auto-fill, minmax(300px, 1fr)); gap: var(--s-4); }
+  .icard { background: var(--surface); border-radius: var(--r-lg); padding: var(--s-5); display: grid; gap: var(--s-3); align-content: start; transition: transform .2s; }
+  .icard:hover { transform: translateY(-2px); }
+  .icard .de { font-size: 1.25rem; font-weight: 600; line-height: 1.3; margin: 0; }
+  .icard .tr { margin: 0; color: var(--accent); font-weight: 600; }
+  .icard .note { margin: 0; color: var(--muted); font-size: .95rem; }
+  .icard .ex { margin: 0; font-style: italic; border-left: 2px solid var(--line-strong); padding-left: 10px; }
+  .icard .row { display: flex; gap: var(--s-2); flex-wrap: wrap; align-items: center; justify-content: space-between; }
+  .mini { appearance: none; font: inherit; font-size: .85rem; border: 1px solid var(--line-strong); background: var(--bg); color: var(--ink); border-radius: 999px; padding: 6px 12px; cursor: pointer; transition: border-color .2s, background .2s; }
+  .mini:hover { border-color: var(--ink); }
+  .mini[aria-pressed="true"] { background: var(--accent); border-color: var(--accent); color: #fff; }
+  .art { font-weight: 700; }
+  .art--der { color: #1f5fbf; } .art--die { color: #b3412f; } .art--das { color: #127c74; } .art--pl { color: #6a4a9e; }
+  .count { color: var(--muted); font-size: .95rem; margin: 0 0 var(--s-4); }
+  .empty { color: var(--muted); padding: var(--s-6) 0; }
+
+  /* posts */
+  .posts { display: grid; grid-template-columns: repeat(auto-fill, minmax(320px, 1fr)); gap: var(--s-6); }
+  .post { display: grid; gap: var(--s-4); align-content: start; }
+  .post figure { margin: 0; border-radius: var(--r-lg); overflow: hidden; aspect-ratio: 1; }
+  .post img { width: 100%; height: 100%; object-fit: cover; display: block; transition: transform .4s; }
+  .post:hover img { transform: scale(1.025); }
+  .post h3 { margin: 0; font-size: 1.2rem; }
+  .post .lines { margin: 0; padding: 0; display: grid; gap: 8px; }
+  .post .lines li { list-style: none; }
+  .post .lines b { display: block; font-weight: 600; }
+  .post .lines span { color: var(--muted); }
+  .post .tip { margin: 0; font-size: .95rem; padding: 10px 14px; background: var(--surface); border-radius: var(--r-md); }
+
+  /* daily */
+  .daily { display: grid; grid-template-columns: minmax(0, 7fr) minmax(0, 5fr); gap: var(--s-7); align-items: start; }
+  .dcard { background: var(--p-inv-bg); color: #fff; border-radius: var(--r-lg); padding: clamp(24px, 4vw, 56px); display: grid; gap: var(--s-4); }
+  .dcard .date { color: var(--p-inv-muted); margin: 0; }
+  .dcard .de { font-size: clamp(2rem, 1.3rem + 2.4vw, 3.4rem); line-height: 1.1; margin: 0; letter-spacing: -0.02em; }
+  .dcard .tr { font-size: 1.3rem; color: #9fe0d6; margin: 0; }
+  .dcard .note { margin: 0; color: #dbe1ee; }
+  .dcard .ex { margin: 0; font-style: italic; border-left: 2px solid #4f6694; padding-left: 12px; }
+  .dcard .row { display: flex; gap: var(--s-2); flex-wrap: wrap; margin-top: var(--s-3); }
+  .dcard .mini { background: transparent; color: #fff; border-color: #4f6694; }
+  .dcard .mini:hover { border-color: #fff; }
+  .week { display: grid; gap: 0; border-top: 1px solid var(--line); }
+  .week button { appearance: none; font: inherit; color: var(--ink); background: none; border: 0; border-bottom: 1px solid var(--line); padding: 14px 0; display: flex; justify-content: space-between; gap: var(--s-4); text-align: left; cursor: pointer; }
+  .week button:hover span { text-decoration: underline; text-underline-offset: 3px; }
+  .week button small { color: var(--muted); white-space: nowrap; }
+  .week button[aria-current="true"] { color: var(--accent); font-weight: 600; }
+
+  /* videos */
+  .player { aspect-ratio: 16 / 9; border-radius: var(--r-lg); overflow: hidden; background: #0e1a33; }
+  .player iframe, .player button { width: 100%; height: 100%; border: 0; display: block; }
+  .player button { position: relative; padding: 0; cursor: pointer; background: none; }
+  .player button img { width: 100%; height: 100%; object-fit: cover; display: block; }
+  .player .disc { position: absolute; inset: 0; margin: auto; width: 76px; height: 76px; border-radius: 50%; background: #fff; color: var(--ink); display: grid; place-items: center; transition: transform .2s; }
+  .player button:hover .disc { transform: scale(1.06); }
+  .now { margin: var(--s-4) 0 var(--s-8); display: flex; flex-wrap: wrap; justify-content: space-between; gap: var(--s-4); align-items: baseline; }
+  .now h2 { margin: 0; font-size: clamp(1.3rem, 1rem + 1vw, 1.9rem); max-width: 40ch; }
+  .now small { color: var(--muted); }
+  .vgrid { display: grid; grid-template-columns: repeat(auto-fill, minmax(260px, 1fr)); gap: var(--s-5); }
+  .vcard { appearance: none; text-align: left; font: inherit; color: inherit; background: none; border: 0; padding: 0; cursor: pointer; display: grid; gap: var(--s-3); }
+  .vcard .th { border-radius: var(--r-md); overflow: hidden; aspect-ratio: 16 / 9; }
+  .vcard img { width: 100%; height: 100%; object-fit: cover; display: block; transition: transform .4s; }
+  .vcard:hover img { transform: scale(1.03); }
+  .vcard b { font-weight: 600; line-height: 1.35; }
+  .vcard small { color: var(--muted); }
+  .vcard[aria-current="true"] b { color: var(--accent); }
+
+  /* test */
+  .quiz { max-width: 760px; border: 1px solid var(--line); border-radius: var(--r-lg); padding: clamp(20px, 3vw, 40px); display: grid; gap: var(--s-5); }
+  .bar { height: 6px; background: var(--surface); border-radius: 99px; overflow: hidden; }
+  .bar i { display: block; height: 100%; background: var(--accent); width: 0; transition: width .3s; }
+  .quiz .qq { font-size: clamp(1.4rem, 1.1rem + 1.2vw, 2rem); margin: 0; line-height: 1.25; }
+  .quiz .hint { margin: 0; color: var(--muted); }
+  .done { text-align: center; display: grid; gap: var(--s-4); justify-items: center; padding: var(--s-6) 0; }
+  .done .big { font-size: 4rem; line-height: 1; letter-spacing: -0.03em; }
+
+  .foot { border-top: 1px solid var(--line); padding: var(--s-6) 0; color: var(--muted); font-size: .9rem; display: flex; flex-wrap: wrap; gap: var(--s-4); justify-content: space-between; }
+  .foot a { color: inherit; }
+
+  @media (max-width: 900px) { .daily { grid-template-columns: 1fr; } }
+  @media (max-width: 560px) { .phrases li { grid-template-columns: 1fr; gap: 2px; } .res { grid-template-columns: 1fr; gap: 4px; } }
+  @media (max-width: 479px) { .nav__actions .btn { display: none; } }
+  @media (prefers-reduced-motion: reduce) { .ex-card, .icard, .post img, .vcard img { transition: none; } }
+</style>
+</head>
+<body>
+<header class="nav nav--split">
+  <div class="wrap nav__bar">
+    <a class="skip-link" href="#main">İçeriğe geç</a>
+    <a class="nav__logo" href="index.html"><img src="logo-sm.png" alt="" width="38" height="38">Medideutschmit</a>
+    <nav class="nav__links" aria-label="Ana menü">
+      <div class="nav__item"><a class="nav__link" href="index.html">Ana sayfa</a></div>
+      <div class="nav__item"><a class="nav__link" href="#sinav">Sınav hazırlığı</a></div>
+      <div class="nav__item"><a class="nav__link" href="#deyimler">Deyimler</a></div>
+      <div class="nav__item"><a class="nav__link" href="#videolar">Dersler</a></div>
+    </nav>
+    <div class="nav__actions">
+      <a class="btn btn--primary" href="index.html#pdf">Ücretsiz PDF'i al</a>
+    </div>
+    <button class="nav__toggle" type="button" aria-expanded="false" aria-label="Menü"><svg width="18" height="18" viewBox="0 0 18 18" aria-hidden="true"><path d="M2 5h14M2 13h14" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg></button>
+  </div>
+</header>
+
+<main class="app" id="main">
+  <div class="wrap">
+    <div class="app-head">
+      <div>
+        <h1 id="app-h">Çalışma alanı</h1>
+        <p id="app-lede">A1'den B2'ye sınav hazırlığı, sözlükler ve paylaşımlarımız. Her şey Türkçe açıklamalı, ücretsiz ve kayıtsız.</p>
+      </div>
+    </div>
+  </div>
+
+  <div class="tabs">
+    <div class="wrap tabs__row" role="navigation" aria-label="Bölümler">
+      <a href="#sinav" data-route="sinav">Sınav hazırlığı</a>
+      <a href="#deyimler" data-route="deyimler">Deyimler</a>
+      <a href="#saglik" data-route="saglik">Sağlık terimleri</a>
+      <a href="#paylasimlar" data-route="paylasimlar">Paylaşımlar</a>
+      <a href="#gunluk" data-route="gunluk">Günün deyimi</a>
+      <a href="#videolar" data-route="videolar">Ders videoları</a>
+      <a href="#test" data-route="test">Kelime testi</a>
+    </div>
+  </div>
+
+  <div class="wrap">
+    <!-- SINAV -->
+    <section class="view" data-view="sinav" aria-label="Sınav hazırlığı">
+      <div class="filter-row">
+        <div><p class="t-label">Seviye</p><div class="chips levels" id="lvl-chips"></div></div>
+        <div><p class="t-label">Beceri</p><div class="chips" id="skill-chips"></div></div>
+      </div>
+      <p class="count" id="ex-count"></p>
+      <div class="ex-grid" id="ex-grid"></div>
+      <div id="ex-panel"></div>
+      <div class="official">
+        <h2 id="off-h">Resmî örnek sınavlar</h2>
+        <p>Goethe-Institut, telc ve ÖSD'nin kendi sitelerinde ücretsiz yayımladığı örnek sınavlar. Linkler doğrudan kurumların dosyalarını açar.</p>
+        <div class="res-list" id="off-list"></div>
+      </div>
+    </section>
+
+    <!-- DEYİMLER -->
+    <section class="view" data-view="deyimler" aria-label="Deyim sözlüğü" hidden>
+      <div class="filter-row">
+        <div class="chips" id="cat-chips"></div>
+        <input class="search" id="dq" type="search" placeholder="Almanca veya Türkçe ara" aria-label="Deyimlerde ara">
+      </div>
+      <p class="count" id="d-count"></p>
+      <div class="cards" id="d-list"></div>
+    </section>
+
+    <!-- SAĞLIK -->
+    <section class="view" data-view="saglik" aria-label="Sağlık terimleri" hidden>
+      <div class="filter-row">
+        <div class="chips" id="area-chips"></div>
+        <input class="search" id="pq" type="search" placeholder="Terim veya Türkçesi" aria-label="Terimlerde ara">
+      </div>
+      <p class="count" id="p-count"></p>
+      <div class="cards" id="p-list"></div>
+    </section>
+
+    <!-- PAYLAŞIMLAR -->
+    <section class="view" data-view="paylasimlar" aria-label="Instagram paylaşımları" hidden>
+      <div class="posts" id="posts"></div>
+      <p style="margin-top:var(--s-8)"><a class="btn btn--secondary" href="https://www.instagram.com/medideutschmith/" target="_blank" rel="noopener">Instagram'da takip et</a></p>
+    </section>
+
+    <!-- GÜNLÜK -->
+    <section class="view" data-view="gunluk" aria-label="Günün deyimi" hidden>
+      <div class="daily">
+        <div class="dcard" id="d-card">
+          <p class="date" id="dd-date"></p>
+          <p class="de" id="dd-de" lang="de"></p>
+          <p class="tr" id="dd-tr"></p>
+          <p class="note" id="dd-note"></p>
+          <p class="ex" id="dd-ex" lang="de"></p>
+          <div class="row">
+            <button class="mini" type="button" id="dd-say">Dinle</button>
+            <button class="mini" type="button" id="dd-prev">Önceki gün</button>
+            <button class="mini" type="button" id="dd-next">Sonraki gün</button>
+          </div>
+        </div>
+        <div>
+          <p class="t-label" style="color:var(--muted)">Son 7 gün</p>
+          <div class="week" id="dd-week"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- VİDEOLAR -->
+    <section class="view" data-view="videolar" aria-label="Ders videoları" hidden>
+      <div class="player" id="player"></div>
+      <div class="now" id="now"></div>
+      <div class="vgrid" id="vgrid"></div>
+    </section>
+
+    <!-- TEST -->
+    <section class="view" data-view="test" aria-label="Kelime testi" hidden>
+      <div class="filter-row"><div class="chips" id="set-chips"></div></div>
+      <div class="quiz" id="quiz"></div>
+    </section>
+
+    <div class="foot">
+      <span>&copy; 2026 Medideutschmit · Alıştırmalar bu site için yazılmıştır; resmî örnek sınavlar ilgili kurumlara aittir.</span>
+      <span><a href="https://www.instagram.com/medideutschmith/" target="_blank" rel="noopener">Instagram</a> · <a href="https://www.youtube.com/@Medideutschmith" target="_blank" rel="noopener">YouTube</a></span>
+    </div>
+  </div>
+</main>
+
+<script src="data.js"></script>
+<script src="app.js"></script>
+<script type="module" src="assets/system.js"></script>
+<script type="module" src="assets/motion/motion.js"></script>
+</body>
+</html>
