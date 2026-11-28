@@ -67,7 +67,7 @@
   .q-list { display: grid; gap: var(--s-5); counter-reset: q; }
   .q-item { display: grid; gap: var(--s-3); }
   .q-item > p { margin: 0; font-weight: 600; font-size: 1.05rem; }
-  .q-item > p::before { counter-increment: q; content: counter(q) ". "; color: var(--accent); }
+  .q-item > p:first-child::before { counter-increment: q; content: counter(q) ". "; color: var(--accent); }
   .opts { display: grid; gap: var(--s-2); grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); }
   .opt { text-align: left; font: inherit; color: var(--ink); background: var(--bg); border: 1px solid var(--line-strong); border-radius: var(--r-md); padding: 12px 14px; cursor: pointer; transition: border-color .2s, background .2s, transform .15s; }
   .opt:hover:not([disabled]) { border-color: var(--ink); }
