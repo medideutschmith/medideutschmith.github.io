@@ -66,6 +66,13 @@
   .covers:hover img:nth-child(1) { transform: rotate(-8deg) translateX(-8px); }
   .covers:hover img:nth-child(3) { transform: rotate(8deg) translateX(8px); }
 
+  .kicker { margin: 0 0 10px; font-weight: 700; color: var(--accent); font-size: .92rem; text-transform: uppercase; letter-spacing: .06em; }
+  .scroll { display: inline-flex; align-items: center; gap: 10px; font-weight: 600; color: var(--ink); padding: 12px 18px; border-radius: 999px; background: var(--surface); }
+  .scroll svg { animation: nudge 1.6s var(--ease) infinite; color: var(--accent); }
+  @keyframes nudge { 0%, 100% { transform: translateY(-2px); } 50% { transform: translateY(4px); } }
+  .code { display: grid; grid-template-columns: minmax(0, .9fr) minmax(0, 1.1fr); gap: 40px; align-items: center; padding: 56px 24px; margin-bottom: 40px; border-top: 1px solid var(--line); scroll-margin-top: 80px; }
+  .code h2 { font-size: clamp(1.8rem, 1.3rem + 1.6vw, 2.6rem); line-height: 1.05; letter-spacing: -0.035em; margin: 0 0 12px; }
+  .code .lead { margin: 0; }
   /* after the download: one suggestion that fits the PDF */
   .next { display: none; grid-template-columns: 160px minmax(0, 1fr); gap: 22px; align-items: center; margin: 0 0 56px; padding: 20px; border: 2px solid var(--accent); border-radius: 20px; background: #eef7f6; }
   .next.on { display: grid; animation: rise .45s var(--ease) both; }
@@ -125,6 +132,7 @@
     .tabs .tabs__home { display: none; }
     .bar { position: static; }
     .how { grid-template-columns: 1fr; }
+    .code { grid-template-columns: 1fr; gap: 20px; padding-top: 40px; padding-bottom: 40px; }
     .next { grid-template-columns: 1fr; }
     .next img { aspect-ratio: 16 / 9; }
     .head { flex-direction: column; align-items: start; }
@@ -147,7 +155,7 @@
 </style>
 </head>
 <body>
-<a class="skip" href="#f">Koda geç</a>
+<a class="skip" href="#kod">Kod kutusuna geç</a>
 <div class="flag" aria-hidden="true"><i></i><i></i><i></i></div>
 <header class="bar">
   <div class="wrap">
@@ -167,21 +175,10 @@
 <main>
   <section class="wrap hero" aria-labelledby="h">
     <div>
-      <h1 id="h">PDF'ini indir</h1>
-      <p class="lead">Instagram'da sana gönderdiğimiz kodu yaz. PDF hemen telefonuna ya da bilgisayarına iner.</p>
-      <form id="f" autocomplete="off">
-        <label for="code">Kodun</label>
-        <div class="row">
-          <input id="code" name="code" placeholder="ÖRN. GUNLUK-AB12-CD34" autocapitalize="characters" spellcheck="false" required>
-          <button id="go" type="submit">PDF'i aç</button>
-        </div>
-        <p class="msg" id="msg" role="status" aria-live="polite"></p>
-        <div class="done" id="done">
-          <a class="btn" id="dl" href="#" download>Tekrar indir</a>
-          <a class="btn btn--line" id="open" href="#" target="_blank" rel="noopener">Tarayıcıda aç</a>
-        </div>
-        <p class="hint">Kod büyük-küçük harf ve tire fark etmez. Kodun yoksa Instagram'daki gönderiye yorum yaz.</p>
-      </form>
+      <p class="kicker">Ücretsiz PDF'in hazır</p>
+      <h1 id="h">Kod kutusu sayfanın en altında.</h1>
+      <p class="lead">Aşağı kaydır. Yolda sitemizde seni bekleyen ücretsiz bölümlere bir göz at, en altta kodunu yapıştır ve PDF'ini indir.</p>
+      <div class="scroll" aria-hidden="true"><span>Aşağı kaydır</span><svg width="22" height="22" viewBox="0 0 22 22"><path d="M11 3v15M4.5 11.5 11 18l6.5-6.5" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg></div>
     </div>
     <div class="covers" aria-hidden="true">
       <img src="pdf-kapak-gunluk.jpg" alt="" width="480" height="600">
@@ -189,22 +186,6 @@
       <img src="pdf-kapak.jpg" alt="" width="480" height="600">
     </div>
   </section>
-
-  <!-- shown after a successful download; filled from NEXT in the script -->
-  <div class="wrap">
-    <section class="next" id="next" aria-labelledby="next-h" tabindex="-1">
-      <img id="next-img" src="assets/img/photo-u1434030216411-0b793f4b4173-960.jpg" alt="">
-      <div>
-        <p class="next__kicker">PDF'in indi · sırada bu var</p>
-        <h2 id="next-h"></h2>
-        <p id="next-p"></p>
-        <div class="row">
-          <a class="btn" id="next-a" href="#"></a>
-          <a class="more" href="index.html">Bütün siteye bak</a>
-        </div>
-      </div>
-    </section>
-  </div>
 
   <section class="wrap site" aria-labelledby="site-h">
     <div class="head">
@@ -259,6 +240,43 @@
       <li>Kod ve bu sayfanın linki sana DM ile gelir.</li>
     </ol>
   </section>
+
+  <section class="wrap code" id="kod" aria-labelledby="kod-h">
+    <div class="code__head">
+      <p class="kicker">Son adım</p>
+      <h2 id="kod-h">Kodunu yapıştır, PDF'in insin.</h2>
+      <p class="lead">Instagram'da sana gönderdiğimiz kodu yaz. PDF hemen telefonuna ya da bilgisayarına iner.</p>
+    </div>
+    <form id="f" autocomplete="off">
+        <label for="code">Kodun</label>
+        <div class="row">
+          <input id="code" name="code" placeholder="ÖRN. GUNLUK-AB12-CD34" autocapitalize="characters" spellcheck="false" required>
+          <button id="go" type="submit">PDF'i aç</button>
+        </div>
+        <p class="msg" id="msg" role="status" aria-live="polite"></p>
+        <div class="done" id="done">
+          <a class="btn" id="dl" href="#" download>Tekrar indir</a>
+          <a class="btn btn--line" id="open" href="#" target="_blank" rel="noopener">Tarayıcıda aç</a>
+        </div>
+        <p class="hint">Kod büyük-küçük harf ve tire fark etmez. Kodun yoksa Instagram'daki gönderiye yorum yaz.</p>
+      </form>
+  </section>
+
+  <!-- shown after a successful download; filled from NEXT in the script -->
+  <div class="wrap">
+    <section class="next" id="next" aria-labelledby="next-h" tabindex="-1">
+      <img id="next-img" src="assets/img/photo-u1434030216411-0b793f4b4173-960.jpg" alt="">
+      <div>
+        <p class="next__kicker">PDF'in indi · sırada bu var</p>
+        <h2 id="next-h"></h2>
+        <p id="next-p"></p>
+        <div class="row">
+          <a class="btn" id="next-a" href="#"></a>
+          <a class="more" href="index.html">Bütün siteye bak</a>
+        </div>
+      </div>
+    </section>
+  </div>
 
   <section class="band" aria-labelledby="band-h">
     <div class="wrap">
