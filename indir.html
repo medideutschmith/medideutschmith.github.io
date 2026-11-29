@@ -9,85 +9,279 @@
 <meta property="og:description" content="Instagram'dan aldığın kodu yaz, ücretsiz PDF'in hemen insin.">
 <meta property="og:image" content="https://medideutschmith.github.io/share.jpg">
 <meta name="robots" content="noindex">
+<meta name="theme-color" content="#1c2f5c">
 <link rel="icon" href="logo-sm.png" type="image/png">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Schibsted+Grotesk:wght@400..700&display=swap" rel="stylesheet">
 <style>
+  :root { --bg: #ffffff; --surface: #f4f2ed; --ink: #1c2f5c; --muted: #5e6d8f; --accent: #127c74; --accent-dk: #0f6a63; --line: #e3e0d8; --ease: cubic-bezier(.2,.7,.2,1); }
   * { box-sizing: border-box; }
-  body { margin: 0; background: #ffffff; color: #1c2f5c; font-family: "Schibsted Grotesk", system-ui, sans-serif; line-height: 1.55; }
-  .flag { height: 10px; display: grid; grid-template-columns: 1fr 1fr 1fr; }
+  body { margin: 0; background: var(--bg); color: var(--ink); font-family: "Schibsted Grotesk", system-ui, sans-serif; line-height: 1.55; }
+  a { color: inherit; }
+  .flag { height: 8px; display: grid; grid-template-columns: 1fr 1fr 1fr; }
   .flag i:nth-child(1) { background: #000; } .flag i:nth-child(2) { background: #dd0000; } .flag i:nth-child(3) { background: #ffce00; }
-  main { max-width: 760px; margin: 0 auto; padding: 32px 20px 72px; }
-  .top { display: flex; align-items: center; gap: 10px; font-weight: 600; color: #1c2f5c; text-decoration: none; }
-  .top img { width: 30px; height: 30px; border-radius: 50%; }
-  h1 { font-size: clamp(2rem, 1.3rem + 2.4vw, 3rem); line-height: 1.05; letter-spacing: -0.03em; margin: 32px 0 12px; }
-  .lead { margin: 0 0 28px; color: #5e6d8f; font-size: 1.1rem; max-width: 46ch; }
-  form { display: grid; gap: 12px; background: #f4f2ed; border-radius: 18px; padding: 22px; }
+  .wrap { max-width: 1040px; margin: 0 auto; padding: 0 24px; }
+  .skip { position: absolute; left: -999px; top: 8px; background: var(--ink); color: #fff; padding: 8px 14px; border-radius: 8px; z-index: 10; }
+  .skip:focus { left: 8px; }
+  :focus-visible { outline: 3px solid var(--accent); outline-offset: 2px; }
+
+  /* top bar with the site's sections */
+  .bar { position: sticky; top: 0; z-index: 5; background: rgba(255,255,255,.94); backdrop-filter: saturate(1.4) blur(8px); border-bottom: 1px solid var(--line); }
+  .bar .wrap { display: flex; align-items: center; justify-content: space-between; gap: 16px; min-height: 64px; }
+  .logo { display: flex; align-items: center; gap: 10px; font-weight: 700; font-size: 1.1rem; text-decoration: none; letter-spacing: -0.01em; }
+  .logo img { width: 32px; height: 32px; border-radius: 50%; }
+  .tabs { display: flex; gap: 4px; margin: 0; padding: 0; list-style: none; }
+  .tabs a { display: inline-flex; align-items: center; min-height: 40px; padding: 0 14px; border-radius: 999px; font-weight: 600; font-size: .98rem; text-decoration: none; color: var(--ink); transition: background .2s, color .2s; }
+  .tabs a:hover { background: var(--surface); }
+  .tabs .tabs__home { background: var(--ink); color: #fff; }
+  .tabs .tabs__home:hover { background: #293c67; }
+
+  /* code form */
+  .hero { display: grid; grid-template-columns: minmax(0, 1.1fr) minmax(0, .9fr); gap: 48px; align-items: center; padding: 48px 0 56px; }
+  h1 { font-size: clamp(2.2rem, 1.4rem + 2.6vw, 3.4rem); line-height: 1.02; letter-spacing: -0.035em; margin: 0 0 14px; }
+  .lead { margin: 0 0 26px; color: var(--muted); font-size: 1.12rem; max-width: 44ch; }
+  form { display: grid; gap: 12px; background: var(--surface); border-radius: 20px; padding: 24px; }
   label { font-weight: 600; }
   .row { display: flex; gap: 10px; flex-wrap: wrap; }
-  input { flex: 1 1 220px; min-width: 0; font: inherit; font-size: 1.25rem; letter-spacing: .08em; text-transform: uppercase; padding: 14px 16px; border: 2px solid #c9cedb; border-radius: 12px; background: #fff; color: #1c2f5c; }
-  input:focus { outline: none; border-color: #127c74; box-shadow: 0 0 0 3px rgba(18,124,116,.2); }
-  button, .btn { font: inherit; font-weight: 600; font-size: 1.05rem; border: 0; border-radius: 999px; padding: 14px 24px; background: #127c74; color: #fff; cursor: pointer; text-decoration: none; display: inline-flex; align-items: center; justify-content: center; transition: transform .15s, background .2s; }
-  button:hover, .btn:hover { background: #0f6a63; }
+  input { flex: 1 1 220px; min-width: 0; font: inherit; font-size: 1.25rem; letter-spacing: .08em; text-transform: uppercase; padding: 14px 16px; border: 2px solid #c9cedb; border-radius: 12px; background: #fff; color: var(--ink); }
+  input:focus { outline: none; border-color: var(--accent); box-shadow: 0 0 0 3px rgba(18,124,116,.2); }
+  button, .btn { font: inherit; font-weight: 600; font-size: 1.05rem; border: 0; border-radius: 999px; padding: 14px 24px; min-height: 48px; background: var(--accent); color: #fff; cursor: pointer; text-decoration: none; display: inline-flex; align-items: center; justify-content: center; gap: 8px; transition: transform .15s var(--ease), background .2s; }
+  button:hover, .btn:hover { background: var(--accent-dk); transform: translateY(-1px); }
   button:active, .btn:active { transform: scale(.97); }
   button[disabled] { opacity: .6; cursor: progress; }
-  .hint { margin: 0; font-size: .95rem; color: #5e6d8f; }
+  .btn--line { background: transparent; color: var(--ink); border: 2px solid var(--ink); }
+  .btn--line:hover { background: var(--ink); color: #fff; }
+  .btn--light { background: #fff; color: var(--ink); }
+  .btn--light:hover { background: #e9edf5; }
+  .hint { margin: 0; font-size: .95rem; color: var(--muted); }
   .msg { margin: 0; font-weight: 600; min-height: 1.5em; }
-  .msg.err { color: #b3261e; } .msg.ok { color: #127c74; }
+  .msg.err { color: #b3261e; } .msg.ok { color: var(--accent); }
   .done { display: none; gap: 10px; flex-wrap: wrap; }
   .done.on { display: flex; }
-  .btn--line { background: transparent; color: #1c2f5c; border: 2px solid #1c2f5c; }
-  .btn--line:hover { background: #1c2f5c; color: #fff; }
-  h2 { font-size: 1.3rem; margin: 44px 0 14px; }
-  .list { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 16px; }
-  .list figure { margin: 0; display: grid; gap: 8px; }
-  .list img { width: 100%; aspect-ratio: 4 / 5; object-fit: cover; border-radius: 12px; background: #f4f2ed; }
-  .list figcaption { font-weight: 600; font-size: .95rem; line-height: 1.3; }
-  .list small { display: block; font-weight: 400; color: #5e6d8f; }
-  .how { margin: 0; padding-left: 1.2em; color: #3a4a6e; }
-  .how li { margin: 4px 0; }
-  footer { margin-top: 48px; font-size: .9rem; color: #5e6d8f; }
-  footer a { color: #5e6d8f; }
-  @media (max-width: 560px) { .list { grid-template-columns: 1fr 1fr 1fr; gap: 10px; } .list figcaption { font-size: .8rem; } .list small { display: none; } }
+  .covers { position: relative; height: 380px; }
+  .covers img { position: absolute; width: 58%; height: auto; aspect-ratio: 4 / 5; object-fit: cover; border-radius: 14px; box-shadow: 0 18px 40px -18px rgba(28,47,92,.45); transition: transform .35s var(--ease); }
+  .covers img:nth-child(1) { left: 0; top: 30px; transform: rotate(-6deg); }
+  .covers img:nth-child(2) { left: 21%; top: 0; z-index: 2; }
+  .covers img:nth-child(3) { right: 0; top: 34px; transform: rotate(6deg); }
+  .covers:hover img:nth-child(1) { transform: rotate(-8deg) translateX(-8px); }
+  .covers:hover img:nth-child(3) { transform: rotate(8deg) translateX(8px); }
+
+  /* after the download: one suggestion that fits the PDF */
+  .next { display: none; grid-template-columns: 160px minmax(0, 1fr); gap: 22px; align-items: center; margin: 0 0 56px; padding: 20px; border: 2px solid var(--accent); border-radius: 20px; background: #eef7f6; }
+  .next.on { display: grid; animation: rise .45s var(--ease) both; }
+  .next img { width: 100%; aspect-ratio: 1; object-fit: cover; border-radius: 14px; }
+  .next__kicker { margin: 0; font-weight: 700; color: var(--accent); font-size: .92rem; text-transform: uppercase; letter-spacing: .06em; }
+  .next h2 { margin: 4px 0 6px; font-size: 1.5rem; letter-spacing: -0.02em; line-height: 1.15; }
+  .next p { margin: 0 0 14px; color: #3a4a6e; max-width: 56ch; }
+  .next .row a.more { align-self: center; font-weight: 600; color: var(--ink); }
+  @keyframes rise { from { opacity: 0; transform: translateY(10px); } to { opacity: 1; transform: none; } }
+
+  /* the site's free sections */
+  .site { padding: 8px 0 64px; }
+  .head { display: flex; align-items: end; justify-content: space-between; gap: 16px; margin-bottom: 22px; }
+  .head h2 { margin: 0; font-size: clamp(1.6rem, 1.2rem + 1.2vw, 2.2rem); letter-spacing: -0.03em; line-height: 1.1; }
+  .head h2 span { color: var(--muted); }
+  .head a { font-weight: 600; white-space: nowrap; }
+  .cards { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 16px; }
+  .card { display: grid; grid-template-rows: auto 1fr; text-decoration: none; background: var(--surface); border-radius: 18px; overflow: hidden; transition: transform .25s var(--ease), box-shadow .25s var(--ease); }
+  .card:hover { transform: translateY(-2px); box-shadow: 0 16px 32px -20px rgba(28,47,92,.5); }
+  .card__pic { overflow: hidden; aspect-ratio: 4 / 3; }
+  .card__pic img { width: 100%; height: 100%; object-fit: cover; display: block; transition: transform .5s var(--ease); }
+  .card:hover .card__pic img { transform: scale(1.03); }
+  .card__body { display: flex; flex-direction: column; gap: 4px; padding: 16px 18px 18px; }
+  .card__num { font-size: 1.7rem; font-weight: 700; letter-spacing: -0.03em; line-height: 1; color: var(--accent); }
+  .card h3 { margin: 6px 0 0; font-size: 1.15rem; letter-spacing: -0.01em; }
+  .card p { margin: 0; color: var(--muted); font-size: .95rem; }
+  .card__go { margin-top: auto; padding-top: 10px; font-weight: 600; display: inline-flex; gap: 6px; align-items: center; }
+  .card__go svg { transition: transform .2s var(--ease); }
+  .card:hover .card__go svg { transform: translateX(3px); }
+
+  /* how to get a code */
+  .how { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 16px; margin: 0; padding: 0; list-style: none; counter-reset: s; }
+  .how li { counter-increment: s; padding: 20px; border: 1px solid var(--line); border-radius: 16px; color: #3a4a6e; }
+  .how li::before { content: counter(s); display: grid; place-items: center; width: 34px; height: 34px; border-radius: 50%; background: var(--ink); color: #fff; font-weight: 700; margin-bottom: 10px; }
+  .steps { padding: 0 0 64px; }
+
+  /* closing band */
+  .band { background: var(--ink); color: #fff; }
+  .band .wrap { display: flex; align-items: center; justify-content: space-between; gap: 24px; padding-top: 44px; padding-bottom: 44px; flex-wrap: wrap; }
+  .band h2 { margin: 0 0 6px; font-size: clamp(1.5rem, 1.1rem + 1.2vw, 2.1rem); letter-spacing: -0.03em; line-height: 1.1; }
+  .band p { margin: 0; color: #c5cde0; max-width: 52ch; }
+  .band .row { flex-wrap: wrap; }
+  footer { padding: 24px 0 40px; font-size: .9rem; color: var(--muted); }
+  footer .wrap { display: flex; flex-wrap: wrap; gap: 6px 16px; }
+  footer a { color: var(--muted); }
+
+  @media (max-width: 960px) {
+    .cards { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+    .hero { grid-template-columns: 1fr; gap: 28px; padding-top: 32px; }
+    .covers { display: none; }
+  }
+  @media (max-width: 760px) {
+    .bar .wrap { flex-direction: column; align-items: stretch; gap: 0; padding-top: 10px; }
+    .logo { justify-content: center; }
+    .tabs { justify-content: center; flex-wrap: wrap; padding: 6px 0 8px; }
+    .tabs a { padding: 0 11px; font-size: .92rem; min-height: 38px; }
+    .tabs .tabs__home { display: none; }
+    .bar { position: static; }
+    .how { grid-template-columns: 1fr; }
+    .next { grid-template-columns: 1fr; }
+    .next img { aspect-ratio: 16 / 9; }
+    .head { flex-direction: column; align-items: start; }
+  }
+  @media (max-width: 560px) {
+    .wrap { padding-left: 18px; padding-right: 18px; }
+    input { font-size: 1.05rem; letter-spacing: .04em; padding: 13px 14px; }
+    .tabs .xl { display: none; }
+    .cards { grid-template-columns: 1fr; gap: 12px; }
+    .card { grid-template-rows: none; grid-template-columns: 112px minmax(0, 1fr); }
+    .card__pic { aspect-ratio: auto; height: 100%; min-height: 128px; }
+    .card__body { padding: 14px 16px; }
+    .card__num { font-size: 1.35rem; }
+    .card h3 { font-size: 1.05rem; margin-top: 4px; }
+    .card p { font-size: .9rem; }
+    .card__go { padding-top: 6px; font-size: .95rem; }
+    .band .btn { flex: 1 1 auto; }
+  }
+  @media (prefers-reduced-motion: reduce) { *, *::before, *::after { transition: none !important; animation: none !important; } }
 </style>
 </head>
 <body>
+<a class="skip" href="#f">Koda geç</a>
 <div class="flag" aria-hidden="true"><i></i><i></i><i></i></div>
+<header class="bar">
+  <div class="wrap">
+    <a class="logo" href="index.html"><img src="logo-sm.png" alt="" width="32" height="32">Medideutschmit</a>
+    <nav aria-label="Site bölümleri">
+      <ul class="tabs">
+        <li><a href="app.html#sozluk">Sözlük</a></li>
+        <li><a href="app.html#okuma">Hikayeler</a></li>
+        <li><a href="app.html#sinav">Sınav<span class="xl"> hazırlığı</span></a></li>
+        <li><a href="app.html#videolar">Dersler</a></li>
+        <li><a class="tabs__home" href="index.html">Ana sayfa</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
 <main>
-  <a class="top" href="index.html"><img src="logo-sm.png" alt="" width="30" height="30">Medideutschmit</a>
-  <h1>PDF'ini indir</h1>
-  <p class="lead">Instagram'da sana gönderdiğimiz kodu yaz. PDF hemen telefonuna ya da bilgisayarına iner.</p>
-
-  <form id="f" autocomplete="off">
-    <label for="code">Kodun</label>
-    <div class="row">
-      <input id="code" name="code" placeholder="ÖRN. GUNLUK-AB12-CD34" autocapitalize="characters" spellcheck="false" required>
-      <button id="go" type="submit">PDF'i aç</button>
+  <section class="wrap hero" aria-labelledby="h">
+    <div>
+      <h1 id="h">PDF'ini indir</h1>
+      <p class="lead">Instagram'da sana gönderdiğimiz kodu yaz. PDF hemen telefonuna ya da bilgisayarına iner.</p>
+      <form id="f" autocomplete="off">
+        <label for="code">Kodun</label>
+        <div class="row">
+          <input id="code" name="code" placeholder="ÖRN. GUNLUK-AB12-CD34" autocapitalize="characters" spellcheck="false" required>
+          <button id="go" type="submit">PDF'i aç</button>
+        </div>
+        <p class="msg" id="msg" role="status" aria-live="polite"></p>
+        <div class="done" id="done">
+          <a class="btn" id="dl" href="#" download>Tekrar indir</a>
+          <a class="btn btn--line" id="open" href="#" target="_blank" rel="noopener">Tarayıcıda aç</a>
+        </div>
+        <p class="hint">Kod büyük-küçük harf ve tire fark etmez. Kodun yoksa Instagram'daki gönderiye yorum yaz.</p>
+      </form>
     </div>
-    <p class="msg" id="msg" role="status" aria-live="polite"></p>
-    <div class="done" id="done">
-      <a class="btn" id="dl" href="#" download>Tekrar indir</a>
-      <a class="btn btn--line" id="open" href="#" target="_blank" rel="noopener">Tarayıcıda aç</a>
+    <div class="covers" aria-hidden="true">
+      <img src="pdf-kapak-gunluk.jpg" alt="" width="480" height="600">
+      <img src="pdf-kapak-geschichten.jpg" alt="" width="480" height="600">
+      <img src="pdf-kapak.jpg" alt="" width="480" height="600">
     </div>
-    <p class="hint">Kod büyük-küçük harf ve tire fark etmez. Kodun yoksa Instagram'daki gönderiye yorum yaz.</p>
-  </form>
+  </section>
 
-  <h2>Kodla açılan PDF'ler</h2>
-  <div class="list">
-    <figure><img src="pdf-kapak-gunluk.jpg" alt="Günlük Almanca PDF'inin kapağı" loading="lazy"><figcaption>Günlük Almanca<small>1000 kelime ve kalıp</small></figcaption></figure>
-    <figure><img src="pdf-kapak.jpg" alt="Umgangssprache PDF'inin kapağı" loading="lazy"><figcaption lang="de">Umgangssprache<small lang="tr">Konuşma dilinde fiiller</small></figcaption></figure>
-    <figure><img src="pdf-kapak-geschichten.jpg" alt="Zwölf kleine Geschichten PDF'inin kapağı" loading="lazy"><figcaption lang="de">Zwölf kleine Geschichten<small lang="tr">A1'den B2'ye 12 hikaye</small></figcaption></figure>
+  <!-- shown after a successful download; filled from NEXT in the script -->
+  <div class="wrap">
+    <section class="next" id="next" aria-labelledby="next-h" tabindex="-1">
+      <img id="next-img" src="assets/img/photo-u1434030216411-0b793f4b4173-960.jpg" alt="">
+      <div>
+        <p class="next__kicker">PDF'in indi · sırada bu var</p>
+        <h2 id="next-h"></h2>
+        <p id="next-p"></p>
+        <div class="row">
+          <a class="btn" id="next-a" href="#"></a>
+          <a class="more" href="index.html">Bütün siteye bak</a>
+        </div>
+      </div>
+    </section>
   </div>
 
-  <h2>Kod nasıl alınır?</h2>
-  <ol class="how">
-    <li>Instagram'da <a href="https://www.instagram.com/medideutschmith/" target="_blank" rel="noopener">@medideutschmith</a> hesabındaki PDF gönderisini bul.</li>
-    <li>Gönderiye istenen kelimeyi yorum olarak yaz.</li>
-    <li>Kod ve bu sayfanın linki sana DM ile gelir.</li>
-  </ol>
+  <section class="wrap site" aria-labelledby="site-h">
+    <div class="head">
+      <h2 id="site-h">Sitede bunlar da ücretsiz. <span>Üyelik gerekmez.</span></h2>
+      <a href="index.html">Siteye git →</a>
+    </div>
+    <div class="cards">
+      <a class="card" href="app.html#sozluk">
+        <div class="card__pic"><img src="assets/img/photo-u1434030216411-0b793f4b4173-960.jpg" alt="Bir masada defterine not alan bir el, yanında kahve" loading="lazy" width="960" height="640"></div>
+        <div class="card__body">
+          <span class="card__num">4000+</span>
+          <h3>Sesli kelime sözlüğü</h3>
+          <p>A1'den B2'ye, Medizin ve Pflege. Her kelimeyi dinle.</p>
+          <span class="card__go">Sözlüğü aç <svg width="16" height="16" viewBox="0 0 16 16" aria-hidden="true"><path d="M3 8h9M8.5 4l4 4-4 4" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
+        </div>
+      </a>
+      <a class="card" href="app.html#okuma">
+        <div class="card__pic"><img src="hikayeler/img/band07-01.jpg" alt="Okuma hikayelerinden birinin resmi" loading="lazy"></div>
+        <div class="card__body">
+          <span class="card__num">12</span>
+          <h3>Okuma hikayeleri</h3>
+          <p>Kelimeye dokun, Türkçesini gör. Sesli dinle, sorularla dene.</p>
+          <span class="card__go">Hikayeleri oku <svg width="16" height="16" viewBox="0 0 16 16" aria-hidden="true"><path d="M3 8h9M8.5 4l4 4-4 4" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
+        </div>
+      </a>
+      <a class="card" href="app.html#sinav">
+        <div class="card__pic"><img src="assets/img/photo-u1522202176988-66273c2fd55f-960.jpg" alt="Bir masada dizüstü bilgisayarlarla birlikte çalışıp gülüşen üç genç" loading="lazy" width="960" height="640"></div>
+        <div class="card__body">
+          <span class="card__num">A1–B2</span>
+          <h3>Sınav hazırlığı</h3>
+          <p>Okuma, dinleme, yazma, konuşma. Türkçe açıklamalı.</p>
+          <span class="card__go">Alıştırmalara başla <svg width="16" height="16" viewBox="0 0 16 16" aria-hidden="true"><path d="M3 8h9M8.5 4l4 4-4 4" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
+        </div>
+      </a>
+      <a class="card" href="app.html#saglik">
+        <div class="card__pic"><img src="assets/img/photo-u1622253692010-333f2da6031d-960.jpg" alt="Mavi forma ve stetoskopuyla gülümseyen bir hemşire" loading="lazy" width="960" height="640"></div>
+        <div class="card__body">
+          <span class="card__num">Klinik</span>
+          <h3>Sağlık terimleri</h3>
+          <p>Hastane ve bakımda geçen terimler, artikelleri ve örnek cümleleriyle.</p>
+          <span class="card__go">Terimlere bak <svg width="16" height="16" viewBox="0 0 16 16" aria-hidden="true"><path d="M3 8h9M8.5 4l4 4-4 4" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
+        </div>
+      </a>
+    </div>
+  </section>
 
-  <footer>&copy; 2026 Medideutschmit · <a href="gizlilik.html">Gizlilik</a> · <a href="#cerez">Çerez ayarları</a></footer>
+  <section class="wrap steps" aria-labelledby="how-h">
+    <div class="head"><h2 id="how-h">Kod nasıl alınır?</h2></div>
+    <ol class="how">
+      <li>Instagram'da <a href="https://www.instagram.com/medideutschmith/" target="_blank" rel="noopener">@medideutschmith</a> hesabındaki PDF gönderisini bul.</li>
+      <li>Gönderiye istenen kelimeyi yorum olarak yaz.</li>
+      <li>Kod ve bu sayfanın linki sana DM ile gelir.</li>
+    </ol>
+  </section>
+
+  <section class="band" aria-labelledby="band-h">
+    <div class="wrap">
+      <div>
+        <h2 id="band-h">Almancanı her gün biraz ilerlet.</h2>
+        <p>Ders videoları, günün deyimi ve kelime testi de sitede. Her gün yeni içerik ekliyoruz.</p>
+      </div>
+      <div class="row">
+        <a class="btn btn--light" href="index.html">Siteye git</a>
+        <a class="btn btn--line" style="color:#fff;border-color:#fff" href="https://www.youtube.com/@Medideutschmith" target="_blank" rel="noopener">YouTube kanalı</a>
+      </div>
+    </div>
+  </section>
 </main>
+
+<footer>
+  <div class="wrap">
+    <span>&copy; 2026 Medideutschmit</span>
+    <a href="gizlilik.html">Gizlilik</a>
+    <a href="#cerez">Çerez ayarları</a>
+    <span>Fotoğraflar: <a href="https://unsplash.com/license" target="_blank" rel="noopener">Unsplash</a></span>
+  </div>
+</footer>
 
 <script>
 (function () {
@@ -95,6 +289,23 @@
   var msg = document.getElementById("msg"), done = document.getElementById("done");
   var dl = document.getElementById("dl"), open = document.getElementById("open");
   var locks = null, url = null;
+  /* what to suggest after each PDF: the part of the site that continues it */
+  var NEXT = {
+    "gunluk-almanca": { h: "Kelimeleri bir de dinle", p: "PDF'teki gibi günlük kelimeler sitemizde sesli. A1'den başla, her kelimeye dokun ve doğru telaffuzu duy.", a: "A1 sözlüğünü aç", href: "app.html#sozluk/a1", img: "assets/img/photo-u1434030216411-0b793f4b4173-960.jpg" },
+    "umgangssprache": { h: "Konuşma dilini deyimlerle sürdür", p: "Günlük hayatta ve hastanede sık duyulan deyimler: anlamı, kullanım notu ve örnek cümlesiyle.", a: "Deyim sözlüğünü aç", href: "app.html#deyimler", img: "assets/img/photo-u1522202176988-66273c2fd55f-960.jpg" },
+    "zwoelf-geschichten": { h: "Hikayeleri sitede sesli oku", p: "Sitedeki hikayelerde kelimeye dokununca Türkçesi çıkar. Hikayeyi dinle, sonra sorularla kendini dene.", a: "Hikayeleri aç", href: "app.html#okuma", img: "hikayeler/img/band07-01.jpg" }
+  };
+  function showNext(slug) {
+    var n = NEXT[slug], box = document.getElementById("next");
+    if (!n) return;
+    document.getElementById("next-h").textContent = n.h;
+    document.getElementById("next-p").textContent = n.p;
+    var a = document.getElementById("next-a"); a.textContent = n.a; a.href = n.href;
+    var im = document.getElementById("next-img"); im.src = n.img;
+    a.onclick = function () { if (window.gtag) gtag("event", "pdf_sonrasi_tik", { pdf: slug, hedef: n.href }); };
+    box.classList.add("on");
+    setTimeout(function () { box.scrollIntoView({ behavior: "smooth", block: "center" }); }, 600);
+  }
   var say = function (t, cls) { msg.textContent = t; msg.className = "msg " + (cls || ""); };
   var b64 = function (s) { return Uint8Array.from(atob(s), function (c) { return c.charCodeAt(0); }); };
   var norm = function (s) {
@@ -130,6 +341,7 @@
         say("Hazır: " + m.title + ". İndirme başladı.", "ok");
         dl.click();
         if (window.gtag) gtag("event", "pdf_indir", { pdf: slug });
+        showNext(slug);
       });
     }).catch(function (err) {
       if (err === "wrong" || err === "nocode") say("Bu kod geçerli değil. Harfleri kontrol edip tekrar dene.", "err");
