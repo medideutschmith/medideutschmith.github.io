@@ -1,0 +1,221 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Hikaye yöneticisi · Medideutschmit</title>
+<style>
+  :root { --ink: #1c2f5c; --muted: #5e6d8f; --accent: #127c74; --line: #dfe3ea; --surface: #f4f2ed; --bad: #b3412f; }
+  * { box-sizing: border-box; }
+  body { margin: 0; font: 16px/1.5 system-ui, -apple-system, "Segoe UI", sans-serif; color: var(--ink); background: #fff; }
+  header { display: flex; align-items: center; justify-content: space-between; gap: 16px; padding: 14px 24px; border-bottom: 1px solid var(--line); position: sticky; top: 0; background: #fff; z-index: 5; flex-wrap: wrap; }
+  header h1 { font-size: 1.2rem; margin: 0; }
+  header p { margin: 0; color: var(--muted); font-size: .9rem; }
+  main { display: grid; grid-template-columns: 320px minmax(0, 1fr); min-height: calc(100vh - 64px); }
+  aside { border-right: 1px solid var(--line); padding: 16px; display: grid; gap: 8px; align-content: start; }
+  .item { display: grid; grid-template-columns: 1fr auto; gap: 4px; align-items: center; padding: 10px 12px; border-radius: 10px; background: var(--surface); cursor: pointer; border: 2px solid transparent; }
+  .item[aria-current="true"] { border-color: var(--accent); background: #fff; }
+  .item b { display: block; }
+  .item small { color: var(--muted); }
+  .item .mv { display: flex; flex-direction: column; }
+  .item .mv button { border: 0; background: none; cursor: pointer; color: var(--muted); padding: 0 4px; font-size: .8rem; }
+  .st { font-size: .75rem; font-weight: 600; padding: 2px 7px; border-radius: 99px; }
+  .st.ok { background: #e3f3ef; color: #0d5c56; } .st.no { background: #fbe9e7; color: #8f3021; }
+  section.ed { padding: 24px 32px 80px; display: grid; gap: 22px; max-width: 980px; }
+  fieldset { border: 1px solid var(--line); border-radius: 14px; padding: 16px 18px 18px; margin: 0; display: grid; gap: 12px; }
+  legend { font-weight: 700; padding: 0 6px; }
+  label { display: grid; gap: 4px; font-weight: 600; font-size: .92rem; }
+  label small, .help { font-weight: 400; color: var(--muted); font-size: .85rem; margin: 0; }
+  input, select, textarea { font: inherit; padding: 9px 11px; border: 1px solid #c9cedb; border-radius: 9px; color: var(--ink); background: #fff; width: 100%; }
+  textarea { resize: vertical; }
+  .row { display: grid; gap: 12px; grid-template-columns: repeat(auto-fit, minmax(180px, 1fr)); }
+  button.b { font: inherit; font-weight: 600; border: 0; border-radius: 99px; padding: 10px 18px; cursor: pointer; background: var(--accent); color: #fff; }
+  button.b:hover { background: #0f6a63; }
+  button.b.ghost { background: transparent; color: var(--ink); border: 1px solid #c9cedb; }
+  button.b.ghost:hover { border-color: var(--ink); }
+  button.b.bad { background: transparent; color: var(--bad); border: 1px solid #e6b8b0; }
+  button.b[disabled] { opacity: .5; cursor: progress; }
+  .bar { display: flex; flex-wrap: wrap; gap: 10px; align-items: center; }
+  .q { border: 1px solid var(--line); border-radius: 12px; padding: 12px 14px; display: grid; gap: 8px; background: #fcfcfd; }
+  .q-top { display: flex; justify-content: space-between; align-items: center; gap: 10px; font-weight: 700; }
+  .opt { display: grid; grid-template-columns: auto 1fr; gap: 8px; align-items: center; }
+  .opt input[type=radio] { width: auto; }
+  .ord { display: grid; grid-template-columns: 70px 1fr; gap: 8px; }
+  .voc { display: grid; grid-template-columns: 1fr 1.4fr 1fr auto; gap: 8px; align-items: center; }
+  .x { border: 0; background: none; color: var(--bad); cursor: pointer; font-size: 1.1rem; }
+  table.w { width: 100%; border-collapse: collapse; font-size: .92rem; }
+  table.w th { text-align: left; color: var(--muted); font-weight: 600; padding: 6px; border-bottom: 1px solid var(--line); }
+  table.w td { padding: 4px 6px; border-bottom: 1px solid var(--line); }
+  table.w td:first-child { font-weight: 600; white-space: nowrap; }
+  table.w tr.miss td:first-child { color: var(--bad); }
+  table.w input { padding: 6px 8px; }
+  .wordwrap { max-height: 460px; overflow: auto; border: 1px solid var(--line); border-radius: 10px; }
+  .msg { position: fixed; right: 20px; bottom: 20px; max-width: 420px; background: var(--ink); color: #fff; padding: 12px 16px; border-radius: 12px; box-shadow: 0 12px 30px -12px rgba(0,0,0,.5); white-space: pre-wrap; }
+  .msg.bad { background: var(--bad); }
+  .msg[hidden] { display: none; }
+  .img-prev { max-width: 260px; border-radius: 10px; display: block; }
+  .empty { color: var(--muted); padding: 40px 32px; }
+  @media (max-width: 800px) { main { grid-template-columns: 1fr; } aside { border-right: 0; border-bottom: 1px solid var(--line); } section.ed { padding: 18px; } .voc { grid-template-columns: 1fr; } }
+</style>
+</head>
+<body>
+<header>
+  <div><h1>Hikaye yöneticisi</h1><p>Sadece bu bilgisayarda çalışır. Değişiklikler „Siteye yayınla“ ya basınca sitede görünür.</p></div>
+  <div class="bar"><button class="b ghost" id="new" type="button">+ Yeni hikaye</button><button class="b" id="publish" type="button">Siteye yayınla</button></div>
+</header>
+<main>
+  <aside id="list"></aside>
+  <section class="ed" id="ed"><p class="empty">Soldan bir hikaye seç ya da „+ Yeni hikaye“ye bas.</p></section>
+</main>
+<div class="msg" id="msg" hidden role="status"></div>
+
+<script>
+(function () {
+  var WORD = /[A-Za-zÄÖÜäöüß]+/g;
+  var $ = function (s, r) { return (r || document).querySelector(s); };
+  var $$ = function (s, r) { return Array.prototype.slice.call((r || document).querySelectorAll(s)); };
+  var esc = function (s) { return String(s == null ? "" : s).replace(/[&<>"]/g, function (c) { return { "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]; }); };
+  var DB = { stories: [], sozluk: {} }, cur = null, isNew = false;
+  var TYPES = { mc: "Çoktan seçmeli", tf: "Doğru / Yanlış", order: "Sıralama", open: "Açık uçlu" };
+
+  function say(t, bad) { var m = $("#msg"); m.textContent = t; m.className = "msg" + (bad ? " bad" : ""); m.hidden = false; clearTimeout(say.t); say.t = setTimeout(function () { m.hidden = true; }, bad ? 9000 : 4500); }
+  function call(method, url, data) {
+    return fetch(url, { method: method, headers: { "content-type": "application/json" }, body: data ? JSON.stringify(data) : undefined })
+      .then(function (r) { return r.json().then(function (j) { if (!r.ok || j.error) throw new Error(j.error || ("HTTP " + r.status)); return j; }); });
+  }
+  function load(keep) {
+    return call("GET", "/api/data").then(function (d) { DB = d; list(); if (keep && cur) { var s = DB.stories.filter(function (x) { return x.id === cur; })[0]; if (s) edit(s); } });
+  }
+  function list() {
+    $("#list").innerHTML = DB.stories.map(function (s) {
+      var a = s.audio === "hazır" ? '<span class="st ok">ses hazır</span>' : '<span class="st no">ses ' + (s.audio === "eski" ? "eski" : "yok") + "</span>";
+      var m = s.missing && s.missing.length ? ' <span class="st no">' + s.missing.length + " kelime eksik</span>" : "";
+      return '<div class="item" data-id="' + esc(s.id) + '" aria-current="' + (s.id === cur) + '"><div><b>' + esc(s.title) + "</b><small>" + esc(s.level) + " · " + esc(s.id) + "</small><br>" + a + m + '</div><div class="mv"><button type="button" data-mv="-1" title="Yukarı">▲</button><button type="button" data-mv="1" title="Aşağı">▼</button></div></div>';
+    }).join("") || '<p class="help">Henüz hikaye yok.</p>';
+    $$("#list .item").forEach(function (el) {
+      el.onclick = function (e) {
+        var mv = e.target.closest("[data-mv]");
+        if (mv) { e.stopPropagation(); call("POST", "/api/move", { id: el.dataset.id, dir: +mv.dataset.mv }).then(function () { load(); }); return; }
+        cur = el.dataset.id; isNew = false; edit(DB.stories.filter(function (x) { return x.id === cur; })[0]); list();
+      };
+    });
+  }
+  var slug = function (t) { return t.toLowerCase().replace(/ä/g, "ae").replace(/ö/g, "oe").replace(/ü/g, "ue").replace(/ß/g, "ss").replace(/[^a-z0-9]+/g, "-").replace(/^-|-$/g, "").slice(0, 50); };
+
+  function qHtml(q, i) {
+    var h = '<div class="q" data-t="' + q.t + '"><div class="q-top"><span>' + (i + 1) + ". " + TYPES[q.t] + '</span><button class="x" type="button" data-del title="Soruyu sil">✕</button></div>' +
+      '<label>Soru (Almanca)<input data-f="q" value="' + esc(q.q) + '"></label>';
+    if (q.t === "mc") h += '<p class="help">Doğru seçeneğin solundaki yuvarlağı işaretle.</p>' + [0, 1, 2, 3].map(function (k) {
+      return '<div class="opt"><input type="radio" name="mc' + i + '" value="' + k + '"' + (q.a === k ? " checked" : "") + ' aria-label="Doğru seçenek"><input data-o="' + k + '" placeholder="Seçenek ' + "ABCD"[k] + (k > 2 ? " (isteğe bağlı)" : "") + '" value="' + esc((q.o || [])[k] || "") + '"></div>';
+    }).join("");
+    if (q.t === "tf") h += '<div class="row"><label>Doğru cevap<select data-f="a"><option value="1"' + (q.a ? " selected" : "") + '>Richtig (Doğru)</option><option value="0"' + (q.a === false ? " selected" : "") + '>Falsch (Yanlış)</option></select></label><label>Açıklama (Almanca, isteğe bağlı)<input data-f="why" value="' + esc(q.why || "") + '"></label></div>';
+    if (q.t === "order") h += '<p class="help">Olayları yaz, yanına doğru sıra numarasını gir.</p>' + [0, 1, 2, 3].map(function (k) {
+      return '<div class="ord"><input type="number" min="1" max="4" data-n="' + k + '" placeholder="Sıra" value="' + ((q.a || [])[k] || "") + '"><input data-o="' + k + '" placeholder="Olay ' + (k + 1) + (k > 2 ? " (isteğe bağlı)" : "") + '" value="' + esc((q.o || [])[k] || "") + '"></div>';
+    }).join("");
+    if (q.t === "open") h += '<label>Örnek cevap (Almanca)<input data-f="a" value="' + esc(q.a || "") + '"></label>';
+    return h + "</div>";
+  }
+  function readQ(el) {
+    var t = el.dataset.t, q = { t: t, q: $('[data-f="q"]', el).value };
+    if (t === "mc") {
+      var opts = $$("[data-o]", el).map(function (x) { return x.value.trim(); });
+      var r = $("input[type=radio]:checked", el), pick = r ? +r.value : -1;
+      q.o = []; q.a = -1;
+      opts.forEach(function (o, k) { if (o) { if (k === pick) q.a = q.o.length; q.o.push(o); } });
+    }
+    if (t === "tf") { q.a = $('[data-f="a"]', el).value === "1"; q.why = $('[data-f="why"]', el).value; }
+    if (t === "order") { q.o = []; q.a = []; $$("[data-o]", el).forEach(function (x, k) { if (x.value.trim()) { q.o.push(x.value.trim()); q.a.push(+$('[data-n="' + k + '"]', el).value || 0); } }); }
+    if (t === "open") q.a = $('[data-f="a"]', el).value;
+    return q;
+  }
+  function vocRow(v) { return '<div class="voc"><input placeholder="Almanca (ör. die Bohne)" value="' + esc(v[0]) + '"><input placeholder="Almanca açıklama (isteğe bağlı)" value="' + esc(v[1]) + '"><input placeholder="Türkçe" value="' + esc(v[2]) + '"><button class="x" type="button" title="Sil">✕</button></div>'; }
+
+  function edit(s) {
+    var ed = $("#ed");
+    ed.innerHTML =
+      '<div class="bar"><h2 style="margin:0;flex:1">' + (isNew ? "Yeni hikaye" : esc(s.title)) + "</h2>" + (isNew ? "" : '<a class="b ghost" style="text-decoration:none" target="_blank" href="/app.html#okuma/' + esc(s.id) + '">Önizle ↗</a><button class="b bad" id="del" type="button">Sil</button>') + "</div>" +
+      '<fieldset><legend>Genel</legend><div class="row">' +
+      '<label>Başlık (Almanca)<input id="f-title" value="' + esc(s.title) + '"></label>' +
+      '<label>Seviye<select id="f-level">' + ["A1", "A2", "B1", "B2", "C1"].map(function (l) { return "<option" + (s.level === l ? " selected" : "") + ">" + l + "</option>"; }).join("") + "</select></label>" +
+      '<label>Kitap / seri<input id="f-book" value="' + esc(s.book || "") + '"></label>' +
+      '<label>Kimlik (ID)<input id="f-id" value="' + esc(s.id) + '"' + (isNew ? "" : " readonly") + '><small>Linkte görünür. Sonradan değişmez.</small></label>' +
+      '<label>Ses<select id="f-voice"><option value="">Otomatik</option><option value="female"' + (s.voice === "female" ? " selected" : "") + '>Kadın sesi</option><option value="male"' + (s.voice === "male" ? " selected" : "") + ">Erkek sesi</option></select></label></div>" +
+      '<div class="row" style="align-items:end"><label>Resim (JPG veya PNG)<input type="file" id="f-img" accept="image/jpeg,image/png"><small>Hikayenin üstünde görünür.</small></label>' + (s.img ? '<img class="img-prev" id="img-prev" src="/' + esc(s.img) + '?t=' + Date.now() + '" alt="">' : '<img class="img-prev" id="img-prev" alt="" hidden>') + "</div></fieldset>" +
+      '<fieldset><legend>Metin</legend><p class="help">Almanca hikaye metni. Paragrafları boş bir satırla ayır.</p><textarea id="f-text" rows="12" lang="de">' + esc((s.text || []).join("\n\n")) + "</textarea></fieldset>" +
+      '<fieldset><legend>Kelime anlamları</legend><p class="help">Metindeki her kelime. Ziyaretçi kelimeye dokununca bunu görür. Kırmızı olanların anlamı henüz yok. Aynı kelime başka hikayelerde de aynı anlamla görünür.</p><div class="wordwrap"><table class="w"><thead><tr><th>Kelime</th><th>Temel hâli</th><th>Türkçe anlamı</th></tr></thead><tbody id="words"></tbody></table></div><div class="bar"><button class="b ghost" type="button" id="re-words">Metinden kelimeleri yenile</button></div></fieldset>' +
+      '<fieldset><legend>Önemli kelimeler</legend><p class="help">Hikayenin yanında liste olarak görünür.</p><div id="voc">' + (s.vocab || []).map(vocRow).join("") + '</div><div class="bar"><button class="b ghost" type="button" id="add-voc">+ Kelime ekle</button></div></fieldset>' +
+      '<fieldset><legend>Sorular</legend><div id="qs" style="display:grid;gap:12px">' + (s.questions || []).map(qHtml).join("") + '</div><div class="bar">' + Object.keys(TYPES).map(function (t) { return '<button class="b ghost" type="button" data-addq="' + t + '">+ ' + TYPES[t] + "</button>"; }).join("") + "</div></fieldset>" +
+      '<div class="bar"><button class="b" type="button" id="save">Kaydet</button>' + (isNew ? "" : '<button class="b ghost" type="button" id="audio">Sesi üret (ElevenLabs)</button><span class="help">Ses: ' + esc(s.audio || "yok") + (s.audio === "eski" ? " — metin değişti, sesi yeniden üret." : "") + "</span>") + "</div>";
+
+    var imgData = null;
+    var words = {};
+    function fillWords() {
+      var seen = {}, rows = [];
+      $("#f-text").value.split(/\n\s*\n/).forEach(function (p) { (p.match(WORD) || []).forEach(function (w) { var k = w.toLowerCase(); if (seen[k]) return; seen[k] = 1; rows.push(w); }); });
+      var old = {}; $$("#words tr").forEach(function (tr) { old[tr.dataset.k] = [$("input", tr).value, $$("input", tr)[1].value]; });
+      rows.sort(function (a, b) { var ma = !DB.sozluk[a] && !DB.sozluk[a.toLowerCase()], mb = !DB.sozluk[b] && !DB.sozluk[b.toLowerCase()]; return mb - ma; });
+      $("#words").innerHTML = rows.map(function (w) {
+        var key = DB.sozluk[w] ? w : w.toLowerCase(), m = old[key] || DB.sozluk[key] || ["", ""];
+        return '<tr data-k="' + esc(key) + '" class="' + (m[1] ? "" : "miss") + '"><td lang="de">' + esc(w) + '</td><td><input lang="de" value="' + esc(m[0]) + '"></td><td><input value="' + esc(m[1]) + '"></td></tr>';
+      }).join("");
+      $$("#words tr").forEach(function (tr) { $$("input", tr)[1].oninput = function () { tr.className = this.value.trim() ? "" : "miss"; }; });
+    }
+    fillWords();
+    $("#re-words").onclick = fillWords;
+    $("#f-title").oninput = function () { if (isNew) $("#f-id").value = slug(this.value); };
+    $("#add-voc").onclick = function () { $("#voc").insertAdjacentHTML("beforeend", vocRow(["", "", ""])); };
+    $("#voc").onclick = function (e) { if (e.target.closest(".x")) e.target.closest(".voc").remove(); };
+    $("#qs").onclick = function (e) { if (e.target.closest("[data-del]")) e.target.closest(".q").remove(); };
+    $$("[data-addq]").forEach(function (b) { b.onclick = function () { var n = $$("#qs .q").length; $("#qs").insertAdjacentHTML("beforeend", qHtml({ t: b.dataset.addq, q: b.dataset.addq === "order" ? "Nummeriere die Ereignisse von 1 bis 3." : "", o: [], a: b.dataset.addq === "mc" ? -1 : undefined }, n)); }; });
+    $("#f-img").onchange = function () {
+      var f = this.files[0]; if (!f) return;
+      var img = new Image(); img.onload = function () {
+        var w = Math.min(1200, img.width), h = Math.round(img.height * w / img.width), c = document.createElement("canvas");
+        c.width = w; c.height = h; c.getContext("2d").drawImage(img, 0, 0, w, h);
+        imgData = c.toDataURL("image/jpeg", 0.85); $("#img-prev").src = imgData; $("#img-prev").hidden = false;
+      }; img.src = URL.createObjectURL(f);
+    };
+    if ($("#del")) $("#del").onclick = function () {
+      if (!confirm("„" + s.title + "“ hikayesi, sesi ve resmi silinsin mi? Bu geri alınamaz (yayınlamadan önce git ile geri alınabilir).")) return;
+      call("DELETE", "/api/story/" + encodeURIComponent(s.id)).then(function () { cur = null; $("#ed").innerHTML = '<p class="empty">Silindi. Siteden de kalkması için „Siteye yayınla“ya bas.</p>'; load(); }).catch(function (e) { say(e.message, true); });
+    };
+    if ($("#audio")) $("#audio").onclick = function () {
+      var b = this; b.disabled = true; b.textContent = "Ses üretiliyor…";
+      call("POST", "/api/audio/" + encodeURIComponent(s.id)).then(function (r) { say("Ses hazır (" + r.chars + " karakter)."); load(true); }).catch(function (e) { say(e.message, true); b.disabled = false; b.textContent = "Sesi üret (ElevenLabs)"; });
+    };
+    $("#save").onclick = function () {
+      var b = this;
+      var id = $("#f-id").value.trim();
+      var story = {
+        id: id, title: $("#f-title").value, level: $("#f-level").value, book: $("#f-book").value, voice: $("#f-voice").value, img: s.img || "",
+        text: $("#f-text").value.split(/\n\s*\n/).map(function (p) { return p.replace(/\s*\n\s*/g, " ").trim(); }).filter(Boolean),
+        vocab: $$("#voc .voc").map(function (r) { return $$("input", r).map(function (x) { return x.value; }); }),
+        questions: $$("#qs .q").map(readQ)
+      };
+      var w = {}; $$("#words tr").forEach(function (tr) { var i = $$("input", tr); if (i[1].value.trim()) w[tr.dataset.k] = [i[0].value, i[1].value]; });
+      b.disabled = true;
+      var up = imgData ? call("POST", "/api/image/" + encodeURIComponent(id), { data: imgData }).then(function (r) { story.img = r.img; }) : Promise.resolve();
+      up.then(function () { return call("POST", "/api/story", { story: story, words: w, isNew: isNew }); }).then(function (r) {
+        cur = id; isNew = false;
+        say("Kaydedildi." + (r.missing.length ? " Anlamı eksik " + r.missing.length + " kelime var." : "") + (r.audio !== "hazır" ? " Sesi üretmeyi unutma." : ""));
+        return load(true);
+      }).catch(function (e) { say(e.message, true); }).then(function () { b.disabled = false; });
+    };
+  }
+
+  $("#new").onclick = function () {
+    isNew = true; cur = null; list();
+    var last = DB.stories[DB.stories.length - 1] || {};
+    edit({ id: "", title: "", level: "A1", book: last.book || "", text: [], vocab: [], questions: [{ t: "mc", q: "", o: [], a: -1 }, { t: "tf", q: "" }, { t: "order", q: "Nummeriere die Ereignisse von 1 bis 3.", o: [], a: [] }, { t: "open", q: "", a: "" }] });
+  };
+  $("#publish").onclick = function () {
+    var b = this; if (!confirm("Bütün hikaye değişiklikleri siteye yayınlansın mı?")) return;
+    b.disabled = true; b.textContent = "Yayınlanıyor…";
+    call("POST", "/api/publish").then(function (r) { say(r.out); }).catch(function (e) { say(e.message, true); }).then(function () { b.disabled = false; b.textContent = "Siteye yayınla"; });
+  };
+  load().catch(function (e) { say("Veriler okunamadı: " + e.message, true); });
+})();
+</script>
+</body>
+</html>

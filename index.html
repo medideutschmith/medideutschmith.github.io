@@ -77,7 +77,7 @@
 <script>
   /* old tab links (site/#deyimler, #pflege ...) now live on app.html */
   (function () {
-    var h = location.hash.replace("#", ""), tools = { gunluk: 1, deyimler: 1, saglik: 1, pflege: 1, videolar: 1, test: 1, paylasimlar: 1, ana: 0 };
+    var h = location.hash.replace("#", ""), tools = { gunluk: 1, deyimler: 1, saglik: 1, pflege: 1, videolar: 1, test: 1, paylasimlar: 1, okuma: 1, ana: 0 };
     if (tools[h]) location.replace("app.html#" + (h === "pflege" ? "saglik" : h));
   })();
 </script>
@@ -107,6 +107,11 @@
   .codebox h3 { margin: 0 0 6px; font-size: 1.25rem; }
   .codebox ol { margin: 0; list-style: decimal; padding-left: 1.3em; color: var(--p-muted, #5e6d8f); line-height: 1.6; }
   .codebox b { color: var(--p-ink, #1c2f5c); }
+  /* closing: rows follow their content, so on wide but short screens the button never squeezes into the footer */
+  footer.closing { height: auto !important; min-height: 0; }
+  footer.closing > .wrap { height: auto !important; grid-template-rows: auto auto !important; row-gap: clamp(56px, 8vw, 112px) !important; }
+  .closing__cta { min-height: auto !important; }
+  .closing__cta > * { flex-shrink: 0; }
 </style>
 </head>
 <body>
@@ -261,9 +266,10 @@
     <div class="wrap grid grid--middle">
       <div class="span-6">
         <div class="section-head">
-          <h2 id="araclar-h">Sözlük ve test. <span class="muted">Ücretsiz, kayıt yok, telefonda da çalışır.</span></h2>
+          <h2 id="araclar-h">Okuma, sözlük ve test. <span class="muted">Ücretsiz, kayıt yok, telefonda da çalışır.</span></h2>
         </div>
         <ul class="rows">
+          <li><a class="rows__name" href="app.html#okuma">Okuma hikayeleri<small>Kelimeye dokun, Türkçesini gör; sesli dinle, sorularla kendini dene</small></a><span class="rows__value">12 hikaye</span></li>
           <li><a class="rows__name" href="app.html#deyimler">Deyim sözlüğü<small>Günlük hayat, iş ve sağlık deyimleri, anlamı ve örneğiyle</small></a><span class="rows__value">40 deyim</span></li>
           <li><a class="rows__name" href="app.html#saglik">Sağlık sözlüğü<small>Medizin, Pflege ve klinik terimleri, artikelleriyle</small></a><span class="rows__value">29 terim</span></li>
           <li><a class="rows__name" href="app.html#paylasimlar">Paylaşımlar<small>Instagram kartlarımız, cümleleri ve ipuçlarıyla</small></a><span class="rows__value">6 kart</span></li>
@@ -292,7 +298,7 @@
           <p class="footer__lede">Gündelik hayat ve sağlık alanı için Almanca, Türkçe açıklamalı.</p>
         </div>
         <div class="span-2 start-7 footer__col"><h3>Öğren</h3><ul><li><a href="#dersler">Dersler</a></li><li><a href="#pdf">Ücretsiz PDF</a></li><li><a href="#alanlar">İki alan</a></li></ul></div>
-        <div class="span-2 footer__col"><h3>Araçlar</h3><ul><li><a href="app.html#sinav">Sınav hazırlığı</a></li><li><a href="app.html#konular">Konu anlatımı</a></li><li><a href="app.html#pdf">Ücretsiz PDF'ler</a></li><li><a href="app.html#deyimler">Deyim sözlüğü</a></li><li><a href="app.html#saglik">Sağlık sözlüğü</a></li><li><a href="app.html#test">Kelime testi</a></li></ul></div>
+        <div class="span-2 footer__col"><h3>Araçlar</h3><ul><li><a href="app.html#sinav">Sınav hazırlığı</a></li><li><a href="app.html#konular">Konu anlatımı</a></li><li><a href="app.html#okuma">Okuma hikayeleri</a></li><li><a href="app.html#pdf">Ücretsiz PDF'ler</a></li><li><a href="app.html#deyimler">Deyim sözlüğü</a></li><li><a href="app.html#saglik">Sağlık sözlüğü</a></li><li><a href="app.html#test">Kelime testi</a></li></ul></div>
         <div class="span-2 footer__col"><h3>Kanallar</h3><ul><li><a href="https://www.instagram.com/medideutschmith/" target="_blank" rel="noopener">Instagram</a></li><li><a href="https://www.youtube.com/@Medideutschmith" target="_blank" rel="noopener">YouTube</a></li></ul></div>
       </div>
       <div class="footer__legal">

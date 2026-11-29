@@ -240,6 +240,86 @@
   .codebox h3 { margin: 0 0 6px; font-size: 1.25rem; }
   .codebox ol { margin: 0; list-style: decimal; padding-left: 1.3em; color: var(--p-muted, #5e6d8f); line-height: 1.6; }
   .codebox b { color: var(--p-ink, #1c2f5c); }
+
+  /* okuma */
+  .ok-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(260px, 1fr)); gap: var(--s-5); }
+  .ok-card { display: grid; grid-template-rows: auto 1fr; background: var(--surface); border-radius: var(--r-lg); overflow: hidden; color: inherit; text-decoration: none; transition: transform .2s; }
+  .ok-card:hover { transform: translateY(-2px); }
+  .ok-card img { width: 100%; aspect-ratio: 3 / 2; object-fit: cover; display: block; transition: transform .4s; }
+  .ok-card:hover img { transform: scale(1.02); }
+  .ok-card__body { padding: var(--s-4) var(--s-5) var(--s-5); display: grid; gap: var(--s-2); align-content: start; }
+  .ok-card .meta { display: flex; gap: var(--s-2); align-items: center; }
+  .ok-card h3 { margin: 0; font-size: 1.2rem; line-height: 1.25; }
+  .ok-card p { margin: 0; color: var(--muted); font-size: .92rem; }
+  .ok-done { font-size: .82rem; font-weight: 600; color: var(--accent); }
+  .ok-empty { color: var(--muted); }
+  .ok-back { display: inline-block; margin-bottom: var(--s-5); font-weight: 600; color: var(--accent); text-decoration: none; }
+  .ok-head { margin-bottom: var(--s-5); }
+  .ok-head .meta { display: flex; gap: var(--s-3); align-items: center; color: var(--muted); font-size: .9rem; margin-bottom: var(--s-2); }
+  .ok-head h2 { margin: 0; font-size: clamp(1.8rem, 1.2rem + 2vw, 2.8rem); letter-spacing: -0.02em; }
+  .ok-layout { display: grid; gap: var(--s-7); grid-template-columns: minmax(0, 1.5fr) minmax(0, 1fr); align-items: start; }
+  .ok-main { display: grid; gap: var(--s-4); }
+  .ok-side { display: grid; gap: var(--s-5); position: sticky; top: calc(var(--nav-h, 72px) + 70px); }
+  .ok-img { width: 100%; height: auto; border-radius: var(--r-lg); display: block; }
+  .ok-player { display: flex; align-items: center; gap: var(--s-3); background: var(--surface); border-radius: 999px; padding: 8px 10px 8px 8px; }
+  .ok-player[hidden] { display: none; }
+  .ok-play { flex: none; width: 48px; height: 48px; border-radius: 50%; border: 0; background: var(--accent); color: #fff; display: grid; place-items: center; cursor: pointer; transition: transform .15s, background .2s; }
+  .ok-play:hover { background: #0f6a63; } .ok-play:active { transform: scale(.94); }
+  .ok-play svg { width: 20px; height: 20px; fill: currentColor; }
+  .ok-play .i-pause, .is-playing .ok-play .i-play { display: none; } .is-playing .ok-play .i-pause { display: inline; }
+  .ok-bar { flex: 1; display: flex; align-items: center; gap: var(--s-3); min-width: 0; }
+  .ok-bar input { flex: 1; min-width: 0; accent-color: var(--accent); }
+  .ok-time { font-size: .85rem; color: var(--muted); font-variant-numeric: tabular-nums; white-space: nowrap; }
+  .ok-speed { flex: none; padding: 7px 14px; font-weight: 600; }
+  .ok-hint { margin: 0; color: var(--muted); font-size: .92rem; }
+  .ok-text { font-size: clamp(1.15rem, 1.05rem + .4vw, 1.4rem); line-height: 1.85; max-width: 62ch; }
+  .ok-text p { margin: 0 0 1em; }
+  .w { cursor: pointer; border-radius: 4px; padding: 1px 1px; transition: background .15s, color .15s; }
+  .w:hover { background: #e3efed; }
+  .w:focus-visible { outline: 2px solid var(--accent); outline-offset: 1px; }
+  .w.is-on { background: #ffe9a8; }
+  .w.is-sel { background: var(--accent); color: #fff; }
+  .ok-q__text .w:hover { text-decoration: underline dotted; background: transparent; }
+  .ok-pop { position: absolute; z-index: 60; max-width: min(320px, calc(100vw - 16px)); background: var(--ink); color: #fff; border-radius: 14px; padding: 12px 16px; box-shadow: 0 18px 40px -18px rgba(0,0,0,.55); }
+  .ok-pop p { margin: 0; }
+  .ok-pop__w { font-weight: 700; font-size: 1.1rem; }
+  .ok-pop__base { color: #ffce00; font-size: .92rem; }
+  .ok-pop__tr { margin-top: 4px !important; font-size: 1rem; line-height: 1.45; }
+  .ok-vocab h3 { margin: 0 0 var(--s-3); font-size: 1.1rem; }
+  .ok-vocab dl { margin: 0; display: grid; border-top: 1px solid var(--line); }
+  .ok-vocab dl > div { padding: 10px 0; border-bottom: 1px solid var(--line); display: grid; gap: 2px; }
+  .ok-vocab dt { font-weight: 600; }
+  .ok-vocab dd { margin: 0; color: var(--ink); }
+  .ok-vocab small { display: block; color: var(--muted); font-size: .85rem; }
+  .ok-quiz { margin-top: var(--s-9, 72px); border-top: 1px solid var(--line); padding-top: var(--s-7); }
+  .ok-quiz__head { display: flex; justify-content: space-between; align-items: baseline; gap: var(--s-4); flex-wrap: wrap; margin-bottom: var(--s-5); }
+  .ok-quiz__head h2 { margin: 0; font-size: clamp(1.5rem, 1.1rem + 1.2vw, 2.2rem); }
+  .ok-qs { list-style: none; margin: 0; padding: 0; display: grid; gap: var(--s-6); counter-reset: oq; max-width: 860px; }
+  .ok-q { display: grid; gap: var(--s-3); }
+  .ok-q__text { margin: 0; font-weight: 600; font-size: 1.1rem; }
+  .ok-q__text::before { counter-increment: oq; content: counter(oq) ". "; color: var(--accent); }
+  .ok-q__hint { margin: -6px 0 0; color: var(--muted); font-size: .88rem; }
+  .opts--tf { grid-template-columns: repeat(2, minmax(0, 220px)); }
+  .ok-order { display: grid; gap: var(--s-2); justify-items: start; }
+  .ok-order label { display: flex; align-items: center; gap: var(--s-3); padding: 6px 10px 6px 6px; border-radius: var(--r-md); border: 1px solid transparent; }
+  .ok-order label.is-right { background: #e3f3ef; border-color: #127c74; }
+  .ok-order label.is-wrong { background: #fbe9e7; border-color: #b3412f; }
+  .ok-order select { font: inherit; font-weight: 600; padding: 6px 8px; border-radius: 8px; border: 1px solid var(--line-strong); background: var(--bg); color: var(--ink); }
+  .ok-open { display: grid; gap: var(--s-2); justify-items: start; }
+  .ok-open textarea { width: 100%; max-width: 640px; font: inherit; padding: 10px 12px; border-radius: var(--r-md); border: 1px solid var(--line-strong); resize: vertical; }
+  .ok-check { margin-top: var(--s-1); }
+  .ok-fb:empty { display: none; }
+  .ok-pager { display: flex; justify-content: space-between; gap: var(--s-4); margin-top: var(--s-9, 72px); border-top: 1px solid var(--line); padding-top: var(--s-5); }
+  .ok-pager a { display: grid; gap: 2px; color: var(--ink); text-decoration: none; font-weight: 600; }
+  .ok-pager a small { color: var(--muted); font-weight: 400; }
+  .ok-pager .ok-next { text-align: right; margin-left: auto; }
+  @media (max-width: 860px) {
+    .ok-layout { grid-template-columns: 1fr; }
+    .ok-layout { gap: var(--s-5); }
+    .ok-side { display: contents; }
+    .ok-img { order: -1; }
+    .ok-vocab { order: 1; margin-top: var(--s-4); }
+  }
 </style>
 </head>
 <body>
@@ -250,6 +330,7 @@
     <nav class="nav__links" aria-label="Ana menü">
       <div class="nav__item"><a class="nav__link" href="index.html">Ana sayfa</a></div>
       <div class="nav__item"><a class="nav__link" href="#sinav">Sınav hazırlığı</a></div>
+      <div class="nav__item"><a class="nav__link" href="#okuma">Okuma</a></div>
       <div class="nav__item"><a class="nav__link" href="#deyimler">Deyimler</a></div>
       <div class="nav__item"><a class="nav__link" href="#videolar">Dersler</a></div>
     </nav>
@@ -274,6 +355,7 @@
     <div class="wrap tabs__row" role="navigation" aria-label="Bölümler">
       <a href="#sinav" data-route="sinav">Sınav hazırlığı</a>
       <a href="#konular" data-route="konular">Konu anlatımı</a>
+      <a href="#okuma" data-route="okuma">Okuma</a>
       <a href="#pdf" data-route="pdf">Ücretsiz PDF'ler</a>
       <a href="#deyimler" data-route="deyimler">Deyimler</a>
       <a href="#saglik" data-route="saglik">Sağlık terimleri</a>
@@ -308,6 +390,9 @@
     </section>
 
     <!-- ÜCRETSİZ PDF -->
+    <!-- OKUMA (okuma.js) -->
+    <section class="view" data-view="okuma" aria-label="Okuma" hidden></section>
+
     <section class="view" data-view="pdf" aria-label="Ücretsiz PDF'ler" hidden>
       <h2 class="freepdfs-h">Bizim ücretsiz PDF'lerimiz</h2>
       <div class="codebox"><div class="codebox__txt"><h3>Kodunla hemen indir</h3><ol><li>Instagram'daki PDF gönderisine yorum yaz.</li><li>Sana DM ile bir <b>kod</b> gelir.</li><li>„PDF'ini indir“e bas, kodu yaz. PDF hemen telefonuna iner.</li></ol></div><a class="btn btn--primary" href="indir.html">PDF'ini indir<svg class="m-arrow" viewBox="0 0 12 12" aria-hidden="true"><path class="m-arrow__stem" d="M1 6h8"/><path class="m-arrow__head" d="M4.5 2.5 8 6l-3.5 3.5"/></svg></a></div>
@@ -390,6 +475,7 @@
 
 <script src="data.js"></script>
 <script src="app.js"></script>
+<script src="okuma.js"></script>
 <script src="analytics.js"></script>
 <script type="module" src="assets/system.js"></script>
 <script type="module" src="assets/motion/motion.js"></script>

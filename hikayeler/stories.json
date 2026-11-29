@@ -1,0 +1,272 @@
+{
+  "stories": [
+    {
+      "id": "band07-01", "book": "Was im Garten wächst", "level": "A1", "title": "Das grüne Komma", "img": "hikayeler/img/band07-01.jpg",
+      "text": [
+        "Nuri legt eine Bohne auf nasse Watte. Das Glas steht am Fenster. Am Morgen ist die Bohne noch braun. Am Abend auch. „Schläft sie?“, fragt Nuri. Opa zuckt mit den Schultern.",
+        "Am dritten Morgen sieht Nuri etwas Helles. Aus der Bohne kommt eine kleine Wurzel. Sie sieht aus wie ein Komma. Nuri stellt seinen Stuhl ans Fenster. „Jetzt lese ich weiter“, sagt er."
+      ],
+      "questions": [
+        { "t": "mc", "q": "Worauf liegt die Bohne?", "o": ["Auf nasser Watte.", "Auf einem Teller mit Sand.", "Auf trockenem Holz."], "a": 0 },
+        { "t": "open", "q": "Wann sieht Nuri die Wurzel?", "a": "Am dritten Morgen." },
+        { "t": "tf", "q": "Nuri stellt das Glas in den Keller.", "a": false, "why": "Es steht am Fenster." },
+        { "t": "order", "q": "Nummeriere die Ereignisse von 1 bis 3.", "o": ["Eine Wurzel wächst", "Nuri holt den Stuhl", "Nuri legt die Bohne ins Glas"], "a": [2, 3, 1] },
+        { "t": "mc", "q": "Welches Wort passt? „Größer werden.“", "o": ["wachsen", "die Wurzel", "die Bohne"], "a": 0 },
+        { "t": "open", "q": "Woran erinnert ihn die Form der Wurzel?", "a": "An ein Komma." }
+      ],
+      "vocab": [
+        ["die Bohne", "Ein Samen, aus dem eine Pflanze wachsen kann.", "fasulye"],
+        ["die Watte", "Sehr weiches Material aus kleinen Fasern.", "pamuk"],
+        ["die Wurzel", "Der Pflanzenteil, der Wasser aufnimmt.", "kök"],
+        ["wachsen", "Größer werden.", "büyümek"]
+      ]
+    },
+    {
+      "id": "band07-02", "book": "Was im Garten wächst", "level": "A1", "title": "Wasser für die Sonne", "img": "hikayeler/img/band07-02.jpg",
+      "text": [
+        "Mia schaut zu den Sonnenblumen. Die Köpfe hängen tief. „Seid ihr müde?“ Sie fühlt die Erde. Sie ist trocken. Mia holt die blaue Kanne. Sie ist sehr schwer.",
+        "Mia stellt die Kanne ab und gießt mit beiden Händen. Erst am Abend kommt sie wieder. Die Blumen sehen besser aus. Jetzt hängt Mias Kopf. Papa gibt ihr ein Glas Wasser. „Du bist wohl auch eine Sonnenblume.“"
+      ],
+      "questions": [
+        { "t": "mc", "q": "Wie fühlt sich die Erde an?", "o": ["Trocken.", "Nass.", "Kalt und hart wie Eis."], "a": 0 },
+        { "t": "tf", "q": "Mia schaut erst am Abend wieder nach den Blumen.", "a": true, "why": "Nach dem Gießen wartet sie ab." },
+        { "t": "open", "q": "Welche Farbe hat die Kanne?", "a": "Blau." },
+        { "t": "order", "q": "Nummeriere die Ereignisse von 1 bis 3.", "o": ["Papa bringt Wasser", "Mia gießt", "Mia fühlt die Erde"], "a": [3, 2, 1] },
+        { "t": "mc", "q": "Welches Wort passt? „Der Boden, in dem Pflanzen wachsen.“", "o": ["trocken", "der Kopf", "die Erde"], "a": 2 },
+        { "t": "open", "q": "Warum nennt Papa Mia eine Sonnenblume?", "a": "Auch sie lässt den Kopf hängen und bekommt Wasser." }
+      ],
+      "vocab": [
+        ["die Erde", "Der Boden, in dem Pflanzen wachsen.", "toprak"],
+        ["trocken", "Ohne Wasser oder Feuchtigkeit.", "kuru"],
+        ["die Kanne", "Ein Gefäß mit Griff zum Gießen oder Eingießen.", "sulama kabı, ibrik"],
+        ["der Kopf", "Hier der obere Teil der Blume.", "baş (burada: çiçeğin başı)"]
+      ]
+    },
+    {
+      "id": "band07-03", "book": "Was im Garten wächst", "level": "A1", "title": "Rot unter Grün", "img": "hikayeler/img/band07-03.jpg",
+      "text": [
+        "Tom sucht Erdbeeren. Er sieht nur grüne Blätter. Seine kleine Schwester sitzt neben dem Beet. „Ich sehe Rot“, sagt sie. Tom schaut auf ihr rotes Kleid. „Das sehe ich auch.“",
+        "Sie hebt ein Blatt an. Darunter ist eine dicke Erdbeere. Tom setzt sich neben sie. Von hier unten sieht er noch zwei.",
+        "Eine für ihn, eine für seine Schwester. Die dicke bringen sie nach Hause. Mama darf auch einmal Rot sehen."
+      ],
+      "questions": [
+        { "t": "mc", "q": "Was sucht Tom?", "o": ["Erdbeeren.", "Tomaten.", "Äpfel."], "a": 0 },
+        { "t": "open", "q": "Wo ist die dicke Erdbeere?", "a": "Unter einem Blatt." },
+        { "t": "tf", "q": "Tom entdeckt die erste Erdbeere allein.", "a": false, "why": "Seine Schwester zeigt sie ihm." },
+        { "t": "mc", "q": "Welches Wort passt? „Ein meist grüner, flacher Pflanzenteil.“", "o": ["das Blatt", "entdecken", "darunter"], "a": 0 },
+        { "t": "order", "q": "Nummeriere die Ereignisse von 1 bis 3.", "o": ["Die Schwester hebt ein Blatt", "Tom setzt sich neben sie", "Tom schaut von oben"], "a": [2, 3, 1] },
+        { "t": "open", "q": "Für wen nehmen sie die dicke Erdbeere mit?", "a": "Für Mama." }
+      ],
+      "vocab": [
+        ["das Beet", "Ein Stück Garten für Pflanzen.", "tarh, bahçe yatağı"],
+        ["das Blatt", "Ein meist grüner, flacher Pflanzenteil.", "yaprak"],
+        ["darunter", "Unter dieser Sache.", "altında"],
+        ["entdecken", "Etwas zum ersten Mal sehen oder finden.", "keşfetmek, fark etmek"]
+      ]
+    },
+    {
+      "id": "band07-04", "book": "Was im Garten wächst", "level": "A2", "title": "Zwei Tüten im Wind", "img": "hikayeler/img/band07-04.jpg",
+      "text": [
+        "Auf den Samentüten sind Bilder. Auf einer ist eine Sonnenblume, auf der anderen ein Radieschen. Maja und ihre Tante säen zwei Reihen.",
+        "Als sie die leeren Tüten als Schilder aufstellen wollen, bläst der Wind sie vom Tisch. Welche Reihe war welche?",
+        "Die Tante will raten. Maja steckt erst einmal zwei leere Holzstäbe in die Erde. Nach einigen Wochen wachsen in einer Reihe rote Kugeln dicht am Boden.",
+        "Jetzt befestigt Maja die Tüte mit dem Radieschen am richtigen Stab. „Und die andere Reihe?“ Die Tante zeigt nach oben. „Die schreibt ihr Schild bald in den Himmel.“"
+      ],
+      "questions": [
+        { "t": "mc", "q": "Welche Bilder haben die Tüten?", "o": ["Sonnenblume und Radieschen.", "Bohne und Apfel.", "Rose und Birne."], "a": 0 },
+        { "t": "open", "q": "Was stellt Maja zunächst ins Beet?", "a": "Zwei leere Holzstäbe." },
+        { "t": "tf", "q": "Die roten Kugeln verraten eine der Reihen.", "a": true, "why": "Es sind Radieschen." },
+        { "t": "order", "q": "Nummeriere die Ereignisse von 1 bis 3.", "o": ["Maja befestigt die Radieschentüte", "Der Wind bewegt die Tüten", "Maja setzt leere Stäbe"], "a": [3, 1, 2] },
+        { "t": "mc", "q": "Welches Wort passt? „Ein kleines, oft rotes Gemüse.“", "o": ["säen", "das Radieschen", "befestigen"], "a": 1 },
+        { "t": "open", "q": "Warum wartet Maja mit den Schildern?", "a": "Sie will die Pflanzen erkennen und richtig beschriften." }
+      ],
+      "vocab": [
+        ["säen", "Samen in die Erde legen.", "(tohum) ekmek"],
+        ["die Reihe", "Mehrere Dinge oder Pflanzen in einer Linie.", "sıra"],
+        ["das Radieschen", "Ein kleines, oft rotes Gemüse.", "kırmızı turp"],
+        ["befestigen", "Etwas so anbringen, dass es hält.", "tutturmak, sabitlemek"]
+      ]
+    },
+    {
+      "id": "band07-05", "book": "Was im Garten wächst", "level": "A2", "title": "Der Gast im Salat", "img": "hikayeler/img/band07-05.jpg",
+      "text": [
+        "Jona findet eine Schnecke im Salat. Seine Schwester zählt die Löcher im Blatt. „Das war ihr Frühstück.“ Jona möchte die Schnecke ans andere Ende des Gartens bringen. Doch sie hält sich am Blatt fest.",
+        "Die Kinder schneiden nur das einzelne Blatt ab und tragen es samt Schnecke auf den Kompost. Dort liegen andere weiche Blätter. Am nächsten Morgen ist das Blatt leer.",
+        "„Wo ist sie jetzt?“ Die Schwester prüft die Salatköpfe. Im Beet glänzt eine Spur. Wohin sie führt, verraten die Kinder einander erst nach dem Frühstück."
+      ],
+      "questions": [
+        { "t": "mc", "q": "Wo sitzt die Schnecke zuerst?", "o": ["Auf einem Salatblatt.", "Auf der Regentonne.", "Auf einer Erdbeere."], "a": 0 },
+        { "t": "tf", "q": "Sie reißen die Schnecke vom Blatt.", "a": false, "why": "Sie tragen das Blatt zusammen mit der Schnecke." },
+        { "t": "open", "q": "Wohin tragen die Kinder sie?", "a": "Auf den Kompost." },
+        { "t": "order", "q": "Nummeriere die Ereignisse von 1 bis 3.", "o": ["Eine Spur glänzt im Beet", "Die Kinder schneiden das Blatt ab", "Die Schwester zählt Löcher"], "a": [3, 2, 1] },
+        { "t": "mc", "q": "Welches Wort passt? „Zusammen mit.“", "o": ["samt", "die Schnecke", "die Spur"], "a": 0 },
+        { "t": "open", "q": "Woran erkennen sie am nächsten Morgen, dass eine Schnecke unterwegs war?", "a": "An der glänzenden Spur." }
+      ],
+      "vocab": [
+        ["die Schnecke", "Ein kleines Tier, das langsam kriecht und oft ein Haus trägt.", "salyangoz"],
+        ["die Spur", "Ein Zeichen dafür, dass etwas vorbeigekommen ist.", "iz"],
+        ["der Kompost", "Ein Platz für Pflanzenreste, aus denen Erde wird.", "kompost"],
+        ["samt", "Zusammen mit.", "ile birlikte"]
+      ]
+    },
+    {
+      "id": "band07-06", "book": "Was im Garten wächst", "level": "A2", "title": "Schnittlauch für vier", "img": "hikayeler/img/band07-06.jpg",
+      "text": [
+        "Auf dem Balkon schneidet Frau Reis Schnittlauch. Für die Kartoffeln braucht sie nur wenig. Ihre Nachbarin fragt über das Geländer, ob noch etwas übrig ist. Sie möchte Quark für vier Personen machen.",
+        "Frau Reis schneidet ein zweites Bündel, dann hält sie inne. Der Topf sieht schon kahl aus. Statt noch mehr abzuschneiden, trägt sie ihre Kartoffeln hinüber.",
+        "Die Nachbarin rührt den Schnittlauch in eine große Schüssel Quark. Für vier reicht es gut. Am Ende sind beide Töpfe leer. Nur der kleine Topf auf dem Balkon ist noch grün."
+      ],
+      "questions": [
+        { "t": "mc", "q": "Was möchte die Nachbarin zubereiten?", "o": ["Suppe.", "Quark.", "Tee."], "a": 1 },
+        { "t": "open", "q": "Was bringt Frau Reis außer Schnittlauch mit?", "a": "Ihre Kartoffeln." },
+        { "t": "tf", "q": "Frau Reis lässt etwas Schnittlauch im Topf stehen.", "a": true, "why": "Sie schneidet nicht alles ab." },
+        { "t": "mc", "q": "Welches Wort passt? „Ein Küchenkraut mit dünnen grünen Halmen.“", "o": ["der Schnittlauch", "kahl", "das Bündel"], "a": 0 },
+        { "t": "order", "q": "Nummeriere die Ereignisse von 1 bis 3.", "o": ["Die Nachbarin fragt danach", "Beide bringen ihr Essen zusammen", "Frau Reis schneidet Schnittlauch"], "a": [2, 3, 1] },
+        { "t": "open", "q": "Welcher Topf ist am Ende noch grün?", "a": "Der Pflanztopf auf dem Balkon." }
+      ],
+      "vocab": [
+        ["der Schnittlauch", "Ein Küchenkraut mit dünnen grünen Halmen.", "frenk soğanı"],
+        ["das Bündel", "Mehrere Dinge, die man zusammen in der Hand hält.", "demet"],
+        ["übrig", "Nach dem Benutzen noch da.", "artan, kalan"],
+        ["kahl", "Fast ohne Blätter, Halme oder Haare.", "çıplak, kel"]
+      ]
+    },
+    {
+      "id": "band07-07", "book": "Was im Garten wächst", "level": "B1", "title": "Die Bank wandert", "img": "hikayeler/img/band07-07.jpg",
+      "text": [
+        "Als Enno morgens die neue Bank unter den Apfelbaum stellte, passte sie genau in den Schatten.",
+        "Zum Mittag saß seine Tochter darauf und hielt beide Hände über die Augen. „Du hast mir doch einen Schattenplatz versprochen!“ Enno rückte die Bank einen Meter weiter.",
+        "Nach dem Essen war der Schatten wieder gewandert. Diesmal malte das Mädchen mit einem Stock den Rand in die Erde. Am nächsten Morgen markierten sie ihn noch einmal, mittags und abends ebenso.",
+        "Eine Stelle lag zur gewünschten Frühstückszeit im Schatten, eine andere zur Lesezeit. Enno hörte auf, den einzig richtigen Platz zu suchen. Die Bank bekam zwei flache Steine als Markierungen. Welchen man brauchte, hing davon ab, was man dort tun wollte."
+      ],
+      "questions": [
+        { "t": "mc", "q": "Warum hält die Tochter die Hände über die Augen?", "o": ["Die Sonne blendet sie.", "Sie spielt Verstecken.", "Der Wind ist kalt."], "a": 0 },
+        { "t": "open", "q": "Wie markiert sie den Rand des Schattens?", "a": "Mit einem Stock in der Erde." },
+        { "t": "tf", "q": "Ein Platz bleibt den ganzen Tag gleich schattig.", "a": false, "why": "Der Schatten wandert." },
+        { "t": "order", "q": "Nummeriere die Ereignisse von 1 bis 3.", "o": ["Zwei Steine zeigen geeignete Plätze", "Das Mädchen markiert den Schatten", "Enno stellt die Bank auf"], "a": [3, 2, 1] },
+        { "t": "mc", "q": "Welches Wort passt? „So hell leuchten, dass man schlecht sieht.“", "o": ["blenden", "der Schatten", "markieren"], "a": 0 },
+        { "t": "open", "q": "Warum ist kein einzelner Standort für alles ideal?", "a": "Frühstück und Lesen finden zu verschiedenen Zeiten statt, und der Schatten verlagert sich." }
+      ],
+      "vocab": [
+        ["der Schatten", "Ein dunklerer Bereich, in den kein direktes Licht fällt.", "gölge"],
+        ["blenden", "So hell leuchten, dass man schlecht sieht.", "gözünü kamaştırmak"],
+        ["markieren", "Eine Stelle mit einem Zeichen kenntlich machen.", "işaretlemek"],
+        ["abhängen von", "Durch etwas anderes bestimmt werden.", "-e bağlı olmak"]
+      ]
+    },
+    {
+      "id": "band07-08", "book": "Was im Garten wächst", "level": "B1", "title": "Ein Tuch für die Ferien", "img": "hikayeler/img/band07-08.jpg",
+      "text": [
+        "Während der Ferien sollte Deniz einen kleinen Tontopf im Garten betreuen. Schon am ersten heißen Nachmittag war die Erde oben trocken. Im Schuppen fand Deniz ein Tuch und legte es feucht über den Topfrand, ohne die Pflanze zu bedecken. Für einen langen Urlaub war das kein verlässlicher Plan.",
+        "Deniz schrieb der Besitzerin, wann die Erde zuletzt gegossen worden war. Die Antwort kam erst am Abend. Unter dem Topf stand eine flache Schale, die zur Bewässerung gehörte. Sie war hinter einem Brett verschwunden.",
+        "Deniz fand sie und ließ sich zeigen, wie sie bisher benutzt worden war. Das feuchte Tuch wurde wieder zum Putztuch. Im Gartenheft blieb sein Bild trotzdem erhalten: als Erinnerung daran, erst nachzufragen, bevor man eine neue Lösung für ein altes System erfindet."
+      ],
+      "questions": [
+        { "t": "mc", "q": "Was probiert Deniz zuerst aus?", "o": ["Eine Glasglocke.", "Einen neuen Topf.", "Ein feuchtes Tuch."], "a": 2 },
+        { "t": "tf", "q": "Deniz wendet sich an die Besitzerin.", "a": true, "why": "So erfährt Deniz von der vorhandenen Schale." },
+        { "t": "open", "q": "Wo findet Deniz die passende Schale?", "a": "Hinter einem Brett." },
+        { "t": "order", "q": "Nummeriere die Ereignisse von 1 bis 3.", "o": ["Deniz findet die Schale", "Die Besitzerin antwortet", "Deniz legt das Tuch auf"], "a": [3, 2, 1] },
+        { "t": "mc", "q": "Welches Wort passt? „So, dass man darauf vertrauen kann.“", "o": ["der Ton", "betreuen", "verlässlich"], "a": 2 },
+        { "t": "open", "q": "Woran soll die Zeichnung im Gartenheft erinnern?", "a": "Zuerst herauszufinden, wie etwas bereits funktioniert." }
+      ],
+      "vocab": [
+        ["der Ton", "Erde, aus der man Gefäße formen und brennen kann.", "kil"],
+        ["die Bewässerung", "Die Versorgung von Pflanzen mit Wasser.", "sulama"],
+        ["verlässlich", "So, dass man darauf vertrauen kann.", "güvenilir"],
+        ["betreuen", "Sich für eine gewisse Zeit um etwas kümmern.", "bakmak, ilgilenmek"]
+      ]
+    },
+    {
+      "id": "band07-09", "book": "Was im Garten wächst", "level": "B1", "title": "Was wiegt der Kürbis?", "img": "hikayeler/img/band07-09.jpg",
+      "text": [
+        "Beim Erntefest durften Kinder das Gewicht eines Kürbisses schätzen. Mali sah auf die Waage. Der Zeiger stand schon vor dem Wiegen ein Stück über null.",
+        "Sie flüsterte es dem Mann am Stand zu. Er war froh über den Hinweis, wollte aber die ersten Zettel nicht einfach wegwerfen.",
+        "Sie wogen den leeren Korb und dann den Korb mit Kürbis. Den Unterschied schrieben sie auf eine verdeckte Karte. Alle früheren Schätzungen durften bleiben, weil sie ohne Blick auf den Zeiger abgegeben worden waren.",
+        "Als die Karte am Abend umgedreht wurde, hatte ein kleines Mädchen fast genau richtig gelegen. Mali gewann keinen Preis. Dafür durfte sie bei der nächsten Runde die Waage einstellen. Das war ihr fast lieber."
+      ],
+      "questions": [
+        { "t": "mc", "q": "Was bemerkt Mali vor dem Wiegen?", "o": ["Der Kürbis ist hohl.", "Der Korb ist kaputt.", "Der Zeiger steht nicht auf null."], "a": 2 },
+        { "t": "open", "q": "Wie bestimmen sie das Kürbisgewicht?", "a": "Sie ziehen das Korbgewicht vom Gesamtgewicht ab." },
+        { "t": "tf", "q": "Die ersten Schätzungen werden weggeworfen.", "a": false, "why": "Sie bleiben im Spiel." },
+        { "t": "mc", "q": "Welches Wort passt? „Ein Gerät in den richtigen Zustand bringen.“", "o": ["der Zeiger", "einstellen", "der Unterschied"], "a": 1 },
+        { "t": "order", "q": "Nummeriere die Ereignisse von 1 bis 3.", "o": ["Die Karte wird am Abend umgedreht", "Sie wiegen den leeren Korb", "Mali prüft den Zeiger"], "a": [3, 2, 1] },
+        { "t": "open", "q": "Warum dürfen die ersten Zettel bleiben?", "a": "Die Kinder haben geschätzt, ohne den falschen Zeigerstand zu sehen." }
+      ],
+      "vocab": [
+        ["schätzen", "Eine Größe ungefähr angeben.", "tahmin etmek"],
+        ["der Zeiger", "Der bewegliche Teil einer Skala.", "ibre"],
+        ["der Unterschied", "Hier der Abstand zwischen zwei gemessenen Werten.", "fark"],
+        ["einstellen", "Ein Gerät in den richtigen Zustand bringen.", "ayarlamak"]
+      ]
+    },
+    {
+      "id": "band07-10", "book": "Was im Garten wächst", "level": "B2", "title": "Der umgefallene Birnbaum", "img": "hikayeler/img/band07-10.jpg",
+      "text": [
+        "Nach dem Sturm lag der Birnbaum quer über dem Weg. Im Gartenvorstand wollte man ihn rasch räumen und durch einen jungen ersetzen. Eine Gärtnerin schlug vor, wenigstens einen Teil des Stamms liegen zu lassen.",
+        "Sie erklärte, dass Besucher dort sehen könnten, wie Holz sich nach und nach veränderte. Der Wegewart fürchtete vor allem, dass der schmale Zugang versperrt blieb.",
+        "Als beide den Stamm von verschiedenen Seiten betrachteten, wurde ihre vermeintliche Meinungsverschiedenheit kleiner. Niemand wollte den Weg dauerhaft blockieren, und niemand verlangte, jedes Stück Holz zu beseitigen. Sie ließen ein kurzes Stück am Rand liegen und zeichneten die Lage auf dem Beetplan ein.",
+        "Den jungen Baum pflanzten sie an einer anderen Stelle. Im Protokoll stand später nicht, der alte Baum sei gerettet worden. Gerettet hatten sie die Möglichkeit, ihm noch eine Weile beim Verschwinden zuzusehen."
+      ],
+      "questions": [
+        { "t": "mc", "q": "Was behindert der Baum nach dem Sturm?", "o": ["Den Blick aus der Küche.", "Den Zugang auf dem Weg.", "Das Schließen der Gartentür."], "a": 1 },
+        { "t": "open", "q": "Wozu möchte die Gärtnerin Holz liegen lassen?", "a": "Damit Besucher die Veränderung des Holzes beobachten können." },
+        { "t": "tf", "q": "Der gesamte Baum bleibt quer auf dem Weg.", "a": false, "why": "Nur ein kurzes Stück bleibt am Rand." },
+        { "t": "order", "q": "Nummeriere die Ereignisse von 1 bis 3.", "o": ["Beide betrachten den Stamm", "Der Sturm wirft den Baum um", "Ein Stück wird am Rand eingeplant"], "a": [2, 1, 3] },
+        { "t": "mc", "q": "Welches Wort passt? „Der dicke Hauptteil eines Baums.“", "o": ["der Zugang", "dauerhaft", "der Stamm"], "a": 2 },
+        { "t": "open", "q": "Was meint das Ende mit der Möglichkeit des Zusehens?", "a": "Der Baum lebt nicht weiter, doch sein allmählicher Zerfall bleibt sichtbar." }
+      ],
+      "vocab": [
+        ["der Stamm", "Der dicke Hauptteil eines Baums.", "ağaç gövdesi"],
+        ["der Zugang", "Ein Weg, über den man einen Ort erreichen kann.", "giriş, geçit"],
+        ["dauerhaft", "Für lange Zeit oder für immer.", "kalıcı, sürekli"],
+        ["beseitigen", "Vollständig entfernen.", "ortadan kaldırmak"]
+      ]
+    },
+    {
+      "id": "band07-11", "book": "Was im Garten wächst", "level": "B2", "title": "Die Breite einer Schubkarre", "img": "hikayeler/img/band07-11.jpg",
+      "text": [
+        "Im Plan für den neuen Garten waren alle Wege gleich breit. Die Zeichnerin Fina hatte die Maße von einer vorhandenen Schubkarre genommen und links und rechts Platz hinzugerechnet.",
+        "Als sie den Plan vorstellte, fragte Herr Lenz, ob sie die Karre leer oder voll gemessen habe. Die Breite, antwortete Fina, ändere sich durch den Inhalt doch nicht.",
+        "Herr Lenz schob eine beladene Karre bis zur ersten Kurve. An der engsten Stelle musste er seitlich treten, um sie zu halten. Seine Schuhe standen genau dort, wo auf der Zeichnung schon Salat wachsen sollte.",
+        "Fina radierte nicht alle Wege breiter. Sie änderte nur die Kurven und zwei Stellen, an denen man einander ausweichen können musste. Neben das Maß schrieb sie diesmal auch, was ein Mensch an dieser Stelle tat. Die Karre blieb so breit wie zuvor. Der Weg war trotzdem ein anderer geworden."
+      ],
+      "questions": [
+        { "t": "mc", "q": "Was misst Fina anfangs?", "o": ["Die Breite einer Schubkarre.", "Die Höhe des Zauns.", "Die Länge der Salatblätter."], "a": 0 },
+        { "t": "tf", "q": "Fina ändert gezielt bestimmte Stellen.", "a": true, "why": "Sie verbreitert nicht pauschal alle Wege." },
+        { "t": "open", "q": "Warum steht Herr Lenz in der Kurve seitlich?", "a": "Er muss die beladene Karre im Gleichgewicht halten." },
+        { "t": "order", "q": "Nummeriere die Ereignisse von 1 bis 3.", "o": ["Fina ändert die Kurven", "Herr Lenz zeigt die Fahrt", "Fina stellt den Plan vor"], "a": [3, 2, 1] },
+        { "t": "mc", "q": "Welches Wort passt? „Mit einer Last gefüllt.“", "o": ["die Schubkarre", "berücksichtigen", "beladen"], "a": 2 },
+        { "t": "open", "q": "Welche Annahme korrigiert Fina?", "a": "Neben Fahrzeugmaßen muss auch die Bewegung des Menschen berücksichtigt werden." }
+      ],
+      "vocab": [
+        ["die Schubkarre", "Ein kleiner Wagen, den man mit beiden Händen schiebt.", "el arabası"],
+        ["beladen", "Mit einer Last gefüllt.", "yüklü"],
+        ["ausweichen", "Zur Seite gehen, um Platz zu machen.", "yol vermek, kenara çekilmek"],
+        ["berücksichtigen", "Etwas in eine Entscheidung einbeziehen.", "göz önünde bulundurmak"]
+      ]
+    },
+    {
+      "id": "band07-12", "book": "Was im Garten wächst", "level": "B2", "title": "Saatgut mit Geschichte", "img": "hikayeler/img/band07-12.jpg",
+      "text": [
+        "Im Herbst übergab Frau Dehn der jungen Gärtnerin Alva eine Tüte trockener Bohnen. „Die hat meine Mutter schon angebaut.“",
+        "Alva wollte den Namen der Sorte für die Samentauschbörse aufschreiben. Frau Dehn nannte sie Küchenbohnen. Das sei kein richtiger Sortenname, meinte Alva und suchte ein Bestimmungsbuch.",
+        "Nach einer Stunde hatte sie drei Möglichkeiten und für jede einen Einwand. Frau Dehn erinnerte sich unterdessen an etwas anderes: Ihre Mutter hatte die schönsten Bohnen nie gekocht, sondern sorgfältig für das nächste Jahr getrocknet.",
+        "Alva legte das Buch beiseite und schrieb auf die Tüte, aus welchem Garten die Samen stammten und wie sie weitergegeben worden waren. Das Feld für den Sortennamen ließ sie frei. Bei der Börse nahm jemand gerade diese Tüte mit. Den Namen könne man noch suchen, sagte er. Die Herkunft hätte er später kaum noch herausfinden können."
+      ],
+      "questions": [
+        { "t": "mc", "q": "Was möchte Alva zunächst bestimmen?", "o": ["Den Sortennamen.", "Das Gewicht der Tüte.", "Das Alter des Gartentors."], "a": 0 },
+        { "t": "open", "q": "Was tat die Mutter mit den schönsten Bohnen?", "a": "Sie trocknete sie als Saatgut für das nächste Jahr." },
+        { "t": "tf", "q": "Alva schreibt eine der drei Vermutungen als sicheren Namen auf.", "a": false, "why": "Sie lässt das Feld frei." },
+        { "t": "mc", "q": "Welches Wort passt? „Woher etwas oder jemand kommt.“", "o": ["der Einwand", "die Herkunft", "das Saatgut"], "a": 1 },
+        { "t": "order", "q": "Nummeriere die Ereignisse von 1 bis 3.", "o": ["Die Tüte wird bei der Börse mitgenommen", "Alva prüft ein Bestimmungsbuch", "Frau Dehn übergibt die Bohnen"], "a": [3, 2, 1] },
+        { "t": "open", "q": "Warum ist die Herkunftsangabe für den Besucher wertvoll?", "a": "Sie bewahrt Wissen, das sich am Samen selbst später kaum ablesen lässt." }
+      ],
+      "vocab": [
+        ["das Saatgut", "Samen, die zur Aussaat bestimmt sind.", "tohumluk"],
+        ["die Sorte", "Eine bestimmte Form einer Nutzpflanze.", "çeşit, tür"],
+        ["die Herkunft", "Woher etwas oder jemand kommt.", "köken"],
+        ["der Einwand", "Ein Grund, der gegen eine Idee spricht.", "itiraz"]
+      ]
+    }
+  ]
+}
