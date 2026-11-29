@@ -1,0 +1,723 @@
+# B2 · İleri orta
+@Ekonomi ve iş dünyası
+die Wirtschaft | ekonomi
+die Konjunktur | ekonomik durum, konjonktür
+der Aufschwung | canlanma, yükseliş
+die Rezession | durgunluk
+die Inflation | enflasyon
+der Wettbewerb | rekabet
+die Nachfrage | talep
+das Angebot | arz; teklif
+der Markt | piyasa
+der Handel | ticaret
+der Export | ihracat
+der Import | ithalat
+die Investition | yatırım
+der Investor | yatırımcı
+das Kapital | sermaye
+die Aktie | hisse senedi
+die Börse | borsa
+der Haushalt | bütçe
+die Ausgaben | harcamalar
+die Einnahmen | gelirler
+die Bilanz | bilanço
+die Rendite | getiri
+die Effizienz | verimlilik
+die Produktivität | üretkenlik
+die Globalisierung | küreselleşme
+die Fusion | birleşme (şirket)
+die Insolvenz | iflas
+der Konkurs | iflas
+die Gründung | kuruluş
+der Unternehmer | girişimci
+die Verhandlung | müzakere
+das Zugeständnis | taviz
+der Kompromiss | uzlaşma
+die Vereinbarung | anlaşma
+die Klausel | madde (sözleşme)
+die Haftung | sorumluluk (hukuki)
+die Gewährleistung | garanti (yasal)
+der Auftraggeber | iş veren (sipariş veren)
+der Auftragnehmer | yüklenici
+der Lieferant | tedarikçi
+die Lieferkette | tedarik zinciri
+der Engpass | darboğaz
+die Kapazität | kapasite
+die Auslastung | doluluk oranı
+die Kennzahl | gösterge, rakam
+die Zielsetzung | hedef belirleme
+die Strategie | strateji
+die Maßnahme | önlem, tedbir
+die Umsetzung | uygulama, hayata geçirme
+die Herausforderung | zorluk, meydan okuma
+der Fachkräftemangel | nitelikli eleman eksikliği
+die Arbeitsbedingungen | çalışma koşulları
+die Vereinbarkeit | bağdaştırılabilirlik (iş ve aile)
+die Work-Life-Balance | iş-yaşam dengesi
+das Betriebsklima | iş yeri atmosferi
+die Hierarchie | hiyerarşi
+die Kompetenz | yetkinlik
+die Zuständigkeit | yetki alanı
+die Befugnis | yetki
+die Einarbeitung | işe alıştırma
+die Abmahnung | yazılı uyarı (iş)
+die Entlassung | işten çıkarma; taburcu
+die Abfindung | kıdem tazminatı
+der Tarifvertrag | toplu sözleşme
+der Mindestlohn | asgari ücret
+@Toplum, siyaset, hukuk
+die Gesellschaftsschicht | toplumsal tabaka
+die Ungleichheit | eşitsizlik
+die Benachteiligung | dezavantaj, ayrımcılık
+die Diskriminierung | ayrımcılık
+der Rassismus | ırkçılık
+die Vielfalt | çeşitlilik
+die Chancengleichheit | fırsat eşitliği
+die Teilhabe | katılım
+die Zivilgesellschaft | sivil toplum
+die Bürgerinitiative | vatandaş girişimi
+die Verfassung | anayasa
+das Grundgesetz | anayasa (Almanya)
+das Grundrecht | temel hak
+die Menschenwürde | insan onuru
+die Meinungsfreiheit | ifade özgürlüğü
+die Pressefreiheit | basın özgürlüğü
+der Bundestag | Federal Meclis
+die Bundesregierung | federal hükümet
+das Bundesland | eyalet
+die Kommune | belediye
+die Behörde | resmî kurum
+die Verwaltung | idare
+die Bürokratie | bürokrasi
+die Vorschrift | yönetmelik, kural
+die Verordnung | tüzük, yönetmelik
+die Genehmigung | izin, onay
+der Bescheid | resmî karar yazısı
+der Widerspruch | itiraz; çelişki
+die Frist | süre
+die Klage | dava
+der Kläger | davacı
+der Beklagte | davalı
+das Verfahren | süreç; dava
+der Richter | hâkim
+der Staatsanwalt | savcı
+die Verteidigung | savunma
+das Beweismittel | delil
+der Verdacht | şüphe
+der Täter | fail
+das Opfer | kurban, mağdur
+die Ermittlung | soruşturma
+der Datenschutz | veri koruma
+die Einwilligung | onay, rıza
+die Schweigepflicht | sır saklama yükümlülüğü
+@Bilim, teknoloji, çevre
+die Wissenschaft | bilim
+die Forschung | araştırma
+der Forscher | araştırmacı
+die Studie | çalışma, araştırma
+die Untersuchung | inceleme; muayene
+die Hypothese | hipotez
+das Experiment | deney
+die Erkenntnis | bilgi, kavrayış
+die Entdeckung | keşif
+die Erfindung | icat
+der Fortschritt | ilerleme
+die Entwicklung | gelişme
+die Innovation | yenilik
+die künstliche Intelligenz | yapay zekâ
+der Algorithmus | algoritma
+die Automatisierung | otomasyon
+die Infrastruktur | altyapı
+die Versorgung | tedarik; bakım
+die erneuerbare Energie | yenilenebilir enerji
+die Windkraft | rüzgâr enerjisi
+die Atomkraft | nükleer enerji
+der Ausstoß | emisyon
+das Treibhausgas | sera gazı
+die Erderwärmung | küresel ısınma
+der Artenschutz | tür koruma
+das Ökosystem | ekosistem
+die Ressourcenschonung | kaynakları koruma
+die Nachhaltigkeit | sürdürülebilirlik
+der Verzicht | vazgeçme, feragat
+die Folgen | sonuçlar
+die Auswirkung | etki
+der Einfluss | etki
+die Ursache | neden
+der Zusammenhang | bağlantı
+die Wechselwirkung | karşılıklı etki
+@Medya, dil, düşünce
+die Öffentlichkeit | kamuoyu
+die Berichterstattung | haber yapma
+die Falschmeldung | yalan haber
+die Glaubwürdigkeit | güvenilirlik
+die Manipulation | manipülasyon
+die Meinungsbildung | kanaat oluşumu
+die Debatte | tartışma
+die These | tez
+die Gegenthese | karşı tez
+die Schlussfolgerung | sonuç (çıkarım)
+die Stellungnahme | görüş bildirme
+der Vorwurf | suçlama
+die Rechtfertigung | haklı çıkarma, gerekçe
+die Voraussetzung | ön koşul
+die Annahme | varsayım
+die Behauptung | iddia
+der Beweis | kanıt
+der Aspekt | yön, boyut
+der Gesichtspunkt | bakış açısı
+der Vorteil | avantaj
+der Nachteil | dezavantaj
+die Abwägung | tartma, değerlendirme
+die Bewertung | değerlendirme
+die Einschätzung | değerlendirme, tahmin
+die Wahrnehmung | algı
+das Bewusstsein | bilinç, farkındalık
+die Haltung | tutum
+die Absicht | niyet
+das Anliegen | istek, dert
+das Bedürfnis | ihtiyaç
+die Erwartung | beklenti
+die Enttäuschung | hayal kırıklığı
+die Verunsicherung | belirsizlik, güvensizlik
+die Akzeptanz | kabul görme
+die Bereitschaft | istekli olma, hazır olma
+@Psikoloji ve ilişkiler
+die Psyche | ruh
+die Belastbarkeit | dayanıklılık (strese)
+die Überforderung | kapasitesinin üstünde yük
+die Erschöpfung | tükenmişlik, bitkinlik
+das Burnout | tükenmişlik sendromu
+die Bewältigung | baş etme
+die Selbstständigkeit | özerklik
+die Selbstbestimmung | kendi kaderini tayin
+das Selbstwertgefühl | öz değer duygusu
+die Empathie | empati
+das Einfühlungsvermögen | empati yeteneği
+die Zuverlässigkeit | güvenilirlik
+die Gewissenhaftigkeit | titizlik, vicdanlılık
+die Neugier | merak
+die Gelassenheit | soğukkanlılık
+die Spannung | gerilim
+die Auseinandersetzung | anlaşmazlık; ele alma
+die Kränkung | gücendirme
+die Rücksichtnahme | saygı gösterme
+die Anerkennung | takdir
+die Wertschätzung | değer verme
+die Zugehörigkeit | aidiyet
+@Fiiller (B2)
+abwägen | tartmak, ölçüp biçmek
+ableiten | türetmek, çıkarmak
+abschätzen | tahmin etmek
+anregen | teşvik etmek
+anstreben | hedeflemek
+auffordern | çağırmak, istemek
+aufweisen | göstermek, sahip olmak
+ausüben | icra etmek (meslek)
+auswirken | etkilemek (sich)
+beabsichtigen | niyet etmek
+beanspruchen | talep etmek; meşgul etmek
+bearbeiten | işlemek, ele almak
+beeinflussen | etkilemek
+beeinträchtigen | olumsuz etkilemek
+befürworten | desteklemek
+begünstigen | kolaylaştırmak, lehine olmak
+beherrschen | hâkim olmak
+beitragen | katkı sağlamak
+belegen | kanıtlamak; almak (kurs)
+benachteiligen | dezavantajlı duruma sokmak
+beschleunigen | hızlandırmak
+beseitigen | gidermek, ortadan kaldırmak
+bestreiten | inkâr etmek; karşılamak (masraf)
+betrachten | incelemek, bakmak
+bevorzugen | tercih etmek
+bewirken | sağlamak, yol açmak
+bezweifeln | şüphe etmek
+darlegen | açıklamak
+durchsetzen | kabul ettirmek
+eingreifen | müdahale etmek
+einbeziehen | dahil etmek
+einräumen | kabul etmek; tanımak (hak)
+einschätzen | değerlendirmek
+empfinden | hissetmek
+entgegenkommen | karşılamak; anlayış göstermek
+entlasten | yükünü hafifletmek
+entsprechen | karşılamak
+erfassen | kavramak; kaydetmek
+erläutern | açıklamak
+erleichtern | kolaylaştırmak
+erörtern | tartışmak, ele almak
+erweitern | genişletmek
+erzielen | elde etmek
+fördern | desteklemek
+gewährleisten | güvence altına almak
+hervorheben | vurgulamak
+hinterfragen | sorgulamak
+infrage stellen | sorgulamak
+nachvollziehen | anlamak (mantığını)
+neigen | eğilimli olmak
+plädieren | savunmak
+relativieren | göreceli kılmak
+schildern | anlatmak, tasvir etmek
+spiegeln | yansıtmak
+stützen | desteklemek
+überschätzen | gözünde büyütmek
+unterschätzen | hafife almak
+übertreiben | abartmak
+umsetzen | hayata geçirmek
+unterliegen | tabi olmak
+untermauern | desteklemek (kanıtla)
+veranlassen | sebep olmak; düzenlemek
+verdeutlichen | açıkça göstermek
+vereinfachen | basitleştirmek
+verfügen | sahip olmak (über)
+verknüpfen | bağlamak
+vermitteln | aktarmak; arabuluculuk yapmak
+verringern | azaltmak
+verschärfen | sertleştirmek, ağırlaştırmak
+verstärken | güçlendirmek
+vertreten | temsil etmek; savunmak
+verweisen | atıfta bulunmak
+verwirklichen | gerçekleştirmek
+vorbeugen | önlemek
+voraussetzen | ön koşul olarak gerektirmek
+wahrnehmen | algılamak; kullanmak (hak)
+widerlegen | çürütmek
+zurückführen | dayandırmak (auf)
+zusammenhängen | bağlantılı olmak
+zuschreiben | atfetmek
+@Sıfatlar (B2)
+angemessen | uygun, makul
+anspruchsvoll | zorlu, talepkâr
+aufwendig | zahmetli, masraflı
+ausgeglichen | dengeli
+ausschlaggebend | belirleyici
+bedenklich | endişe verici
+bedeutend | önemli
+beträchtlich | kayda değer
+differenziert | ayrıntılı, farklılaştırılmış
+dringend | acil
+effizient | verimli
+eigenständig | bağımsız
+einflussreich | etkili, nüfuzlu
+eingeschränkt | kısıtlı
+einseitig | tek taraflı
+entscheidend | belirleyici
+erheblich | önemli ölçüde
+fragwürdig | şüpheli
+gezielt | hedefli
+glaubwürdig | inandırıcı
+grundlegend | temel
+gründlich | esaslı, titiz
+herkömmlich | geleneksel
+hinreichend | yeterli
+langfristig | uzun vadeli
+kurzfristig | kısa vadeli
+maßgeblich | belirleyici
+nachvollziehbar | anlaşılır
+naheliegend | akla yakın
+objektiv | nesnel
+subjektiv | öznel
+offensichtlich | apaçık
+plausibel | makul, akla yatkın
+realistisch | gerçekçi
+rechtlich | hukuki
+sachlich | nesnel, konuya ilişkin
+umstritten | tartışmalı
+unabdingbar | vazgeçilmez
+unverzichtbar | vazgeçilmez
+vergleichbar | karşılaştırılabilir
+verbindlich | bağlayıcı
+vielfältig | çok çeşitli
+vorübergehend | geçici
+weitgehend | büyük ölçüde
+widersprüchlich | çelişkili
+zeitgemäß | çağa uygun
+zielgerichtet | amaca yönelik
+zunehmend | giderek artan
+zutreffend | doğru, isabetli
+zweifelhaft | şüpheli
+@Bağlaçlar ve kalıplar (B2)
+demzufolge | buna göre
+folglich | dolayısıyla
+infolgedessen | bunun sonucunda
+insofern | bu bakımdan
+hingegen | buna karşın
+wohingegen | oysa
+zumal | özellikle de, hele ki
+sofern | -dığı takdirde
+vorausgesetzt | şartıyla
+geschweige denn | nerede kaldı ki
+dennoch | yine de
+nichtsdestotrotz | buna rağmen
+schließlich | nihayet; sonuçta
+letztendlich | nihayetinde
+grundsätzlich | prensip olarak
+im Hinblick auf | ... bakımından
+aufgrund | nedeniyle
+angesichts | karşısında, göz önünde
+hinsichtlich | ile ilgili olarak
+mangels | yokluğunda
+zufolge | -e göre
+gemäß | -e uygun olarak
+anhand | yardımıyla, -e dayanarak
+seitens | tarafından
+zwecks | amacıyla
+@Günlük hayat ve deneyimler (B2)
+die Lebensqualität | yaşam kalitesi
+der Lebensstandard | yaşam standardı
+die Lebenshaltungskosten | geçim masrafları
+der Wohnungsmarkt | konut piyasası
+die Wohnungsnot | konut sıkıntısı
+der Stadtrand | şehir kenarı
+die Pendelstrecke | iş yolu (gidiş-dönüş)
+der Pendler | işe gidip gelen kişi
+die Freizeitgestaltung | boş zaman değerlendirme
+das Ehrenamt | gönüllü iş
+die Gemeinschaft | topluluk
+der Zusammenhalt | dayanışma
+die Generation | kuşak
+der Generationenkonflikt | kuşak çatışması
+die Kindererziehung | çocuk yetiştirme
+die Kinderbetreuung | çocuk bakımı
+die Elternzeit | ebeveyn izni
+das Elterngeld | ebeveyn parası
+das Kindergeld | çocuk parası
+der Mutterschutz | annelik koruması
+die Alleinerziehende | tek ebeveyn (kadın)
+die Patchworkfamilie | karma aile
+die Lebensgemeinschaft | birlikte yaşam
+die Partnerschaft | ortaklık; birliktelik
+die Gleichstellung | eşitlik
+die Emanzipation | kadın hakları, özgürleşme
+das Rollenbild | rol modeli
+das Klischee | klişe
+der Lebenslauf | özgeçmiş
+der Werdegang | gelişim, kariyer yolu
+der Wendepunkt | dönüm noktası
+die Entscheidung | karar
+das Risiko | risk
+die Chance | şans, fırsat
+der Erfolg | başarı
+der Misserfolg | başarısızlık
+das Scheitern | başarısızlık
+die Niederlage | yenilgi
+der Rückschlag | aksilik, geri adım
+die Motivation | motivasyon
+die Leidenschaft | tutku
+die Begabung | yetenek
+das Talent | yetenek
+die Ausdauer | dayanıklılık, sebat
+die Disziplin | disiplin
+die Zielstrebigkeit | kararlılık
+die Eigeninitiative | inisiyatif
+die Kreativität | yaratıcılık
+die Flexibilität | esneklik
+die Teamfähigkeit | takım çalışmasına yatkınlık
+die Konfliktfähigkeit | çatışmayla baş edebilme
+die Kritikfähigkeit | eleştiriye açıklık
+@Sağlık sistemi ve toplum (B2)
+das Gesundheitswesen | sağlık sistemi
+die Gesundheitsversorgung | sağlık hizmeti
+die Krankenversicherung | sağlık sigortası
+die gesetzliche Krankenversicherung | yasal sağlık sigortası
+die private Krankenversicherung | özel sağlık sigortası
+der Beitrag | aidat, prim; katkı
+die Prävention | önleme
+die Lebenserwartung | yaşam beklentisi
+der demografische Wandel | demografik değişim
+die Überalterung | yaşlanma (nüfus)
+der Pflegenotstand | bakım krizi
+die Pflegebedürftigkeit | bakıma muhtaçlık
+die Barrierefreiheit | engelsiz erişim
+die Inklusion | kapsayıcılık
+die Behinderung | engellilik
+die Suchtprävention | bağımlılık önleme
+die Volkskrankheit | yaygın hastalık
+das Wohlbefinden | iyi oluş
+die Achtsamkeit | farkındalık
+@İfadeler ve soyut isimler (B2)
+die Abhängigkeit | bağımlılık
+die Ablehnung | ret
+die Abweichung | sapma
+die Anforderung | gereklilik
+der Anlass | vesile, sebep
+die Anpassung | uyum
+der Anspruch | hak, talep
+der Ansatz | yaklaşım
+die Anstrengung | çaba
+der Antrieb | itici güç
+die Anwendung | uygulama
+der Aufwand | zahmet, masraf
+der Ausgleich | denge, telafi
+die Ausnahme | istisna
+die Aussage | ifade, beyan
+die Aussicht | beklenti, olasılık
+die Bedingung | koşul
+die Beeinträchtigung | olumsuz etki, kısıtlama
+die Begrenzung | sınırlama
+der Begriff | kavram
+die Beschränkung | kısıtlama
+der Bestandteil | bileşen
+die Bestimmung | hüküm; amaç
+der Betrag | tutar
+der Bezug | ilişki, bağlantı
+die Darstellung | sunum, tasvir
+die Durchführung | uygulama, yürütme
+die Eigenschaft | özellik
+der Eindruck | izlenim
+die Einrichtung | kurum; döşeme
+die Einschränkung | kısıtlama
+der Einsatz | kullanım; görev; çaba
+das Element | unsur
+das Engagement | bağlılık, katılım
+die Entlastung | rahatlatma, yük azaltma
+die Entstehung | oluşum
+das Ergebnis | sonuç
+die Errungenschaft | kazanım
+der Faktor | etken
+die Forderung | talep
+die Fragestellung | soru, problem tanımı
+die Gewohnheit | alışkanlık
+die Grundlage | temel
+die Grenze | sınır
+der Hintergrund | arka plan
+das Instrument | araç
+der Kontext | bağlam
+der Kontrast | zıtlık
+das Kriterium | ölçüt
+der Mangel | eksiklik
+der Maßstab | ölçü, standart
+das Merkmal | özellik
+das Missverhältnis | orantısızlık
+das Motiv | güdü, motif
+die Notwendigkeit | gereklilik
+das Phänomen | olgu
+das Potenzial | potansiyel
+die Priorität | öncelik
+das Prinzip | ilke
+der Prozess | süreç
+die Rahmenbedingung | çerçeve koşulu
+die Reaktion | tepki
+die Reihenfolge | sıra
+die Rolle | rol
+der Schwerpunkt | ağırlık noktası, odak
+die Sichtweise | bakış açısı
+der Spielraum | hareket alanı
+die Stabilität | istikrar
+der Stellenwert | önem derecesi
+die Struktur | yapı
+der Tatbestand | olgu; suç unsuru
+die Tendenz | eğilim
+der Trend | trend, eğilim
+die Übereinstimmung | uyum, mutabakat
+der Überblick | genel bakış
+die Umstellung | geçiş, değişiklik
+der Umstand | durum, koşul
+der Unterschied | fark
+die Ursache | neden
+die Verantwortlichkeit | sorumluluk
+die Verbesserung | iyileştirme
+das Verhältnis | ilişki; oran
+das Verständnis | anlayış
+der Versuch | deneme, girişim
+die Verwendung | kullanım
+die Voraussicht | öngörü
+der Vorgang | süreç, olay
+der Vorrang | öncelik
+der Wandel | değişim
+der Wert | değer
+der Widerstand | direnç
+die Wirkung | etki
+der Zugang | erişim
+der Zustand | durum
+die Zuversicht | güven, umut
+der Zweifel | şüphe
+@Ek fiiller (B2)
+abbauen | azaltmak; sökmek
+abdecken | kapsamak; örtmek
+abgrenzen | sınırlamak, ayırmak
+ablenken | dikkatini dağıtmak
+abraten | vazgeçirmek
+absichern | güvence altına almak
+abstimmen | oylamak; uyumlu hâle getirmek
+anfordern | talep etmek, istemek
+angreifen | saldırmak
+anschaffen | edinmek, satın almak
+ansprechen | hitap etmek; ele almak
+auflösen | çözmek; feshetmek
+aufrechterhalten | sürdürmek
+ausgleichen | dengelemek
+ausschließen | hariç tutmak
+aussetzen | maruz bırakmak; ara vermek
+befassen | ilgilenmek (sich mit)
+befragen | sorgulamak, anket yapmak
+begegnen | karşılaşmak
+beheben | gidermek (arıza)
+beibehalten | korumak, sürdürmek
+beimessen | atfetmek (önem)
+bekräftigen | teyit etmek
+belasten | yük olmak
+bemängeln | kusur bulmak
+berufen | atamak; dayanmak (sich auf)
+beschränken | kısıtlamak
+besagen | ifade etmek, söylemek
+bewähren | kendini kanıtlamak (sich)
+bezwecken | amaçlamak
+billigen | onaylamak
+dulden | hoş görmek
+einbüßen | kaybetmek
+eindämmen | sınırlamak, kontrol altına almak
+einfließen | etkisi olmak, dahil olmak
+einleiten | başlatmak
+einwirken | etkilemek
+entgegenwirken | karşı koymak
+entgehen | kaçmak, gözden kaçmak
+entziehen | geri almak, mahrum bırakmak
+ergreifen | almak (önlem), yakalamak
+erhalten | korumak; almak
+ermitteln | tespit etmek; soruşturmak
+erschweren | zorlaştırmak
+erwerben | edinmek
+festlegen | belirlemek
+gefährden | tehlikeye atmak
+gestalten | şekillendirmek
+gewähren | tanımak, vermek
+handhaben | ele almak, kullanmak
+herbeiführen | yol açmak
+heranziehen | başvurmak, kullanmak
+hindeuten | işaret etmek
+kompensieren | telafi etmek
+missachten | göz ardı etmek
+mitwirken | katkıda bulunmak
+nachlassen | azalmak
+offenlegen | açıklamak, ifşa etmek
+prägen | şekillendirmek, damga vurmak
+realisieren | gerçekleştirmek
+rechtfertigen | haklı çıkarmak
+resultieren | sonuçlanmak
+scheuen | çekinmek
+schonen | korumak, esirgemek
+sichern | güvence altına almak
+streben | çabalamak
+tolerieren | hoş görmek
+überwiegen | ağır basmak
+überwinden | üstesinden gelmek
+umfassen | kapsamak
+unterbinden | önlemek
+unterlassen | yapmaktan kaçınmak
+veranschaulichen | somutlaştırmak
+verdrängen | bastırmak; yerinden etmek
+verfolgen | takip etmek
+verharmlosen | önemsizleştirmek
+verlagern | kaydırmak
+vernachlässigen | ihmal etmek
+verschwenden | israf etmek
+versprechen | vaat etmek
+vorantreiben | ilerletmek
+vorwerfen | suçlamak
+zögern | tereddüt etmek
+zurückgreifen | başvurmak (auf)
+zusichern | garanti etmek
+@Ek kelimeler (B2)
+die Abwanderung | göç (bölgeden dışarı)
+die Altersvorsorge | yaşlılık tasarrufu
+die Arbeitswelt | çalışma hayatı
+der Aufenthaltstitel | oturum belgesi
+die Ausbeutung | sömürü
+die Bevormundung | vesayet, kısıtlama
+der Bildungsweg | eğitim yolu
+der Bürgerkrieg | iç savaş
+die Datenmenge | veri miktarı
+der Druck | baskı; basınç
+die Einwanderungspolitik | göç politikası
+der Eingriff | müdahale; ameliyat
+die Entfremdung | yabancılaşma
+die Fachkraft | nitelikli eleman
+das Fachwissen | uzmanlık bilgisi
+die Fehlentwicklung | yanlış gelişme
+die Finanzierung | finansman
+die Förderung | destek, teşvik
+die Fürsorge | özen, bakım
+der Gegensatz | karşıtlık
+die Gesetzgebung | yasama
+die Gewalt | şiddet
+die Haftstrafe | hapis cezası
+die Hemmschwelle | çekinme eşiği
+die Identität | kimlik
+das Image | imaj
+die Integrität | dürüstlük, bütünlük
+die Kluft | uçurum, ayrılık
+der Konsum | tüketim
+die Krise | kriz
+die Lebensweise | yaşam tarzı
+die Leistungsgesellschaft | başarı odaklı toplum
+die Meinungsverschiedenheit | görüş ayrılığı
+die Mobilität | hareketlilik
+die Nachwirkung | sonraki etki
+die Neuerung | yenilik
+die Notlage | sıkıntılı durum
+die Öffnung | açılım
+die Pflicht | yükümlülük
+die Privatsphäre | özel hayat
+die Reform | reform
+die Regelung | düzenleme
+die Sanktion | yaptırım
+die Schattenseite | olumsuz yanı
+der Sozialstaat | sosyal devlet
+die Spaltung | bölünme
+die Steuerlast | vergi yükü
+die Subvention | sübvansiyon
+die Toleranzgrenze | hoşgörü sınırı
+die Transparenz | şeffaflık
+die Überwachung | gözetim
+die Umverteilung | yeniden dağıtım
+die Unterbringung | barındırma, yerleştirme
+die Verantwortungslosigkeit | sorumsuzluk
+die Vereinsamung | yalnızlaşma
+die Verfügbarkeit | erişilebilirlik
+die Verknappung | kıtlaşma
+die Vernetzung | ağ oluşturma
+die Verschuldung | borçlanma
+der Vertrauensverlust | güven kaybı
+die Vorbildfunktion | örnek olma işlevi
+die Willkür | keyfîlik
+der Wohlstand | refah
+die Zumutung | haddini aşan talep
+die Zuwanderung | göç (içeri)
+der Zwang | zorlama
+@Ek sıfat ve zarflar (B2)
+abwechslungsreich | çeşitli, monoton olmayan
+alarmierend | alarm verici
+allgemeingültig | genel geçer
+ambivalent | ikircikli
+behutsam | dikkatli, özenli
+belastend | yıpratıcı
+bemerkenswert | dikkate değer
+berechtigt | haklı, yetkili
+beständig | kalıcı, istikrarlı
+eigenverantwortlich | kendi sorumluluğunda
+einschlägig | ilgili (alanla)
+erstrebenswert | çabaya değer
+fachkundig | uzman
+gegebenenfalls | gerekirse
+gleichberechtigt | eşit haklı
+hinderlich | engelleyici
+irreführend | yanıltıcı
+kontrovers | tartışmalı
+nachteilig | dezavantajlı
+nachweislich | kanıtlanmış şekilde
+ohnehin | zaten
+pauschal | toptan, genel
+schlüssig | tutarlı
+skeptisch | şüpheci
+tiefgreifend | köklü
+tendenziell | eğilim olarak
+überwiegend | ağırlıklı olarak
+unumgänglich | kaçınılmaz
+unvermeidlich | kaçınılmaz
+verhältnismäßig | nispeten
+vorrangig | öncelikli
+wechselseitig | karşılıklı
+wohlhabend | varlıklı
+zwangsläufig | ister istemez

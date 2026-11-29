@@ -1,0 +1,689 @@
+# Medizin · Tıp
+@Anatomi: baş ve gövde
+der Schädel | kafatası
+das Gehirn | beyin
+das Großhirn | beyin (büyük beyin)
+das Kleinhirn | beyincik
+der Hirnstamm | beyin sapı
+die Hirnhaut | beyin zarı
+das Rückenmark | omurilik
+der Nerv | sinir
+das Nervensystem | sinir sistemi
+die Augenhöhle | göz çukuru
+die Netzhaut | retina
+die Hornhaut | kornea
+die Linse | mercek
+die Pupille | göz bebeği
+das Augenlid | göz kapağı
+das Trommelfell | kulak zarı
+das Mittelohr | orta kulak
+das Innenohr | iç kulak
+die Nasennebenhöhle | sinüs
+der Kiefer | çene kemiği
+der Oberkiefer | üst çene
+der Unterkiefer | alt çene
+der Gaumen | damak
+die Mandeln | bademcikler
+der Rachen | yutak
+der Kehlkopf | gırtlak
+die Stimmbänder | ses telleri
+die Luftröhre | soluk borusu
+die Speiseröhre | yemek borusu
+die Schilddrüse | tiroit bezi
+der Brustkorb | göğüs kafesi
+die Rippe | kaburga
+das Brustbein | göğüs kemiği
+das Schlüsselbein | köprücük kemiği
+das Schulterblatt | kürek kemiği
+die Wirbelsäule | omurga
+der Wirbel | omur
+die Bandscheibe | omurlar arası disk
+das Becken | leğen kemiği, pelvis
+das Steißbein | kuyruk sokumu
+das Zwerchfell | diyafram
+die Bronchien | bronşlar
+die Lungenflügel | akciğer lobları
+das Lungenbläschen | alveol
+das Rippenfell | akciğer zarı (plevra)
+die Herzkammer | karıncık (kalp)
+der Vorhof | kulakçık
+die Herzklappe | kalp kapakçığı
+die Herzkranzgefäße | koroner damarlar
+die Aorta | aort
+die Hauptschlagader | ana atardamar, aort
+die Arterie | atardamar
+die Vene | toplardamar
+die Kapillare | kılcal damar
+das Blutgefäß | kan damarı
+der Kreislauf | dolaşım
+das Lymphsystem | lenf sistemi
+der Lymphknoten | lenf düğümü
+die Milz | dalak
+die Leber | karaciğer
+die Gallenblase | safra kesesi
+die Bauchspeicheldrüse | pankreas
+der Dünndarm | ince bağırsak
+der Dickdarm | kalın bağırsak
+der Zwölffingerdarm | on iki parmak bağırsağı
+der Blinddarm | kör bağırsak; apandis (halk dili)
+der Wurmfortsatz | apandis
+der Enddarm | rektum
+der After | anüs
+die Niere | böbrek
+das Nierenbecken | böbrek havuzu
+der Harnleiter | üreter
+die Harnblase | idrar kesesi
+die Harnröhre | üretra
+die Nebenniere | böbreküstü bezi
+die Gebärmutter | rahim
+der Eierstock | yumurtalık
+der Eileiter | fallop tüpü
+die Scheide | vajina
+die Prostata | prostat
+der Hoden | testis
+die Brustdrüse | meme bezi
+das Bauchfell | periton
+der Nabel | göbek
+die Leiste | kasık
+@Anatomi: uzuvlar, kas, iskelet
+der Oberarm | üst kol
+der Unterarm | ön kol
+das Handgelenk | el bileği
+der Handrücken | el sırtı
+die Handfläche | avuç içi
+der Oberschenkel | uyluk
+der Unterschenkel | baldır bölgesi (alt bacak)
+die Wade | baldır
+das Schienbein | kaval kemiği
+die Kniescheibe | diz kapağı
+das Sprunggelenk | ayak bileği eklemi
+der Knöchel | ayak bileği kemiği
+die Ferse | topuk
+die Fußsohle | ayak tabanı
+die Hüfte | kalça
+das Hüftgelenk | kalça eklemi
+der Oberschenkelhals | femur boynu
+das Gelenk | eklem
+der Knorpel | kıkırdak
+die Sehne | tendon
+das Band | bağ
+der Muskel | kas
+die Muskulatur | kas sistemi
+das Skelett | iskelet
+das Knochenmark | kemik iliği
+die Elle | dirsek kemiği (ulna)
+die Speiche | önkol kemiği (radius)
+der Oberschenkelknochen | uyluk kemiği (femur)
+@Anatomi: deri, hücre, kan
+die Oberhaut | üst deri
+die Unterhaut | deri altı
+die Schleimhaut | mukoza
+die Schweißdrüse | ter bezi
+der Nagel | tırnak
+die Zelle | hücre
+das Gewebe | doku
+das Organ | organ
+das Hormon | hormon
+das Enzym | enzim
+das rote Blutkörperchen | alyuvar
+das weiße Blutkörperchen | akyuvar
+die Blutplättchen | kan pulcukları, trombositler
+das Plasma | plazma
+das Serum | serum
+das Hämoglobin | hemoglobin
+die Blutgruppe | kan grubu
+der Blutzucker | kan şekeri
+das Cholesterin | kolesterol
+der Puls | nabız
+der Herzschlag | kalp atışı
+die Atmung | solunum
+der Stoffwechsel | metabolizma
+das Immunsystem | bağışıklık sistemi
+der Antikörper | antikor
+@Belirtiler
+das Symptom | belirti
+der Kopfschmerz | baş ağrısı
+die Migräne | migren
+der Schwindel | baş dönmesi
+die Ohnmacht | bayılma
+die Bewusstlosigkeit | bilinç kaybı
+die Benommenheit | sersemlik
+die Verwirrtheit | konfüzyon, bilinç bulanıklığı
+die Müdigkeit | yorgunluk
+die Abgeschlagenheit | halsizlik
+die Schwäche | güçsüzlik
+der Schüttelfrost | titreme (ateşle)
+das Erbrechen | kusma
+der Brechreiz | kusma hissi
+die Verstopfung | kabızlık
+das Sodbrennen | mide yanması
+die Blähungen | gaz şişkinliği
+die Bauchschmerzen | karın ağrısı
+der Krampf | kramp
+die Kolik | kolik, sancı
+die Atemnot | nefes darlığı
+die Kurzatmigkeit | nefes nefese kalma
+der Auswurf | balgam
+das Herzrasen | kalp çarpıntısı (hızlı)
+das Herzstolpern | kalp tekleme hissi
+die Brustschmerzen | göğüs ağrısı
+das Engegefühl | sıkışma hissi
+die Schwellung | şişlik
+das Ödem | ödem
+die Rötung | kızarıklık
+der Juckreiz | kaşıntı
+der Ausschlag | döküntü
+die Blässe | solgunluk
+die Gelbsucht | sarılık
+die Blutung | kanama
+das Nasenbluten | burun kanaması
+der Bluthusten | kanlı öksürük
+das Blut im Stuhl | dışkıda kan
+das Blut im Urin | idrarda kan
+das Brennen beim Wasserlassen | idrar yaparken yanma
+der Harndrang | idrar sıkışması
+die Taubheit | uyuşukluk; sağırlık
+das Kribbeln | karıncalanma
+die Lähmung | felç
+die Sehstörung | görme bozukluğu
+die Doppelbilder | çift görme
+der Tinnitus | kulak çınlaması
+die Heiserkeit | ses kısıklığı
+die Schluckbeschwerden | yutma güçlüğü
+der Gewichtsverlust | kilo kaybı
+der Nachtschweiß | gece terlemesi
+die Appetitlosigkeit | iştahsızlık
+die Schlaflosigkeit | uykusuzluk
+die Unruhe | huzursuzluk
+der Krampfanfall | nöbet
+die Steifigkeit | sertlik, tutukluk
+die Bewegungseinschränkung | hareket kısıtlılığı
+die Druckschmerzhaftigkeit | basmakla ağrı
+der Ruheschmerz | dinlenme ağrısı
+der Belastungsschmerz | yüklenme ağrısı
+ausstrahlend | yayılan (ağrı)
+stechend | batıcı
+dumpf | künt
+brennend | yanıcı
+pochend | zonklayan
+ziehend | çekici (ağrı)
+krampfartig | kramp şeklinde
+@Hastalıklar
+die Erkrankung | hastalık
+die Entzündung | iltihap
+die Infektion | enfeksiyon
+das Virus | virüs
+das Bakterium | bakteri
+der Pilz | mantar (enfeksiyon)
+der Erreger | hastalık etkeni
+die Sepsis | sepsis
+die Lungenentzündung | zatürre
+die Bronchitis | bronşit
+das Asthma | astım
+die COPD | KOAH
+die Lungenembolie | akciğer embolisi
+die Tuberkulose | tüberküloz, verem
+der Bluthochdruck | yüksek tansiyon
+der niedrige Blutdruck | düşük tansiyon
+der Herzinfarkt | kalp krizi
+die Herzinsuffizienz | kalp yetmezliği
+die Herzrhythmusstörung | ritim bozukluğu
+das Vorhofflimmern | atriyal fibrilasyon
+die Angina Pectoris | anjina pektoris
+die Arteriosklerose | damar sertliği
+die Thrombose | tromboz
+die Embolie | emboli
+der Schlaganfall | inme, felç
+die Hirnblutung | beyin kanaması
+die Epilepsie | epilepsi, sara
+die Demenz | demans
+die Alzheimer-Krankheit | Alzheimer hastalığı
+die Parkinson-Krankheit | Parkinson hastalığı
+die Multiple Sklerose | multipl skleroz
+die Hirnhautentzündung | menenjit
+die Gehirnerschütterung | beyin sarsıntısı
+die Depression | depresyon
+die Angststörung | anksiyete bozukluğu
+die Psychose | psikoz
+die Schizophrenie | şizofreni
+die Essstörung | yeme bozukluğu
+der Diabetes | diyabet
+die Zuckerkrankheit | şeker hastalığı
+die Unterzuckerung | hipoglisemi
+die Überzuckerung | hiperglisemi
+die Schilddrüsenüberfunktion | hipertiroidi
+die Schilddrüsenunterfunktion | hipotiroidi
+die Gastritis | gastrit
+das Magengeschwür | mide ülseri
+die Blinddarmentzündung | apandisit
+die Gallensteine | safra taşları
+die Leberzirrhose | karaciğer sirozu
+die Hepatitis | hepatit
+die Pankreatitis | pankreatit
+der Darmverschluss | bağırsak tıkanması
+die Hämorrhoiden | hemoroit
+der Leistenbruch | kasık fıtığı
+die Nierensteine | böbrek taşları
+die Niereninsuffizienz | böbrek yetmezliği
+die Blasenentzündung | sistit, mesane iltihabı
+die Harnwegsinfektion | idrar yolu enfeksiyonu
+die Inkontinenz | idrar/dışkı kaçırma
+der Krebs | kanser
+der Tumor | tümör
+gutartig | iyi huylu
+bösartig | kötü huylu
+die Metastase | metastaz
+die Leukämie | lösemi
+die Anämie | anemi, kansızlık
+die Blutarmut | kansızlık
+die Arthrose | kireçlenme
+die Arthritis | eklem iltihabı
+die Osteoporose | kemik erimesi
+der Bandscheibenvorfall | disk hernisi, bel fıtığı
+der Bruch | kırık; fıtık
+die Fraktur | kırık
+die Prellung | ezilme, çürük
+die Verstauchung | burkulma
+die Zerrung | gerilme (kas)
+die Verrenkung | çıkık
+die Platzwunde | yarılma yarası
+die Schnittwunde | kesik
+die Verbrennung | yanık
+die Erfrierung | donma
+das Schleudertrauma | boyun incinmesi (whiplash)
+das Polytrauma | çoklu travma
+die Neurodermitis | atopik dermatit
+die Schuppenflechte | sedef hastalığı
+die Gürtelrose | zona
+die Windpocken | su çiçeği
+die Masern | kızamık
+der Mumps | kabakulak
+die Röteln | kızamıkçık
+der Keuchhusten | boğmaca
+die Mittelohrentzündung | orta kulak iltihabı
+die Mandelentzündung | bademcik iltihabı
+die Bindehautentzündung | konjonktivit
+der grüne Star | glokom
+der graue Star | katarakt
+die Schwangerschaftsvergiftung | preeklampsi
+die Fehlgeburt | düşük
+die Frühgeburt | erken doğum
+die Unfruchtbarkeit | kısırlık
+die Vergiftung | zehirlenme
+die Unverträglichkeit | intolerans
+der anaphylaktische Schock | anafilaktik şok
+@Tanı ve muayene
+die Diagnostik | tanı yöntemleri
+die Verdachtsdiagnose | ön tanı
+die Differenzialdiagnose | ayırıcı tanı
+die Erstdiagnose | ilk tanı
+die körperliche Untersuchung | fizik muayene
+das Abhören | dinleme (oskültasyon)
+das Abtasten | palpasyon, elle muayene
+das Abklopfen | perküsyon
+das Stethoskop | stetoskop
+das Blutdruckmessgerät | tansiyon aleti
+das Fieberthermometer | ateş ölçer
+die Blutabnahme | kan alma
+das Blutbild | kan sayımı (hemogram)
+die Laborwerte | laboratuvar değerleri
+die Urinprobe | idrar örneği
+die Stuhlprobe | dışkı örneği
+der Abstrich | sürüntü (swab)
+die Biopsie | biyopsi
+die Gewebeprobe | doku örneği
+das Röntgen | röntgen
+die Röntgenaufnahme | röntgen filmi
+der Ultraschall | ultrason
+die Sonografie | ultrasonografi
+die Computertomografie | bilgisayarlı tomografi
+die Magnetresonanztomografie | manyetik rezonans (MR)
+das EKG | EKG
+das Belastungs-EKG | efor testi
+das Langzeit-EKG | Holter EKG
+das EEG | EEG
+die Lungenfunktionsprüfung | solunum fonksiyon testi
+die Spiegelung | endoskopi
+die Magenspiegelung | gastroskopi
+die Darmspiegelung | kolonoskopi
+die Herzkatheteruntersuchung | kalp kateterizasyonu
+die Punktion | ponksiyon
+die Lumbalpunktion | lomber ponksiyon
+der Befund | bulgu
+der Normalbefund | normal bulgu
+auffällig | anormal, dikkat çekici
+unauffällig | normal, bulgu yok
+der Arztbrief | epikriz, doktor mektubu
+der Entlassungsbericht | taburcu raporu
+die Anamnese | anamnez, hasta öyküsü
+die Vorerkrankung | önceki hastalık
+die Familienanamnese | aile öyküsü
+die Medikamentenanamnese | ilaç öyküsü
+die Sozialanamnese | sosyal öykü
+die Vitalzeichen | yaşamsal bulgular
+die Sauerstoffsättigung | oksijen satürasyonu
+die Atemfrequenz | solunum sayısı
+die Herzfrequenz | kalp hızı
+die Körpertemperatur | vücut ısısı
+die Prognose | prognoz
+der Verlauf | seyir
+akut | akut
+chronisch | kronik
+@Tedavi ve ilaç
+die Therapie | tedavi
+die Behandlung | tedavi
+die Medikation | ilaç tedavisi
+das Arzneimittel | ilaç
+der Wirkstoff | etken madde
+die Wirkung | etki
+die Nebenwirkung | yan etki
+die Wechselwirkung | etkileşim
+die Kontraindikation | kontrendikasyon
+die Indikation | endikasyon
+die Dosierung | dozaj
+die Tagesdosis | günlük doz
+die Einnahme | alım (ilaç)
+nüchtern | aç karnına
+die Kapsel | kapsül
+das Dragee | draje
+der Saft | şurup
+die Tropfen | damla
+das Zäpfchen | fitil
+das Pflaster | yama, bant
+die Infusion | serum, infüzyon
+die Injektion | enjeksiyon
+intravenös | damar içi
+intramuskulär | kas içi
+subkutan | deri altı
+das Schmerzmittel | ağrı kesici
+das Antibiotikum | antibiyotik
+das Antidepressivum | antidepresan
+das Beruhigungsmittel | sakinleştirici
+das Schlafmittel | uyku ilacı
+der Blutverdünner | kan sulandırıcı
+das Insulin | insülin
+das Kortison | kortizon
+das Fiebermittel | ateş düşürücü
+das Abführmittel | müshil
+der Impfstoff | aşı
+die Narkose | narkoz, anestezi
+die Vollnarkose | genel anestezi
+die örtliche Betäubung | lokal anestezi
+die Operation | ameliyat
+der Eingriff | müdahale
+die Naht | dikiş
+der Schnitt | kesi
+die Drainage | dren
+der Katheter | kateter
+der Zugang | damar yolu
+der Verband | pansuman, sargı
+der Gips | alçı
+die Schiene | atel
+die Transfusion | transfüzyon
+die Dialyse | diyaliz
+die Chemotherapie | kemoterapi
+die Strahlentherapie | radyoterapi
+die Physiotherapie | fizyoterapi
+die Reha | rehabilitasyon
+die Rehabilitation | rehabilitasyon
+die Wiederbelebung | canlandırma (CPR)
+die Herzdruckmassage | kalp masajı
+die Beatmung | solunum desteği
+die Intubation | entübasyon
+der Defibrillator | defibrilatör
+die Transplantation | nakil
+@Bölümler ve personel
+die Notaufnahme | acil servis
+die Intensivstation | yoğun bakım
+die Station | servis (hastane)
+die Ambulanz | poliklinik
+der Kreißsaal | doğumhane
+der OP-Saal | ameliyathane
+der Aufwachraum | uyandırma odası
+die Innere Medizin | dahiliye
+die Chirurgie | cerrahi
+die Unfallchirurgie | travmatoloji
+die Orthopädie | ortopedi
+die Kardiologie | kardiyoloji
+die Neurologie | nöroloji
+die Psychiatrie | psikiyatri
+die Gynäkologie | jinekoloji
+die Geburtshilfe | doğum hekimliği
+die Kinderheilkunde | çocuk hastalıkları
+die Pädiatrie | pediatri
+die Urologie | üroloji
+die Dermatologie | dermatoloji
+die Augenheilkunde | göz hastalıkları
+die Hals-Nasen-Ohren-Heilkunde | kulak burun boğaz
+die Radiologie | radyoloji
+die Anästhesie | anesteziyoloji
+die Onkologie | onkoloji
+die Geriatrie | geriatri
+die Allgemeinmedizin | aile hekimliği
+der Chefarzt | başhekim, bölüm şefi
+der Oberarzt | uzman hekim (kıdemli)
+der Assistenzarzt | asistan hekim
+der Facharzt | uzman hekim
+der Notarzt | acil hekimi
+der Rettungsdienst | acil sağlık hizmeti
+der Sanitäter | sağlık görevlisi
+die Hebamme | ebe
+der Apotheker | eczacı
+die Visite | vizit
+die Chefarztvisite | başhekim viziti
+die Übergabe | nöbet teslimi
+der Bereitschaftsdienst | nöbet (hazırda)
+der Nachtdienst | gece nöbeti
+die Aufnahme | yatış, kabul
+die Entlassung | taburcu
+die Verlegung | sevk, transfer
+die Einweisung | yatış sevki
+die Aufklärung | bilgilendirme (hasta)
+die Einverständniserklärung | onam formu
+die Patientenverfügung | hasta vasiyeti
+die Vorsorgevollmacht | ön vekâletname
+@Tıbbi fiiller
+untersuchen | muayene etmek
+abhören | dinlemek (stetoskopla)
+abtasten | elle muayene etmek
+diagnostizieren | teşhis koymak
+behandeln | tedavi etmek
+verordnen | reçete etmek
+verabreichen | uygulamak (ilaç)
+injizieren | enjekte etmek
+operieren | ameliyat etmek
+nähen | dikmek
+röntgen | röntgen çekmek
+punktieren | ponksiyon yapmak
+narkotisieren | anestezi vermek
+reanimieren | canlandırmak
+intubieren | entübe etmek
+beatmen | solunum desteği vermek
+überwachen | izlemek, monitörize etmek
+aufnehmen | yatırmak (hastaneye)
+entlassen | taburcu etmek
+überweisen | sevk etmek
+einweisen | yatırmak (sevkle)
+verlegen | başka servise nakletmek
+aufklären | bilgilendirmek (hastayı)
+heilen | iyileştirmek
+sich infizieren | enfekte olmak
+sich übergeben | kusmak
+bluten | kanamak
+husten | öksürmek
+niesen | hapşırmak
+schlucken | yutmak
+atmen | nefes almak
+einatmen | nefes almak (içe)
+ausatmen | nefes vermek
+schwitzen | terlemek
+frieren | üşümek
+zittern | titremek
+ohnmächtig werden | bayılmak
+sich verschlechtern | kötüleşmek
+sich bessern | iyileşmek
+@Laboratuvar ve değerler
+der Blutwert | kan değeri
+der Entzündungswert | enfeksiyon değeri (CRP vb.)
+das CRP | CRP
+der Leukozytenwert | lökosit değeri
+die Leukozyten | lökositler
+die Erythrozyten | eritrositler
+die Thrombozyten | trombositler
+der Hämatokrit | hematokrit
+der Kreatininwert | kreatinin değeri
+die Nierenwerte | böbrek değerleri
+die Leberwerte | karaciğer değerleri
+die Elektrolyte | elektrolitler
+das Kalium | potasyum
+das Natrium | sodyum
+das Kalzium | kalsiyum
+das Eisen | demir
+der Vitaminmangel | vitamin eksikliği
+der Langzeitzucker | uzun dönem kan şekeri (HbA1c)
+die Gerinnung | pıhtılaşma
+der Quick-Wert | Quick değeri (pıhtılaşma)
+die Blutgasanalyse | kan gazı analizi
+die Blutkultur | kan kültürü
+der Erregernachweis | etken tespiti
+der Schnelltest | hızlı test
+der Grenzwert | sınır değer
+der Normwert | normal değer
+erhöht | yüksek, artmış
+erniedrigt | düşük, azalmış
+positiv | pozitif
+negativ | negatif
+@Acil durum
+der Notruf | acil çağrı
+der Herzstillstand | kalp durması
+der Atemstillstand | solunum durması
+der Kreislaufstillstand | dolaşım durması
+der Schock | şok
+die stabile Seitenlage | koma pozisyonu
+die Erste Hilfe | ilk yardım
+der Rettungswagen | ambulans
+der Rettungshubschrauber | ambulans helikopter
+die Triage | triyaj
+der Schockraum | şok odası
+die Bewusstseinslage | bilinç durumu
+ansprechbar | tepki veren, konuşulabilen
+nicht ansprechbar | tepkisiz
+die Reanimation | resüsitasyon
+die Hypothermie | hipotermi
+die Überdosis | aşırı doz
+der Sturz | düşme
+der Verkehrsunfall | trafik kazası
+die Kopfverletzung | kafa yaralanması
+die innere Blutung | iç kanama
+der Blutverlust | kan kaybı
+die Kompression | basınç uygulama
+der Druckverband | basınçlı bandaj
+die Halskrause | boyunluk
+die Vakuummatratze | vakum yatak
+@Diş ve göz, KBB
+der Zahnschmerz | diş ağrısı
+die Karies | diş çürüğü
+die Füllung | dolgu
+die Wurzelbehandlung | kanal tedavisi
+die Krone | kron, kaplama
+das Implantat | implant
+die Zahnprothese | protez diş
+das Zahnfleisch | diş eti
+die Zahnfleischentzündung | diş eti iltihabı
+der Zahnstein | diş taşı
+die Sehschärfe | görme keskinliği
+die Kurzsichtigkeit | miyopluk
+die Weitsichtigkeit | hipermetropi
+die Kontaktlinse | kontakt lens
+der Augeninnendruck | göz içi basıncı
+die Schwerhörigkeit | işitme kaybı
+das Hörgerät | işitme cihazı
+die Nasenscheidewand | burun septumu
+die Polypen | polipler (geniz eti)
+@Gebelik ve doğum
+die Schwangerschaft | gebelik
+die Schwangerschaftswoche | gebelik haftası
+der Mutterpass | gebelik karnesi
+der Geburtstermin | doğum tarihi (tahmini)
+die Wehen | doğum sancıları
+der Blasensprung | su kesesi açılması
+die Geburt | doğum
+der Kaiserschnitt | sezaryen
+die Saugglocke | vakum (doğum)
+die Nachgeburt | plasenta (doğum sonrası)
+die Plazenta | plasenta
+die Nabelschnur | göbek kordonu
+das Neugeborene | yeni doğan
+das Wochenbett | lohusalık
+das Stillen | emzirme
+die Verhütung | doğum kontrolü
+die Pille | doğum kontrol hapı
+die Menstruation | adet, regl
+die Wechseljahre | menopoz
+@Farmakoloji ve reçete
+das Rezept | reçete
+das Privatrezept | özel reçete
+das Kassenrezept | sigorta reçetesi
+rezeptpflichtig | reçeteye tabi
+rezeptfrei | reçetesiz
+der Beipackzettel | prospektüs
+die Packungsbeilage | kullanma talimatı
+das Generikum | jenerik ilaç
+die Retardtablette | uzun etkili tablet
+die Brausetablette | efervesan tablet
+die Lutschtablette | pastil
+das Inhalationsspray | inhaler sprey
+das Nasenspray | burun spreyi
+die Augentropfen | göz damlası
+die Creme | krem
+das Gel | jel
+die Einzeldosis | tek doz
+die Höchstdosis | maksimum doz
+das Absetzen | ilacı bırakma
+die Verträglichkeit | tolerans, uyum
+das Placebo | plasebo
+die Abhängigkeit | bağımlılık
+das Betäubungsmittel | uyuşturucu madde (ilaç)
+das Opioid | opioid
+das Morphin | morfin
+das Heparin | heparin
+das Aspirin | aspirin
+das Ibuprofen | ibuprofen
+das Paracetamol | parasetamol
+der Betablocker | beta bloker
+der ACE-Hemmer | ACE inhibitörü
+das Diuretikum | diüretik (idrar söktürücü)
+das Antihistaminikum | antihistaminik
+das Antiepileptikum | epilepsi ilacı
+das Neuroleptikum | nöroleptik
+@Cerrahi terimler
+die Operationsvorbereitung | ameliyat hazırlığı
+die Nüchternheit | açlık (ameliyat öncesi)
+die Prämedikation | premedikasyon
+der Chirurg | cerrah
+der Anästhesist | anestezi uzmanı
+die OP-Pflege | ameliyathane hemşireliği
+das Skalpell | neşter
+die Pinzette | pens, cımbız
+die Klemme | klemp
+die Schere | makas
+der Tupfer | tampon, gazlı bez
+die Kompresse | kompres, gazlı bez
+die Sterilisation | sterilizasyon
+steril | steril
+die Wundheilung | yara iyileşmesi
+die Wundinfektion | yara enfeksiyonu
+die Fäden ziehen | dikiş almak
+die Narbe | yara izi
+die Komplikation | komplikasyon
+die Nachblutung | ameliyat sonrası kanama
+die Nachsorge | takip (tedavi sonrası)
+die Kontrolluntersuchung | kontrol muayenesi
+minimalinvasiv | minimal invaziv
+die Bauchspiegelung | laparoskopi
+die Amputation | amputasyon
+die Endoprothese | eklem protezi
+das künstliche Hüftgelenk | kalça protezi
+der Bypass | baypas
+der Herzschrittmacher | kalp pili
+der Stent | stent

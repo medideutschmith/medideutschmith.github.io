@@ -1,0 +1,758 @@
+# B1 · Orta
+@İş ve kariyer
+die Karriere | kariyer
+die Beförderung | terfi
+die Kündigung | işten çıkarma; istifa; fesih
+die Kündigungsfrist | ihbar süresi
+die Probezeit | deneme süresi
+der Arbeitsvertrag | iş sözleşmesi
+die Arbeitszeit | çalışma saatleri
+die Gleitzeit | esnek çalışma saati
+der Betriebsrat | işçi temsilciliği
+die Gewerkschaft | sendika
+der Streik | grev
+das Einkommen | gelir
+das Bruttogehalt | brüt maaş
+das Nettogehalt | net maaş
+der Zuschlag | ek ücret, zam
+die Rente | emekli maaşı
+der Rentner | emekli
+die Arbeitslosigkeit | işsizlik
+das Arbeitsamt | iş ve işçi bulma kurumu
+die Agentur für Arbeit | iş ajansı (Almanya)
+die Weiterbildung | mesleki gelişim eğitimi
+die Fortbildung | hizmet içi eğitim
+die Qualifikation | nitelik, yeterlilik
+die Fähigkeit | yetenek, beceri
+die Kenntnisse | bilgiler (beceri)
+die Voraussetzung | ön koşul
+die Anforderung | gereksinim, talep
+die Verantwortung | sorumluluk
+die Aufgabe | görev, ödev
+die Tätigkeit | faaliyet, iş
+der Arbeitsplatz | iş yeri
+das Unternehmen | şirket, işletme
+die Branche | sektör
+der Umsatz | ciro
+der Gewinn | kâr; kazanç
+der Verlust | kayıp, zarar
+die Konkurrenz | rekabet; rakipler
+der Vorgesetzte | amir
+die Führungskraft | yönetici
+das Team | ekip
+die Zusammenarbeit | iş birliği
+die Leistung | performans, başarı
+das Projekt | proje
+die Frist | süre, son tarih
+der Zeitdruck | zaman baskısı
+der Stress | stres
+die Belastung | yük, yıpranma
+das Arbeitsklima | iş ortamı
+die Kommunikation | iletişim
+die Präsentation | sunum
+das Protokoll | tutanak
+die Tagesordnung | gündem
+der Kunde | müşteri
+die Beschwerde | şikâyet
+die Reklamation | şikâyet, iade talebi
+der Bewerber | aday, başvuran
+die Stellenanzeige | iş ilanı
+das Anschreiben | ön yazı (başvuru)
+die Referenz | referans
+die Gehaltsvorstellung | maaş beklentisi
+die Selbstständigkeit | serbest meslek; bağımsızlık
+@Toplum ve politika
+die Politik | siyaset
+die Regierung | hükümet
+der Staat | devlet
+die Partei | parti
+die Wahl | seçim
+die Demokratie | demokrasi
+das Recht | hak; hukuk
+die Pflicht | görev, yükümlülük
+die Freiheit | özgürlük
+die Gleichberechtigung | eşit haklar
+die Integration | entegrasyon, uyum
+die Migration | göç
+der Flüchtling | mülteci
+die Einwanderung | göç (ülkeye)
+die Herkunft | köken
+die Minderheit | azınlık
+die Mehrheit | çoğunluk
+die Armut | yoksulluk
+der Reichtum | zenginlik
+die Gerechtigkeit | adalet
+das Vorurteil | önyargı
+die Toleranz | hoşgörü
+der Respekt | saygı
+die Rücksicht | özen, saygı (başkasına)
+die Verantwortung | sorumluluk
+das Ehrenamt | gönüllü görev
+der Verein | dernek
+die Spende | bağış
+die Steuererklärung | vergi beyannamesi
+das Finanzamt | vergi dairesi
+die Rentenversicherung | emeklilik sigortası
+die Pflegeversicherung | bakım sigortası
+die Sozialversicherung | sosyal sigorta
+der Ausweis | kimlik
+der Reisepass | pasaport
+die Meldebescheinigung | ikamet belgesi
+die Einbürgerung | vatandaşlığa geçiş
+der Einbürgerungstest | vatandaşlık testi
+das Gericht | mahkeme
+der Anwalt | avukat
+das Urteil | karar, hüküm
+die Strafe | ceza
+das Verbrechen | suç
+der Diebstahl | hırsızlık
+der Zeuge | tanık
+die Anzeige | şikâyet (polise), ihbar; ilan
+@Çevre ve doğa
+der Umweltschutz | çevre koruma
+die Umweltverschmutzung | çevre kirliliği
+der Klimawandel | iklim değişikliği
+die Energie | enerji
+die Solarenergie | güneş enerjisi
+der Abfall | atık
+die Mülltrennung | çöp ayrıştırma
+das Recycling | geri dönüşüm
+das Pfand | depozito (şişe)
+die Verpackung | ambalaj
+der Verbrauch | tüketim
+die Ressource | kaynak
+das Abgas | egzoz gazı
+die Luftverschmutzung | hava kirliliği
+die Landschaft | manzara, peyzaj
+die Tierart | hayvan türü
+die Katastrophe | felaket
+das Erdbeben | deprem
+die Überschwemmung | sel
+die Hitze | sıcaklık (aşırı)
+die Kälte | soğuk
+die Trockenheit | kuraklık
+nachhaltig | sürdürülebilir
+umweltfreundlich | çevre dostu
+schädlich | zararlı
+@Medya ve teknoloji
+die Technik | teknik, teknoloji
+die Digitalisierung | dijitalleşme
+das Netzwerk | ağ
+das soziale Netzwerk | sosyal ağ
+die App | uygulama
+das Gerät | cihaz
+die Software | yazılım
+die Datei | dosya (bilgisayar)
+der Ordner | klasör
+der Anhang | ek (e-posta)
+der Link | bağlantı, link
+das Konto | hesap
+die Anmeldung | giriş, kayıt
+der Benutzername | kullanıcı adı
+der Datenschutz | veri koruma
+die Sicherheit | güvenlik
+die Werbung | reklam
+der Bildschirm | ekran
+die Zeitschrift | dergi
+der Rundfunk | radyo yayıncılığı
+der Sender | kanal, verici
+der Zuschauer | izleyici
+der Leser | okur
+der Journalist | gazeteci
+die Schlagzeile | manşet
+die Umfrage | anket
+die Statistik | istatistik
+die Quelle | kaynak
+die Nachricht | haber, mesaj
+die Mitteilung | bildirim, duyuru
+@Eğitim
+die Bildung | eğitim
+das Studium | üniversite öğrenimi
+der Studiengang | bölüm (üniversite)
+das Semester | dönem
+die Vorlesung | ders (üniversite)
+das Seminar | seminer
+der Abschluss | mezuniyet; diploma
+das Abitur | lise bitirme sınavı (Almanya)
+das Gymnasium | lise (Almanya)
+die Berufsschule | meslek okulu
+die Hochschule | yüksekokul
+das Stipendium | burs
+die Anerkennung | tanınma; denklik
+die Gleichwertigkeit | denklik
+die Kenntnis | bilgi
+die Lernmethode | öğrenme yöntemi
+die Erfahrung | tecrübe
+die Wiederholung | tekrar
+die Zusammenfassung | özet
+der Aufsatz | kompozisyon, deneme yazısı
+die Bewertung | değerlendirme
+@Duygular, ilişkiler, karakter
+die Enttäuschung | hayal kırıklığı
+die Begeisterung | coşku
+die Erleichterung | rahatlama
+die Einsamkeit | yalnızlık
+die Sehnsucht | özlem
+das Heimweh | sıla hasreti
+die Verzweiflung | çaresizlik
+die Wut | öfke
+die Scham | utanç
+das Mitleid | acıma
+die Dankbarkeit | minnettarlık
+die Zuneigung | sevgi, yakınlık
+die Trennung | ayrılık
+die Scheidung | boşanma
+der Konflikt | çatışma
+das Missverständnis | yanlış anlama
+die Versöhnung | barışma
+die Kindheit | çocukluk
+die Jugend | gençlik
+die Erziehung | eğitim, terbiye
+das Selbstbewusstsein | özgüven
+die Persönlichkeit | kişilik
+die Eigenschaft | özellik
+zuverlässig | güvenilir
+selbstbewusst | özgüvenli
+rücksichtsvoll | düşünceli
+egoistisch | bencil
+großzügig | cömert
+geizig | cimri
+optimistisch | iyimser
+pessimistisch | kötümser
+tolerant | hoşgörülü
+ehrgeizig | hırslı
+gelassen | sakin, soğukkanlı
+empfindlich | hassas
+spontan | spontane, kendiliğinden
+verantwortungsvoll | sorumluluk sahibi
+@Fiiller
+sich beschäftigen | ilgilenmek, uğraşmak
+sich bemühen | çaba göstermek
+sich verlassen | güvenmek
+sich beziehen | atıfta bulunmak, ilgili olmak
+sich ergeben | ortaya çıkmak
+sich entwickeln | gelişmek
+sich verändern | değişmek
+sich verbessern | gelişmek, iyileşmek
+sich verschlechtern | kötüleşmek
+sich erholen | dinlenmek, toparlanmak
+sich konzentrieren | konsantre olmak
+sich engagieren | gönüllü çalışmak, angaje olmak
+sich informieren | bilgi almak
+sich einsetzen | savunmak, çaba göstermek
+sich wundern | şaşırmak
+sich aufregen | sinirlenmek
+sich beruhigen | sakinleşmek
+sich schämen | utanmak
+sich sorgen | endişelenmek
+sich verlieben | âşık olmak
+sich trennen | ayrılmak
+sich verhalten | davranmak
+sich wehren | kendini savunmak
+sich weigern | reddetmek
+sich anpassen | uyum sağlamak
+sich auskennen | iyi bilmek (bir yeri/konuyu)
+sich eignen | uygun olmak
+sich handeln um | söz konusu olmak
+sich lohnen | değmek
+sich melden | haber vermek; başvurmak
+sich vorbereiten | hazırlanmak
+abhängen | bağlı olmak
+ablehnen | reddetmek
+abschließen | tamamlamak; kilitlemek
+akzeptieren | kabul etmek
+analysieren | analiz etmek
+anbieten | teklif etmek, sunmak
+anerkennen | tanımak, takdir etmek
+ankündigen | duyurmak
+annehmen | kabul etmek; varsaymak
+anpassen | uyarlamak
+anwenden | uygulamak
+argumentieren | gerekçe sunmak
+aufbauen | kurmak, inşa etmek
+auffallen | dikkat çekmek
+aufnehmen | kaydetmek; kabul etmek
+ausdrücken | ifade etmek
+auswählen | seçmek
+begründen | gerekçelendirmek
+behalten | saklamak, tutmak
+behandeln | davranmak; tedavi etmek
+behaupten | iddia etmek
+beitragen | katkıda bulunmak
+bemerken | fark etmek
+beraten | danışmanlık yapmak
+berücksichtigen | dikkate almak
+beschließen | karar vermek
+besitzen | sahip olmak
+bestätigen | onaylamak
+bestimmen | belirlemek
+beteiligen | katılmak, pay almak
+betreuen | bakmak, ilgilenmek
+beurteilen | değerlendirmek
+bewältigen | üstesinden gelmek
+bewerten | değerlendirmek, puanlamak
+beweisen | kanıtlamak
+bezeichnen | adlandırmak
+darstellen | göstermek, sunmak
+durchführen | gerçekleştirmek
+einführen | tanıtmak, getirmek
+eingehen | ele almak; girmek
+einhalten | uymak (kurala, süreye)
+einigen | anlaşmak (sich einigen)
+einreichen | sunmak, teslim etmek
+einschränken | kısıtlamak
+einstellen | işe almak; ayarlamak
+entlassen | işten çıkarmak; taburcu etmek
+entsprechen | uymak, karşılık gelmek
+enttäuschen | hayal kırıklığına uğratmak
+entwickeln | geliştirmek
+erfahren | öğrenmek, haber almak
+erfüllen | yerine getirmek
+ergänzen | tamamlamak, eklemek
+erledigen | halletmek
+ermöglichen | mümkün kılmak
+ersetzen | yerine koymak
+erwarten | beklemek (umut)
+erwähnen | bahsetmek
+fördern | desteklemek, teşvik etmek
+fordern | talep etmek
+führen | yönetmek; götürmek
+gelten | geçerli olmak
+genießen | tadını çıkarmak
+gewöhnen | alıştırmak
+handeln | davranmak; ticaret yapmak
+herstellen | üretmek
+hinweisen | işaret etmek
+informieren | bilgilendirmek
+klären | açıklığa kavuşturmak
+kritisieren | eleştirmek
+leisten | başarmak; karşılamak (maddi)
+leiten | yönetmek
+liefern | teslim etmek
+lösen | çözmek
+melden | bildirmek
+nachdenken | düşünmek, kafa yormak
+nutzen | yararlanmak
+organisieren | düzenlemek
+planen | planlamak
+produzieren | üretmek
+prüfen | kontrol etmek, sınamak
+reagieren | tepki vermek
+rechnen | hesaplamak; beklemek (mit)
+schaffen | başarmak; yaratmak
+schätzen | tahmin etmek; takdir etmek
+schützen | korumak
+sorgen | ilgilenmek (für); endişelenmek
+steigen | artmak, yükselmek
+sinken | azalmak, düşmek
+stören | rahatsız etmek
+teilen | paylaşmak, bölmek
+überlegen | düşünüp taşınmak
+übernehmen | üstlenmek
+überprüfen | gözden geçirmek
+überraschen | şaşırtmak
+überreden | ikna etmek
+überzeugen | ikna etmek
+umgehen | başa çıkmak (mit)
+unterscheiden | ayırt etmek
+unterstützen | desteklemek
+untersuchen | incelemek, muayene etmek
+verbessern | iyileştirmek
+verbinden | bağlamak
+verbringen | geçirmek (zaman)
+vereinbaren | kararlaştırmak
+verhindern | engellemek
+verlangen | talep etmek
+vermeiden | kaçınmak
+vermuten | tahmin etmek
+veröffentlichen | yayınlamak
+verraten | ele vermek, açık etmek
+versichern | sigortalamak; temin etmek
+verteilen | dağıtmak
+vertrauen | güvenmek
+verursachen | sebep olmak
+verwalten | yönetmek, idare etmek
+verzichten | vazgeçmek
+vorkommen | olmak, rastlanmak
+vorstellen | tanıtmak
+wählen | seçmek; oy vermek; tuşlamak
+widersprechen | itiraz etmek
+zunehmen | artmak; kilo almak
+abnehmen | azalmak; kilo vermek
+zustimmen | onaylamak, katılmak
+zweifeln | şüphe etmek
+@Sıfatlar
+abhängig | bağımlı
+unabhängig | bağımsız
+angenehm | hoş
+unangenehm | nahoş
+aktuell | güncel
+ausreichend | yeterli
+bestimmt | belirli; kesinlikle
+bewusst | bilinçli
+deutlich | açık, net
+direkt | doğrudan
+eindeutig | açık, kesin
+entspannt | rahat
+erfolgreich | başarılı
+erforderlich | gerekli
+erstaunlich | şaşırtıcı
+flexibel | esnek
+gemeinsam | ortak; birlikte
+gerecht | adil
+ungerecht | adaletsiz
+gewöhnlich | olağan
+häufig | sık
+hilfreich | yardımcı
+kostenlos | ücretsiz
+kritisch | eleştirel; kritik
+künstlich | yapay
+menschlich | insani
+merkwürdig | tuhaf
+mündlich | sözlü
+schriftlich | yazılı
+negativ | olumsuz
+positiv | olumlu
+notwendig | gerekli
+öffentlich | kamuya açık
+persönlich | kişisel
+privat | özel
+regelmäßig | düzenli
+selbstverständlich | elbette, tabii
+sinnvoll | anlamlı, mantıklı
+sorgfältig | özenli
+ständig | sürekli
+überzeugt | ikna olmuş, emin
+umfangreich | kapsamlı
+unterschiedlich | farklı
+verantwortlich | sorumlu
+vernünftig | mantıklı
+vorsichtig | dikkatli
+wesentlich | esaslı, önemli
+zufällig | tesadüfen
+zuständig | yetkili, sorumlu
+@Bağlaçlar ve zarflar
+allerdings | ancak, gerçi
+andererseits | öte yandan
+einerseits | bir yandan
+außerdem | ayrıca
+dagegen | buna karşılık
+daher | bu nedenle
+darum | bu yüzden
+deswegen | bu yüzden
+falls | eğer, -dığı takdirde
+indem | -arak
+je ... desto | ne kadar ... o kadar
+jedoch | ancak, fakat
+nämlich | çünkü, yani
+ohne dass | -meden
+seitdem | -den beri
+sobald | -ır -maz
+solange | -dığı sürece
+sowohl ... als auch | hem ... hem de
+weder ... noch | ne ... ne de
+zwar ... aber | gerçi ... ama
+statt | yerine
+trotz | -e rağmen
+wegen | yüzünden
+innerhalb | içinde (süre)
+außerhalb | dışında
+bezüglich | ile ilgili
+mithilfe | yardımıyla
+anscheinend | görünüşe göre
+offenbar | belli ki
+tatsächlich | gerçekten
+übrigens | bu arada
+zumindest | en azından
+mindestens | en az
+höchstens | en fazla
+ziemlich | oldukça
+völlig | tamamen
+kaum | neredeyse hiç
+sogar | hatta
+@Ev, kira, günlük yaşam (B1)
+der Mietvertrag | kira sözleşmesi
+die Hausordnung | bina yönetmeliği
+die Nebenkostenabrechnung | yan gider hesap dökümü
+die Kaltmiete | ısıtmasız kira
+die Warmmiete | ısıtma dahil kira
+der Mangel | eksiklik, kusur
+die Reparatur | tamir
+der Schimmel | küf
+die Renovierung | tadilat
+der Handwerker | usta, zanaatkâr
+der Kostenvoranschlag | fiyat teklifi
+der Haushalt | hane; bütçe
+die Wohngemeinschaft | ortak ev (WG)
+das Eigentum | mülk
+der Eigentümer | mülk sahibi
+die Nachbarschaft | komşuluk, mahalle
+die Ruhezeit | sessizlik saatleri
+die Lebensmittel | gıda maddeleri
+das Haltbarkeitsdatum | son kullanma tarihi
+der Vorrat | stok, erzak
+die Ernährung | beslenme
+die Diät | diyet
+der Verbraucher | tüketici
+der Vertrag | sözleşme
+die Laufzeit | süre (sözleşme)
+die Kündigungsfrist | fesih süresi
+der Tarif | tarife
+die Rechnung | fatura
+die Mahnung | ihtar, ödeme hatırlatması
+die Rate | taksit
+der Kredit | kredi
+die Schulden | borçlar
+die Zinsen | faiz
+das Sparkonto | tasarruf hesabı
+der Dauerauftrag | otomatik ödeme talimatı
+die Lastschrift | otomatik ödeme (banka)
+die Haftpflichtversicherung | sorumluluk sigortası
+der Schadensfall | hasar durumu
+@Sağlık ve vücut (B1)
+die Vorsorge | koruyucu sağlık, önlem
+die Vorsorgeuntersuchung | check-up
+die Impfung | aşı
+die Behandlung | tedavi
+die Therapie | terapi
+die Überweisung | sevk; havale
+der Facharzt | uzman doktor
+der Hausarzt | aile hekimi
+der Zahnarzt | diş hekimi
+der Augenarzt | göz doktoru
+der Frauenarzt | kadın doktoru
+der Kinderarzt | çocuk doktoru
+die Nebenwirkung | yan etki
+die Dosis | doz
+die Beschwerden | şikâyetler (sağlık)
+die Ursache | sebep
+die Folge | sonuç
+die Ansteckung | bulaşma
+ansteckend | bulaşıcı
+chronisch | kronik
+die Sucht | bağımlılık
+die Ernährungsweise | beslenme biçimi
+die Bewegung | hareket
+das Übergewicht | fazla kilo
+der Blutdruck | tansiyon
+der Zucker | şeker (hastalığı da)
+die Krankschreibung | rapor (iş göremezlik)
+die Arbeitsunfähigkeit | iş göremezlik
+die Zuzahlung | katkı payı
+die Apotheke | eczane
+verschreiben | reçete yazmak
+einnehmen | almak (ilaç)
+sich erholen | iyileşmek, dinlenmek
+@Seyahat ve trafik (B1)
+die Verbindung | bağlantı
+die Umleitung | yön değiştirme, alternatif yol
+die Baustelle | şantiye, yol çalışması
+die Geschwindigkeit | hız
+die Vorfahrt | geçiş önceliği
+der Fußgänger | yaya
+der Radweg | bisiklet yolu
+der Bürgersteig | kaldırım
+die Strafe | ceza
+der Strafzettel | trafik cezası
+die Panne | arıza (araç)
+der Abschleppdienst | çekici hizmeti
+die Versicherungskarte | sigorta kartı
+die Buchung | rezervasyon
+die Stornierung | iptal
+die Erstattung | geri ödeme
+die Entschädigung | tazminat
+die Unterbrechung | kesinti
+der Ausfall | iptal, aksama
+der Ersatzverkehr | yedek ulaşım (otobüs)
+@İletişim ve dil (B1)
+die Diskussion | tartışma
+das Argument | argüman, gerekçe
+der Standpunkt | bakış açısı
+die Ansicht | görüş
+die Einstellung | tutum; ayar
+die Überzeugung | inanç, kanaat
+der Einwand | itiraz
+die Kritik | eleştiri
+das Lob | övgü
+die Bitte | rica
+die Aufforderung | çağrı, talep
+die Empfehlung | tavsiye
+der Hinweis | ipucu, uyarı
+die Erklärung | açıklama
+die Beschreibung | tanım, betimleme
+die Bedeutung | anlam; önem
+der Ausdruck | ifade
+die Redewendung | deyim
+der Dialekt | şive, lehçe
+die Muttersprache | ana dil
+die Fremdsprache | yabancı dil
+der Wortschatz | kelime hazinesi
+die Höflichkeit | nezaket
+das Missverständnis | yanlış anlaşılma
+@Kültür ve boş zaman (B1)
+die Kunst | sanat
+der Künstler | sanatçı
+das Gemälde | tablo, resim
+die Bühne | sahne
+das Publikum | seyirci
+der Auftritt | sahneye çıkış, performans
+die Veranstaltung | etkinlik
+das Ereignis | olay
+die Feier | kutlama
+der Brauch | âdet, gelenek
+die Sitte | âdet
+die Gewohnheit | alışkanlık
+der Alltag | gündelik hayat
+die Abwechslung | değişiklik, çeşitlilik
+die Unterhaltung | eğlence; sohbet
+der Wettbewerb | yarışma
+der Sieger | galip, kazanan
+das Turnier | turnuva
+die Erholung | dinlenme
+der Aufenthalt | kalış, ikamet
+@Ek fiiller (B1)
+abschaffen | kaldırmak (kural)
+anstrengen | yormak; çaba göstermek (sich)
+aufgeben | vazgeçmek; postalamak
+aufklären | aydınlatmak, bilgilendirmek
+ausfallen | iptal olmak, yapılmamak
+ausgehen | dışarı çıkmak; bitmek
+auskommen | geçinmek (mit)
+ausleihen | ödünç almak
+ausnutzen | faydalanmak, istismar etmek
+ausrichten | iletmek (mesaj)
+aussehen | görünmek
+austauschen | değiş tokuş etmek
+auswandern | göç etmek (dışarı)
+bedienen | hizmet etmek; kullanmak (cihaz)
+befürchten | korkmak, endişe etmek
+begleiten | eşlik etmek
+bekämpfen | mücadele etmek
+belohnen | ödüllendirmek
+beleidigen | hakaret etmek
+benachrichtigen | haber vermek
+benötigen | ihtiyaç duymak
+beobachten | gözlemlemek
+berechnen | hesaplamak
+beschädigen | zarar vermek
+beschweren | şikâyet etmek (sich)
+besprechen | görüşmek, konuşmak
+bestellen | sipariş etmek
+betonen | vurgulamak
+betreten | girmek (bir yere)
+bewegen | hareket ettirmek
+bezahlen | ödemek
+bilden | oluşturmak
+danken | teşekkür etmek
+drohen | tehdit etmek
+einigen | anlaşmak
+einrichten | döşemek; kurmak
+einsparen | tasarruf etmek
+empfangen | karşılamak; almak
+entfernen | uzaklaştırmak, çıkarmak
+entschädigen | tazmin etmek
+erfinden | icat etmek
+erhöhen | artırmak
+erleben | yaşamak, tecrübe etmek
+ernähren | beslemek
+erreichen | ulaşmak
+erscheinen | görünmek; yayımlanmak
+erziehen | yetiştirmek, terbiye etmek
+festhalten | sıkı tutmak; kayda geçirmek
+feststellen | tespit etmek
+flüchten | kaçmak
+fortsetzen | sürdürmek
+fürchten | korkmak
+gründen | kurmak (şirket)
+herausfinden | bulmak, ortaya çıkarmak
+hinzufügen | eklemek
+investieren | yatırım yapmak
+kämpfen | savaşmak, mücadele etmek
+lohnen | değmek (sich)
+mitteilen | bildirmek
+nachweisen | kanıtlamak
+pflegen | bakmak; sürdürmek
+protestieren | protesto etmek
+regeln | düzenlemek
+retten | kurtarmak
+sammeln | toplamak, biriktirmek
+scheitern | başarısız olmak
+schützen | korumak
+sparen | tasarruf etmek
+stimmen | doğru olmak; oy vermek
+trennen | ayırmak
+übersetzen | çevirmek (dil)
+überweisen | havale etmek; sevk etmek
+umtauschen | değiştirmek
+unterbrechen | sözünü kesmek; ara vermek
+unternehmen | yapmak, girişmek
+verabreden | sözleşmek
+verbrauchen | tüketmek
+vergrößern | büyütmek
+verkleinern | küçültmek
+verlassen | terk etmek; ayrılmak
+verletzen | yaralamak; ihlal etmek
+vermieten | kiraya vermek
+verpflichten | yükümlü kılmak
+versorgen | sağlamak; bakmak
+verstecken | saklamak
+verwechseln | karıştırmak
+vorhaben | niyetinde olmak
+vorziehen | tercih etmek; öne almak
+warnen | uyarmak
+wechseln | değiştirmek
+wehren | savunmak (sich)
+zerstören | yok etmek
+zugeben | itiraf etmek
+zulassen | izin vermek
+zurechtkommen | başa çıkmak, idare etmek
+zusammenfassen | özetlemek
+@Ek sıfatlar (B1)
+absichtlich | kasıtlı
+ängstlich | ürkek
+arm | fakir
+reich | zengin
+aufmerksam | dikkatli, ilgili
+ausführlich | ayrıntılı
+beliebt | sevilen, popüler
+beruflich | mesleki
+bescheiden | alçakgönüllü
+beschäftigt | meşgul
+dankbar | minnettar
+durchschnittlich | ortalama
+ehemalig | eski (önceki)
+einzeln | tek tek
+erlaubt | izinli
+verboten | yasak
+fair | adil
+fest | sağlam; sabit
+finanziell | mali
+geeignet | uygun
+gesetzlich | yasal
+gleichzeitig | aynı anda
+gültig | geçerli
+ungültig | geçersiz
+hauptsächlich | esasen
+heimlich | gizlice
+historisch | tarihî
+international | uluslararası
+kulturell | kültürel
+lebendig | canlı
+lebenslang | ömür boyu
+mehrere | birkaç
+nützlich | yararlı
+offiziell | resmî
+politisch | siyasi
+preiswert | uygun fiyatlı
+rechtzeitig | zamanında
+sozial | sosyal
+technisch | teknik
+überflüssig | gereksiz
+üblich | alışılmış, olağan
+unbedingt | mutlaka
+unerwartet | beklenmedik
+vollständig | eksiksiz
+vorläufig | geçici
+wirtschaftlich | ekonomik
+zeitlich | zamanla ilgili
+zusätzlich | ek, ilave

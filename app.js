@@ -302,10 +302,11 @@
   chips($("#set-chips"), [["karisik", "Karışık"], ["deyim", "Deyimler"], ["pflege", "Sağlık terimleri"], ["artikel", "Artikel"]], set, function (k) { set = k; start(); });
 
   /* ================= ROUTER ================= */
-  var ROUTES = { sinav: "Sınav hazırlığı", konular: "Konu anlatımı", okuma: "Okuma", pdf: "Ücretsiz PDF'ler", deyimler: "Deyim sözlüğü", saglik: "Sağlık terimleri", paylasimlar: "Paylaşımlar", gunluk: "Günün deyimi", videolar: "Ders videoları", test: "Kelime testi" };
+  var ROUTES = { sinav: "Sınav hazırlığı", konular: "Konu anlatımı", okuma: "Hikayeler", sozluk: "Sözlük", pdf: "Ücretsiz PDF'ler", deyimler: "Deyim sözlüğü", saglik: "Sağlık terimleri", paylasimlar: "Paylaşımlar", gunluk: "Günün deyimi", videolar: "Ders videoları", test: "Kelime testi" };
   var LEDE = {
     sinav: "A1'den B2'ye okuma, dinleme, yazma ve konuşma alıştırmaları. Her sorunun altında Türkçe açıklama; dinleme metinlerini gerçek sesle dinleyebilirsin.",
     konular: "A1'den B2'ye en önemli dilbilgisi konuları. Kısa Türkçe açıklama, kural tablosu ve sesli dinleyebileceğin örnek cümleler.",
+    sozluk: "A1\u2019den B2\u2019ye, Medizin ve Pflege: 4000\u2019den fazla kelime, konulara ayrılmış ve Türkçesiyle. Her kelimeyi dinleyebilirsin. Artikeller renkli: der mavi, die kırmızı, das yeşil.",
     okuma: "Kısa Almanca hikayeler. Kelimeye dokun, Türkçesini gör; hikayeyi sesli dinle, sonra sorularla kendini dene.",
     pdf: "Goethe-Institut, telc ve ÖSD'nin ücretsiz yayımladığı örnek sınavlar. Her link kurumun kendi PDF dosyasını açar.",
     deyimler: "Günlük hayattan, iş hayatından ve sağlık alanından deyimler. Anlamı, kullanım notu ve örnek cümlesiyle.",

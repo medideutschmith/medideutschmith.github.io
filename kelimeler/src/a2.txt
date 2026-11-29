@@ -1,0 +1,763 @@
+# A2 · Temel
+@Ev ve yaşam
+der Haushalt | ev işleri
+die Möbel | mobilya
+der Mieter | kiracı
+der Vermieter | ev sahibi (kiraya veren)
+die Nebenkosten | ek masraflar (aidat, ısınma vb.)
+die Kaution | depozito
+der Hausmeister | kapıcı, bina görevlisi
+der Umzug | taşınma
+die Anzeige | ilan
+der Quadratmeter | metrekare
+die Lage | konum
+die Umgebung | çevre
+der Müll | çöp
+die Mülltonne | çöp konteyneri
+der Strom | elektrik
+das Gas | gaz, doğalgaz
+die Steckdose | priz
+die Glühbirne | ampul
+der Staubsauger | elektrikli süpürge
+das Werkzeug | alet
+die Decke | battaniye; tavan
+das Kissen | yastık
+das Handtuch | havlu
+die Seife | sabun
+das Shampoo | şampuan
+die Zahnbürste | diş fırçası
+die Zahnpasta | diş macunu
+der Kamm | tarak
+die Klingel | zil
+der Briefkasten | posta kutusu
+das Paket | paket, koli
+die Garage | garaj
+der Hof | avlu
+das Erdgeschoss | zemin kat
+das Dach | çatı
+die Gardine | tül perde
+der Vorhang | perde
+der Sessel | koltuk
+der Schreibtisch | çalışma masası
+das Geschirr | bulaşık; tabak çanak
+die Spülmaschine | bulaşık makinesi
+die Mikrowelle | mikrodalga fırın
+der Wasserkocher | su ısıtıcısı, kettle
+@İş hayatı
+die Stelle | iş yeri, pozisyon; yer
+die Bewerbung | iş başvurusu
+der Lebenslauf | özgeçmiş
+das Vorstellungsgespräch | iş görüşmesi
+der Arbeitgeber | işveren
+der Arbeitnehmer | çalışan, işçi
+der Vertrag | sözleşme
+das Gehalt | maaş
+der Lohn | ücret, maaş
+die Steuer | vergi
+die Versicherung | sigorta
+die Krankenkasse | sağlık sigortası (kurumu)
+die Schicht | vardiya
+die Überstunde | fazla mesai
+die Pause | mola
+der Feierabend | mesai bitimi
+die Teilzeit | yarı zamanlı
+die Vollzeit | tam zamanlı
+die Ausbildung | meslek eğitimi
+das Praktikum | staj
+die Erfahrung | deneyim
+die Besprechung | toplantı, görüşme
+die Sitzung | toplantı, oturum
+der Auftrag | sipariş, görev
+der Kunde | müşteri
+der Betrieb | işletme
+die Abteilung | bölüm, departman
+die Kantine | yemekhane
+der Drucker | yazıcı
+die Kopie | fotokopi, kopya
+die Unterlagen | belgeler, evraklar
+das Zeugnis | karne; bonservis, iş belgesi
+der Mitarbeiter | çalışan, personel
+die Leitung | yönetim; hat
+arbeitslos | işsiz
+selbstständig | serbest çalışan, kendi işinin sahibi
+@Sağlık (temel)
+die Gesundheit | sağlık
+die Krankheit | hastalık
+der Schmerz | ağrı
+die Schmerzen | ağrılar
+das Fieber | ateş
+der Husten | öksürük
+der Schnupfen | nezle
+die Erkältung | soğuk algınlığı
+die Grippe | grip
+die Verletzung | yaralanma
+das Medikament | ilaç
+die Tablette | tablet, hap
+das Rezept | reçete; yemek tarifi
+der Termin | randevu
+die Sprechstunde | muayene saati
+das Wartezimmer | bekleme odası
+die Krankmeldung | hastalık bildirimi
+der Notfall | acil durum
+der Krankenwagen | ambulans
+die Versichertenkarte | sağlık sigortası kartı
+wehtun | ağrımak, acımak
+sich fühlen | kendini hissetmek
+sich ausruhen | dinlenmek
+@Ulaşım ve seyahat
+die Reise | seyahat
+der Koffer | bavul
+das Gepäck | bagaj
+der Rucksack | sırt çantası
+die Verspätung | gecikme
+der Anschluss | aktarma bağlantısı
+die Durchsage | anons
+der Schalter | gişe; düğme, şalter
+der Automat | otomat
+die Rückfahrt | dönüş yolculuğu
+die Hinfahrt | gidiş yolculuğu
+einfach | tek yön; basit
+der Sitzplatz | oturma yeri
+der Wagen | vagon; araba
+die Autobahn | otoyol
+die Ampel | trafik lambası
+der Stau | trafik sıkışıklığı
+die Kreuzung | kavşak
+die Tankstelle | benzin istasyonu
+der Führerschein | ehliyet
+der Unfall | kaza
+die Grenze | sınır
+der Zoll | gümrük
+die Unterkunft | konaklama yeri
+die Jugendherberge | gençlik hosteli
+die Rezeption | resepsiyon
+das Einzelzimmer | tek kişilik oda
+das Doppelzimmer | çift kişilik oda
+die Übernachtung | geceleme, konaklama
+die Halbpension | yarım pansiyon
+die Sehenswürdigkeit | görülmeye değer yer
+der Stadtplan | şehir haritası
+der Reiseführer | rehber kitap; tur rehberi
+die Aussicht | manzara
+@Alışveriş ve hizmet
+das Sonderangebot | özel indirim
+der Rabatt | indirim
+die Quittung | makbuz, fiş
+der Kassenbon | kasa fişi
+umtauschen | (ürünü) değiştirmek
+zurückgeben | geri vermek, iade etmek
+die Garantie | garanti
+die Bestellung | sipariş
+die Lieferung | teslimat
+die Kundenkarte | müşteri kartı
+das Konto | banka hesabı
+die Überweisung | havale
+der Geldautomat | ATM, bankamatik
+die Gebühr | ücret, harç
+das Kleingeld | bozuk para
+die Öffnungszeiten | açılış saatleri
+geöffnet | açık
+die Werbung | reklam
+der Friseur | kuaför, berber
+die Reinigung | kuru temizleme; temizlik
+die Werkstatt | atölye, tamirhane
+@Duygular ve kişilik
+das Gefühl | duygu, his
+die Angst | korku
+die Freude | sevinç
+der Ärger | öfke; dert
+die Sorge | endişe
+die Laune | ruh hâli, keyif
+die Geduld | sabır
+der Mut | cesaret
+die Ruhe | huzur, sakinlik
+stolz | gururlu
+nervös | gergin, sinirli
+böse | kızgın; kötü
+wütend | öfkeli
+enttäuscht | hayal kırıklığına uğramış
+zufrieden | memnun
+überrascht | şaşırmış
+aufgeregt | heyecanlı
+ängstlich | korkak, endişeli
+höflich | kibar
+ehrlich | dürüst
+fleißig | çalışkan
+faul | tembel
+lustig | komik, eğlenceli
+ernst | ciddi
+geduldig | sabırlı
+hilfsbereit | yardımsever
+neugierig | meraklı
+schüchtern | utangaç
+@Medya ve iletişim
+das Gespräch | konuşma, sohbet
+die Meinung | fikir, görüş
+der Vorschlag | öneri
+die Einladung | davet
+die Absage | iptal, ret
+die Zusage | kabul, onay
+die Entschuldigung | özür
+der Anrufbeantworter | telesekreter
+die Mailbox | sesli mesaj kutusu
+das Programm | program
+die Sendung | yayın, program
+die Nachrichten | haberler
+der Artikel | makale; artikel
+der Bericht | rapor, haber
+die Webseite | web sitesi
+das Passwort | şifre
+der Bildschirm | ekran
+die Tastatur | klavye
+herunterladen | indirmek
+hochladen | yüklemek
+drucken | yazdırmak
+speichern | kaydetmek
+löschen | silmek
+schicken | göndermek
+senden | göndermek; yayınlamak
+@Fiiller
+sich anmelden | kaydolmak
+sich abmelden | kaydını sildirmek
+sich beeilen | acele etmek
+sich freuen | sevinmek
+sich ärgern | kızmak
+sich interessieren | ilgilenmek
+sich erinnern | hatırlamak
+sich entscheiden | karar vermek
+sich treffen | buluşmak
+sich unterhalten | sohbet etmek
+sich verabreden | sözleşmek, randevulaşmak
+sich vorstellen | kendini tanıtmak; hayal etmek
+sich bewerben | başvurmak
+sich kümmern | ilgilenmek, bakmak
+sich setzen | oturmak
+sich waschen | yıkanmak
+sich anziehen | giyinmek
+sich ausziehen | soyunmak
+sich umziehen | üstünü değiştirmek
+sich verletzen | yaralanmak
+sich erkälten | üşütmek
+sich bedanken | teşekkür etmek
+sich entschuldigen | özür dilemek
+sich gewöhnen | alışmak
+sich langweilen | sıkılmak
+sich beschweren | şikâyet etmek
+sich verlaufen | yolunu kaybetmek
+sich streiten | kavga etmek, tartışmak
+ändern | değiştirmek
+benutzen | kullanmak
+verwenden | kullanmak
+bekommen | almak, elde etmek
+erhalten | almak, teslim almak
+schicken | göndermek
+erzählen | anlatmak
+beschreiben | tarif etmek, betimlemek
+berichten | bildirmek, haber vermek
+diskutieren | tartışmak
+vergleichen | karşılaştırmak
+empfehlen | tavsiye etmek
+entscheiden | karar vermek
+erlauben | izin vermek
+verbieten | yasaklamak
+versprechen | söz vermek
+vorschlagen | önermek
+absagen | iptal etmek
+verschieben | ertelemek
+vereinbaren | kararlaştırmak, anlaşmak
+reservieren | rezervasyon yapmak
+buchen | rezervasyon yapmak (bilet, otel)
+übernachten | gecelemek
+verpassen | kaçırmak
+erreichen | ulaşmak; yetişmek
+verlieren | kaybetmek
+gewinnen | kazanmak
+sparen | biriktirmek, tasarruf etmek
+ausgeben | harcamak
+leihen | ödünç vermek/almak
+reparieren | tamir etmek
+aufräumen | toplamak, düzenlemek
+spülen | bulaşık yıkamak
+bügeln | ütülemek
+trocknen | kurutmak
+füllen | doldurmak
+ausmachen | kapatmak (ışık, cihaz)
+anmachen | açmak (ışık, cihaz)
+einschalten | açmak (cihaz)
+ausschalten | kapatmak (cihaz)
+klingeln | zil çalmak
+klopfen | kapıyı çalmak
+träumen | rüya görmek; hayal etmek
+hoffen | umut etmek
+wünschen | dilemek
+vermissen | özlemek
+heiraten | evlenmek
+sterben | ölmek
+wachsen | büyümek
+passieren | olmak, meydana gelmek
+funktionieren | çalışmak (cihaz)
+dauern | sürmek
+fehlen | eksik olmak
+gefallen | hoşa gitmek
+schmecken | tadı olmak, lezzetli gelmek
+riechen | koklamak; kokmak
+probieren | denemek, tatmak
+versuchen | denemek
+üben | alıştırma yapmak
+korrigieren | düzeltmek
+bestehen | (sınavı) geçmek
+durchfallen | (sınavdan) kalmak
+studieren | üniversitede okumak
+unterrichten | ders vermek
+verdienen | kazanmak (para)
+kündigen | işten ayrılmak; feshetmek
+mitteilen | bildirmek
+ausdrucken | çıktı almak
+unterschreiben | imzalamak
+beantragen | başvuruda bulunmak
+verlängern | uzatmak
+abgeben | teslim etmek
+besichtigen | gezmek, görmek
+wandern | doğa yürüyüşü yapmak
+joggen | koşu yapmak
+grillen | mangal yapmak
+backen | fırında pişirmek
+schneiden | kesmek
+braten | kızartmak
+mischen | karıştırmak
+@Sıfatlar
+möglich | mümkün
+unmöglich | imkânsız
+nötig | gerekli
+notwendig | gerekli, zorunlu
+praktisch | pratik
+bequem | rahat
+gemütlich | rahat, keyifli, sıcak (ortam)
+modern | modern
+altmodisch | eski moda
+bekannt | tanınmış, bilinen
+berühmt | ünlü
+fremd | yabancı
+pünktlich | dakik
+gefährlich | tehlikeli
+sicher | güvenli; emin
+ähnlich | benzer
+anders | farklı
+gleich | aynı; hemen
+verschieden | çeşitli, farklı
+normal | normal
+typisch | tipik
+einfach | basit, kolay
+kompliziert | karmaşık
+schwierig | zor
+dringend | acil
+kaputt | bozuk
+dünn | ince; zayıf
+dick | kalın; şişman
+schlank | ince, zayıf (vücut)
+hoch | yüksek
+tief | derin
+breit | geniş
+eng | dar
+weich | yumuşak
+hart | sert
+nass | ıslak
+trocken | kuru
+frisch | taze
+fett | yağlı
+mild | hafif, yumuşak
+bitter | acı (tat)
+sauer | ekşi; kızgın
+satt | tok
+hungrig | aç
+durstig | susamış
+wach | uyanık
+ledig | bekâr
+schwanger | hamile
+blond | sarışın
+lockig | kıvırcık
+glatt | düz; kaygan
+hübsch | hoş, güzel
+@Zarflar ve bağlaçlar
+weil | çünkü
+dass | -dığını, ki
+wenn | eğer; -dığında
+ob | -ıp -madığını
+als | -dığında (geçmiş); -den (karşılaştırma)
+deshalb | bu yüzden
+trotzdem | yine de
+sondern | aksine, bilakis
+denn | çünkü
+damit | -sın diye
+obwohl | -masına rağmen
+bevor | -meden önce
+nachdem | -dikten sonra
+während | sırasında, iken
+seit | -den beri
+bis | -e kadar
+ungefähr | yaklaşık
+fast | neredeyse
+genug | yeterince
+besonders | özellikle
+eigentlich | aslında
+endlich | nihayet
+plötzlich | aniden
+sofort | hemen
+gerade | şu anda; düz
+inzwischen | bu arada
+vorher | önceden
+nachher | sonra
+zuletzt | en son
+meistens | çoğunlukla
+selten | nadiren
+regelmäßig | düzenli olarak
+täglich | günlük, her gün
+wöchentlich | haftalık
+monatlich | aylık
+jährlich | yıllık
+irgendwo | bir yerde
+überall | her yerde
+nirgends | hiçbir yerde
+hinten | arkada
+vorne | önde
+außerdem | ayrıca
+zum Beispiel | örneğin
+leider | maalesef
+hoffentlich | umarım
+sicher | kesin, elbette
+wahrscheinlich | muhtemelen
+@Toplum ve şehir
+die Behörde | resmî daire
+das Amt | resmî daire, makam
+das Bürgeramt | nüfus müdürlüğü, vatandaşlık bürosu
+die Ausländerbehörde | yabancılar dairesi
+die Anmeldung | kayıt; ikametgâh kaydı
+der Antrag | dilekçe, başvuru
+die Bescheinigung | belge
+die Aufenthaltserlaubnis | oturma izni
+die Staatsangehörigkeit | vatandaşlık
+der Wohnort | ikamet yeri
+der Geburtsort | doğum yeri
+das Geburtsdatum | doğum tarihi
+der Familienstand | medeni hâl
+die Regel | kural
+das Gesetz | kanun
+die Umwelt | çevre
+der Verkehr | trafik
+die Gegend | bölge, civar
+die Bevölkerung | nüfus
+der Bürger | vatandaş
+die Gesellschaft | toplum; şirket
+die Kultur | kültür
+die Religion | din
+die Tradition | gelenek
+der Feiertag | resmî tatil, bayram
+Weihnachten | Noel
+Ostern | Paskalya
+Silvester | yılbaşı gecesi
+das Neujahr | yılbaşı
+die Hochzeit | düğün
+die Geburt | doğum
+der Tod | ölüm
+@Okul ve öğrenme
+der Unterricht | ders
+die Hausaufgabe | ev ödevi
+die Note | not
+das Fach | ders, branş
+der Stundenplan | ders programı
+die Tafel | yazı tahtası
+das Wörterbuch | sözlük
+die Übung | alıştırma
+der Fehler | hata
+die Lösung | çözüm
+die Grammatik | dil bilgisi
+die Aussprache | telaffuz
+das Thema | konu
+das Ergebnis | sonuç
+das Zertifikat | sertifika
+der Kindergarten | anaokulu
+die Grundschule | ilkokul
+@Hava ve doğa
+der Grad | derece
+die Temperatur | sıcaklık
+das Gewitter | gök gürültülü fırtına
+der Sturm | fırtına
+der Nebel | sis
+das Eis | buz
+sonnig | güneşli
+regnerisch | yağmurlu
+bewölkt | bulutlu
+windig | rüzgârlı
+neblig | sisli
+die Jahreszeit | mevsim
+die Natur | doğa
+die Pflanze | bitki
+das Gras | çimen
+die Insel | ada
+die Küste | sahil
+das Tal | vadi
+der Stein | taş
+die Erde | toprak; dünya
+die Luft | hava
+das Feuer | ateş
+der Mond | ay (gök cismi)
+der Stern | yıldız
+@Yiyecek (A2)
+die Mahlzeit | öğün
+die Vorspeise | ara sıcak, başlangıç
+die Hauptspeise | ana yemek
+die Nachspeise | tatlı (yemek sonu)
+der Nachtisch | tatlı
+die Speisekarte | menü, yemek listesi
+das Trinkgeld | bahşiş
+der Kellner | garson (erkek)
+die Kellnerin | garson (kadın)
+das Gericht | yemek; mahkeme
+die Zutat | malzeme (yemek)
+das Mehl | un
+der Honig | bal
+die Marmelade | reçel
+der Senf | hardal
+der Essig | sirke
+die Sahne | krema
+der Quark | lor peyniri
+das Rindfleisch | sığır eti
+das Schweinefleisch | domuz eti
+das Lammfleisch | kuzu eti
+das Hackfleisch | kıyma
+die Bohne | fasulye
+die Erbse | bezelye
+der Knoblauch | sarımsak
+die Paprika | biber
+der Pilz | mantar
+die Zitrone | limon
+die Kirsche | kiraz
+der Pfirsich | şeftali
+die Wassermelone | karpuz
+die Nuss | ceviz, kuruyemiş
+der Keks | bisküvi
+die Süßigkeit | şekerleme, tatlı
+das Mineralwasser | maden suyu
+der Sprudel | maden suyu, gazlı su
+vegetarisch | vejetaryen
+roh | çiğ
+gekocht | haşlanmış, pişmiş
+gebraten | kızartılmış
+@Giyim ve görünüş (A2)
+die Bluse | bluz
+der Anzug | takım elbise
+die Krawatte | kravat
+der Gürtel | kemer
+der Stiefel | çizme
+die Sandale | sandalet
+der Handschuh | eldiven
+der Hut | şapka
+die Unterwäsche | iç çamaşırı
+der Schlafanzug | pijama
+der Badeanzug | mayo
+der Regenschirm | şemsiye
+der Schmuck | takı
+die Kette | kolye; zincir
+der Ring | yüzük
+die Ohrringe | küpeler
+die Uhr | saat
+anprobieren | denemek (giysi)
+die Umkleidekabine | soyunma kabini
+gestreift | çizgili
+kariert | kareli
+@Boş zaman (A2)
+das Museum | müze
+die Ausstellung | sergi
+das Theater | tiyatro
+die Oper | opera
+die Vorstellung | gösteri; tanıtım; hayal
+die Eintrittskarte | giriş bileti
+der Eintritt | giriş (ücreti)
+der Verein | dernek, kulüp
+das Mitglied | üye
+die Mannschaft | takım
+das Training | antrenman
+das Schwimmbad | yüzme havuzu
+das Fitnessstudio | spor salonu
+das Stadion | stadyum
+das Spielzeug | oyuncak
+das Instrument | çalgı
+die Gitarre | gitar
+das Klavier | piyano
+der Roman | roman
+die Geschichte | hikâye; tarih
+das Gedicht | şiir
+der Zoo | hayvanat bahçesi
+das Picknick | piknik
+das Zelt | çadır
+der Campingplatz | kamp alanı
+@Vücut ve sağlık (A2)
+die Brust | göğüs
+die Schulter | omuz
+der Ellbogen | dirsek
+das Knie | diz
+die Haut | cilt, deri
+das Herz | kalp
+der Magen | mide
+die Lunge | akciğer
+das Blut | kan
+die Zunge | dil (organ)
+die Lippe | dudak
+das Kinn | çene
+die Stirn | alın
+der Daumen | başparmak
+die Zehe | ayak parmağı
+der Knochen | kemik
+die Wunde | yara
+das Pflaster | yara bandı
+die Salbe | merhem
+der Tropfen | damla
+die Spritze | iğne, şırınga
+die Allergie | alerji
+der Durchfall | ishal
+die Übelkeit | mide bulantısı
+schwindelig | başı dönen
+@Duygu ve ilişkiler (A2)
+die Beziehung | ilişki
+die Freundschaft | arkadaşlık
+die Ehe | evlilik
+der Streit | kavga
+das Vertrauen | güven
+der Kuss | öpücük
+die Umarmung | sarılma
+verliebt | âşık
+eifersüchtig | kıskanç
+einsam | yalnız
+allein | yalnız, tek başına
+ärgerlich | sinir bozucu
+peinlich | utanç verici
+@Diğer isimler
+die Möglichkeit | imkân, olasılık
+die Gelegenheit | fırsat
+der Grund | sebep
+der Zweck | amaç
+das Ziel | hedef
+der Plan | plan
+die Erlaubnis | izin
+das Verbot | yasak
+die Gefahr | tehlike
+der Schaden | hasar, zarar
+der Rest | kalan, artık
+die Hälfte | yarı
+das Viertel | çeyrek
+das Paar | çift
+die Menge | miktar; kalabalık
+die Liste | liste
+die Wahl | seçim
+die Ware | mal, ürün
+die Qualität | kalite
+die Marke | marka; pul
+das Gewicht | ağırlık
+die Länge | uzunluk
+die Breite | genişlik
+die Höhe | yükseklik
+der Meter | metre
+der Kilometer | kilometre
+der Zentimeter | santimetre
+die Richtung | yön
+der Norden | kuzey
+der Süden | güney
+der Osten | doğu
+der Westen | batı
+der Ort | yer, mekân
+die Stelle | yer; pozisyon
+der Teil | parça, bölüm
+das Mal | kez, defa
+der Schluss | son, bitiş
+der Moment | an
+der Augenblick | an
+die Zukunft | gelecek
+die Vergangenheit | geçmiş
+die Gegenwart | şimdiki zaman
+das Jahrhundert | yüzyıl
+das Wochenende | hafta sonu
+der Feierabend | iş çıkışı
+die Ruhe | sessizlik, huzur
+der Lärm | gürültü
+der Geruch | koku
+der Geschmack | tat, zevk
+die Stimme | ses (insan)
+der Ton | ses, ton
+die Taste | tuş
+der Knopf | düğme
+das Gerät | cihaz
+die Batterie | pil
+das Kabel | kablo
+die Maschine | makine
+der Motor | motor
+das Benzin | benzin
+das Material | malzeme
+das Holz | tahta, odun
+das Metall | metal
+das Plastik | plastik
+das Glas | cam
+die Wolle | yün
+die Baumwolle | pamuk
+das Leder | deri
+@Ek fiiller (A2)
+abschließen | kilitlemek; bitirmek
+aufmachen | açmak
+zumachen | kapatmak
+aufhören | bırakmak, durmak
+anhalten | durdurmak, durmak
+weitermachen | devam etmek
+mitmachen | katılmak
+teilnehmen | katılmak
+stattfinden | yapılmak, gerçekleşmek
+vorbereiten | hazırlamak
+vorbeikommen | uğramak
+zurückkommen | geri dönmek
+zurückrufen | geri aramak
+einschlafen | uykuya dalmak
+aufwachen | uyanmak
+wecken | uyandırmak
+ausschlafen | doyasıya uyumak
+sich hinlegen | uzanmak
+fallen | düşmek
+werfen | atmak
+fangen | yakalamak
+tragen | taşımak; giymek
+ziehen | çekmek
+drücken | basmak, itmek
+schieben | itmek
+drehen | çevirmek
+heben | kaldırmak
+springen | zıplamak
+klettern | tırmanmak
+rennen | koşmak
+steigen | çıkmak, binmek
+sinken | batmak, düşmek
+schmelzen | erimek
+brennen | yanmak
+kühlen | soğutmak
+heizen | ısıtmak
+lüften | havalandırmak
+gießen | sulamak; dökmek
+pflanzen | dikmek (bitki)
+füttern | beslemek, yem vermek
+streicheln | okşamak
+beißen | ısırmak
+bellen | havlamak
+kennen | tanımak
+erkennen | tanımak, fark etmek
+merken | fark etmek; aklında tutmak
+bemerken | fark etmek
+beobachten | gözlemlemek
+achten | dikkat etmek
+aufpassen | dikkat etmek; göz kulak olmak
+lügen | yalan söylemek
+schweigen | susmak
+rufen | seslenmek, çağırmak
+schreien | bağırmak
+flüstern | fısıldamak
+lächeln | gülümsemek
+nicken | başını sallamak (onay)
+winken | el sallamak
+grüßen | selamlamak
+begrüßen | karşılamak, selamlamak
+verabschieden | uğurlamak

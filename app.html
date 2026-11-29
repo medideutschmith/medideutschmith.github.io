@@ -320,6 +320,34 @@
     .ok-img { order: -1; }
     .ok-vocab { order: 1; margin-top: var(--s-4); }
   }
+/* sözlük */
+.sz-filter { align-items: center; }
+.sz-filter .chip small { display: block; font-weight: 400; color: var(--muted); font-size: .78rem; }
+.sz-topics { display: flex; flex-wrap: wrap; gap: 8px; margin: var(--s-4) 0 var(--s-6); }
+.sz-topics a { padding: 7px 14px; border-radius: 99px; background: var(--surface, #f4f2ed); color: var(--ink); text-decoration: none; font-size: .92rem; }
+.sz-topics a:hover { background: var(--line, #e4e1d8); }
+.sz-topics small { color: var(--muted); margin-left: 4px; }
+.sz-topic { scroll-margin-top: 96px; margin-top: var(--s-7, 40px); }
+.sz-topic h3 { font-size: 1.25rem; margin: 0 0 var(--s-3); }
+.sz-topic h3 small { color: var(--muted); font-weight: 400; font-size: .85rem; margin-left: 6px; }
+.sz-list { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); column-gap: var(--s-6, 32px); }
+.sz-row { display: grid; grid-template-columns: 40px minmax(0, 1fr) minmax(0, 1fr); gap: 12px; align-items: center; padding: 10px 4px; border-bottom: 1px solid var(--line, #e4e1d8); }
+.sz-de { font-weight: 600; font-size: 1.02rem; overflow-wrap: anywhere; }
+.sz-tr { color: var(--muted); font-size: .95rem; overflow-wrap: anywhere; }
+.sz-lvl { display: inline-block; font-size: .72rem; font-weight: 600; color: var(--ink); background: var(--surface, #f4f2ed); border-radius: 99px; padding: 1px 8px; margin-right: 6px; }
+.sz-play { width: 36px; height: 36px; border-radius: 50%; border: 1px solid var(--line, #d9d6cc); background: #fff; color: var(--action, #127c74); cursor: pointer; display: grid; place-items: center; padding: 0; transition: background-color .15s, transform .1s; }
+.sz-play:hover { background: var(--surface, #f4f2ed); }
+.sz-play:active { transform: scale(.94); }
+.sz-play[disabled] { opacity: .3; cursor: default; }
+.sz-play svg { width: 16px; height: 16px; fill: currentColor; stroke: currentColor; stroke-width: 2; stroke-linecap: round; }
+.sz-play .i-wave { display: none; fill: none; }
+.sz-play.is-playing { background: var(--action, #127c74); color: #fff; border-color: transparent; }
+.sz-play.is-playing .i-play { display: none; } .sz-play.is-playing .i-wave { display: inline; }
+@media (max-width: 860px) {
+  .sz-list { grid-template-columns: 1fr; }
+  .sz-row { grid-template-columns: 40px minmax(0, 1fr); }
+  .sz-tr { grid-column: 2; margin-top: -6px; }
+}
 </style>
 </head>
 <body>
@@ -330,8 +358,8 @@
     <nav class="nav__links" aria-label="Ana menü">
       <div class="nav__item"><a class="nav__link" href="index.html">Ana sayfa</a></div>
       <div class="nav__item"><a class="nav__link" href="#sinav">Sınav hazırlığı</a></div>
-      <div class="nav__item"><a class="nav__link" href="#okuma">Okuma</a></div>
-      <div class="nav__item"><a class="nav__link" href="#deyimler">Deyimler</a></div>
+      <div class="nav__item"><a class="nav__link" href="#okuma">Hikayeler</a></div>
+      <div class="nav__item"><a class="nav__link" href="#sozluk">Sözlük</a></div>
       <div class="nav__item"><a class="nav__link" href="#videolar">Dersler</a></div>
     </nav>
     <div class="nav__actions">
@@ -355,7 +383,8 @@
     <div class="wrap tabs__row" role="navigation" aria-label="Bölümler">
       <a href="#sinav" data-route="sinav">Sınav hazırlığı</a>
       <a href="#konular" data-route="konular">Konu anlatımı</a>
-      <a href="#okuma" data-route="okuma">Okuma</a>
+      <a href="#okuma" data-route="okuma">Hikayeler</a>
+      <a href="#sozluk" data-route="sozluk">Sözlük</a>
       <a href="#pdf" data-route="pdf">Ücretsiz PDF'ler</a>
       <a href="#deyimler" data-route="deyimler">Deyimler</a>
       <a href="#saglik" data-route="saglik">Sağlık terimleri</a>
@@ -392,6 +421,8 @@
     <!-- ÜCRETSİZ PDF -->
     <!-- OKUMA (okuma.js) -->
     <section class="view" data-view="okuma" aria-label="Okuma" hidden></section>
+
+    <section class="view" data-view="sozluk" aria-label="Sözlük" hidden></section>
 
     <section class="view" data-view="pdf" aria-label="Ücretsiz PDF'ler" hidden>
       <h2 class="freepdfs-h">Bizim ücretsiz PDF'lerimiz</h2>
@@ -476,6 +507,7 @@
 <script src="data.js"></script>
 <script src="app.js"></script>
 <script src="okuma.js"></script>
+<script src="sozluk.js"></script>
 <script src="analytics.js"></script>
 <script type="module" src="assets/system.js"></script>
 <script type="module" src="assets/motion/motion.js"></script>
