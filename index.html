@@ -112,6 +112,18 @@
   footer.closing > .wrap { height: auto !important; grid-template-rows: auto auto !important; row-gap: clamp(56px, 8vw, 112px) !important; }
   .closing__cta { min-height: auto !important; }
   .closing__cta > * { flex-shrink: 0; }
+/* six words in the split bar: they sit closer up to 1439, so the last one never reaches the centred logo */
+@media (min-width: 1024px) and (max-width: 1439px) {
+  .nav--split .nav__links { gap: 0; }
+  .nav--split .nav__links .nav__link { padding: 0 var(--s-2); }
+  .nav--split .nav__links .nav__link::before, .nav--split .nav__links .nav__link[aria-current="page"]::after { left: var(--s-2); right: var(--s-2); }
+  .nav--split .nav__logo { font-size: 22px; }
+}
+@media (min-width: 1024px) and (max-width: 1279px) {
+  .nav--split .nav__links .nav__link { font-size: 14px; padding: 0 6px; }
+  .nav--split .nav__links > .nav__item:has(> a[href="#alanlar"]) { display: none; }   /* the section is the next one down the page */
+}
+@media (min-width: 1024px) and (max-width: 1099px) { .nav--split .nav__logo { font-size: 19px; } }
 </style>
 </head>
 <body>
@@ -128,6 +140,7 @@
       <div class="nav__item"><a class="nav__link" href="#alanlar">İki alan</a></div>
       <div class="nav__item"><a class="nav__link" href="#dersler">Dersler</a></div>
       <div class="nav__item"><a class="nav__link" href="#sinav">Sınav hazırlığı</a></div>
+      <div class="nav__item"><a class="nav__link" href="app.html#okuma">Hikayeler</a></div>
       <div class="nav__item"><a class="nav__link" href="#araclar">Sözlük</a></div>
       <div class="nav__item"><a class="nav__link" href="#pdf">PDF</a></div>
     </nav>
