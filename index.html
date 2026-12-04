@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Medideutschmit: gündelik hayat ve sağlık için Almanca dersleri</title>
-<meta name="description" content="Türkçe açıklamalı Almanca dersleri: YouTube'da ders videoları, üç ücretsiz PDF çalışma defteri, deyim ve sağlık sözlüğü, kelime testi.">
+<meta name="description" content="Türkçe açıklamalı Almanca dersleri: YouTube'da ders videoları, dört ücretsiz PDF çalışma defteri, deyim ve sağlık sözlüğü, kelime testi.">
 <meta property="og:type" content="website">
 <meta property="og:title" content="Medideutschmit: gündelik hayat ve sağlık için Almanca">
 <meta property="og:description" content="Ders videoları, ücretsiz PDF, deyim ve sağlık sözlüğü. Türkçe açıklamalı.">
@@ -24,7 +24,7 @@
 <link rel="stylesheet" href="assets/layout/layout.css">
 <link rel="stylesheet" href="assets/icons/icon.css">
 <style>:root { --p-bg:#ffffff; --p-surface:#f4f2ed; --p-ink:#1c2f5c; --p-muted:#5e6d8f; --p-accent:#127c74; --p-accent-ink:#ffffff; --p-action:#127c74; --p-action-ink:#ffffff; --p-inv-bg:#1c2f5c; --p-inv-surface:#293c67; --p-inv-ink:#ffffff; --p-inv-muted:#a1abc0; --p-inv-accent:#ffffff; --p-inv-accent-ink:#1c2f5c; --p-inv-action:#ffffff; --p-inv-action-ink:#1c2f5c; --font-display:"Schibsted Grotesk",system-ui,sans-serif; --font-text:"Schibsted Grotesk",system-ui,sans-serif; --display-weight:400; --display-tracking:-0.035em; --display-tracking-xl:-0.042em; --ly-scale:0.98; }
-  .freepdfs { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: var(--s-5); margin-top: var(--s-6); }
+  .freepdfs { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: var(--s-5); margin-top: var(--s-6); }
   .freepdf { display: grid; grid-template-rows: auto 1fr; gap: var(--s-4); }
   .freepdf__cover { display: block; border-radius: var(--r-lg, 16px); overflow: hidden; aspect-ratio: 4 / 5; background: var(--p-surface, #f4f2ed); }
   .freepdf__cover img { width: 100%; height: 100%; object-fit: cover; display: block; transition: transform .5s cubic-bezier(.2,.7,.2,1); }
@@ -35,6 +35,9 @@
   .freepdf__body .freepdf__sub { color: var(--ink); font-weight: 500; }
   .freepdf__how { font-size: .95rem; }
   .freepdf__body .btn { margin-top: 8px; }
+  @media (max-width: 1100px) and (min-width: 901px) { .freepdfs { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+  .freepdf--new { position: relative; }
+  .freepdf__new { position: absolute; top: 12px; left: 12px; z-index: 1; box-shadow: 0 4px 12px rgba(0,0,0,.25); display: inline-block; font-size: .75rem; font-weight: 700; letter-spacing: .06em; text-transform: uppercase; padding: 3px 10px; border-radius: 999px; background: var(--accent); color: #fff; }
   @media (max-width: 900px) {
     .freepdfs { grid-template-columns: 1fr; gap: var(--s-5); }
     .freepdf { grid-template-columns: 38% 1fr; grid-template-rows: none; align-items: start; gap: var(--s-4); }
@@ -263,11 +266,12 @@
   <section class="section" id="pdf" style="--h: 2" aria-labelledby="pdf-h">
     <div class="wrap">
       <div class="section-head section-head--split">
-        <h2 id="pdf-h">Üç ücretsiz PDF. <span class="muted">Instagram gönderisine yorum yaz, kodunu al, PDF'ini buradan indir.</span></h2>
+        <h2 id="pdf-h">Dört ücretsiz PDF. <span class="muted">Instagram gönderisine yorum yaz, kodunu al, PDF'ini buradan indir.</span></h2>
         <a class="btn btn--secondary" href="app.html#pdf">Resmî sınav PDF'leri</a>
       </div>
       <div class="codebox"><div class="codebox__txt"><h3>Kodunla hemen indir</h3><ol><li>Instagram'daki PDF gönderisine yorum yaz.</li><li>Sana DM ile bir <b>kod</b> gelir.</li><li>„PDF'ini indir“e bas, kodu yaz. PDF hemen telefonuna iner.</li></ol></div><a class="btn btn--primary" href="indir.html">PDF'ini indir<svg class="m-arrow" viewBox="0 0 12 12" aria-hidden="true"><path class="m-arrow__stem" d="M1 6h8"/><path class="m-arrow__head" d="M4.5 2.5 8 6l-3.5 3.5"/></svg></a></div>
       <div class="freepdfs">
+        <article class="freepdf freepdf--new"><span class="freepdf__new">Yeni</span><a class="freepdf__cover" href="https://www.instagram.com/medideutschmith/" target="_blank" rel="noopener" tabindex="-1" aria-hidden="true"><img src="pdf-kapak-deyim.jpg" alt="Çizgilerle 20 Almanca Deyim PDF'inin kapağı" loading="lazy" width="1080" height="1350" data-source="client" data-subject="PDF kapağı"></a><div class="freepdf__body"><h3>Çizgilerle 20 Almanca Deyim</h3><p class="freepdf__sub">Her deyime bir çizim</p><p>21 sayfa · 20 deyim · 40 örnek cümle. Her deyimin Türkçe anlamı ve iki çevirili örneği.</p><p class="freepdf__how">Gönderiye „deyim“ yaz, kodun DM ile gelsin.</p><a class="btn btn--primary" href="https://www.instagram.com/medideutschmith/" target="_blank" rel="noopener">Instagram'a git<svg class="m-arrow" viewBox="0 0 12 12" aria-hidden="true"><path class="m-arrow__stem" d="M1 6h8"/><path class="m-arrow__head" d="M4.5 2.5 8 6l-3.5 3.5"/></svg></a></div></article>
         <article class="freepdf"><a class="freepdf__cover" href="https://www.instagram.com/medideutschmith/p/DgLlLL9jbb6/" target="_blank" rel="noopener" tabindex="-1" aria-hidden="true"><img src="pdf-kapak-gunluk.jpg" alt="Günlük Almanca PDF'inin kapağı" loading="lazy" width="1080" height="1350" data-source="client" data-subject="PDF kapağı"></a><div class="freepdf__body"><h3 lang="de">Günlük Almanca</h3><p class="freepdf__sub">1000 kelime ve kalıp</p><p>67 sayfa · 40 ders · 10 tekrar çalışması. Artikel ve çoğullarıyla; sağlık, muayene ve servis dersleri dahil.</p><p class="freepdf__how">Gönderiye „PDF“ yaz, kodun DM ile gelsin.</p><a class="btn btn--primary" href="https://www.instagram.com/medideutschmith/p/DgLlLL9jbb6/" target="_blank" rel="noopener">Gönderiye git<svg class="m-arrow" viewBox="0 0 12 12" aria-hidden="true"><path class="m-arrow__stem" d="M1 6h8"/><path class="m-arrow__head" d="M4.5 2.5 8 6l-3.5 3.5"/></svg></a></div></article>
         <article class="freepdf"><a class="freepdf__cover" href="https://www.instagram.com/medideutschmith/p/DgOMe6qDRFL/" target="_blank" rel="noopener" tabindex="-1" aria-hidden="true"><img src="pdf-kapak.jpg" alt="Umgangssprache PDF'inin kapağı" loading="lazy" width="1080" height="1350" data-source="client" data-subject="PDF kapağı"></a><div class="freepdf__body"><h3 lang="de">Umgangssprache</h3><p class="freepdf__sub">Konuşma dilinde 156 fiil ve kalıp</p><p>43 sayfa · 26 ders · 5 tekrar çalışması. Almanların sokakta gerçekten kullandığı fiiller, nötr karşılıklarıyla.</p><p class="freepdf__how">Gönderiye „PDF“ yaz, kodun DM ile gelsin.</p><a class="btn btn--primary" href="https://www.instagram.com/medideutschmith/p/DgOMe6qDRFL/" target="_blank" rel="noopener">Gönderiye git<svg class="m-arrow" viewBox="0 0 12 12" aria-hidden="true"><path class="m-arrow__stem" d="M1 6h8"/><path class="m-arrow__head" d="M4.5 2.5 8 6l-3.5 3.5"/></svg></a></div></article>
         <article class="freepdf"><a class="freepdf__cover" href="https://www.instagram.com/medideutschmith/p/DgQeTlXDbpr/" target="_blank" rel="noopener" tabindex="-1" aria-hidden="true"><img src="pdf-kapak-geschichten.jpg" alt="Zwölf kleine Geschichten PDF'inin kapağı" loading="lazy" width="1080" height="1350" data-source="client" data-subject="PDF kapağı"></a><div class="freepdf__body"><h3 lang="de">Zwölf kleine Geschichten</h3><p class="freepdf__sub">A1'den B2'ye 12 kısa hikaye</p><p>Her seviyeye üç resimli hikaye, her hikayeden sonra okuma testi, Wortschatz ve cevap anahtarı.</p><p class="freepdf__how">Gönderiye „hikaye“ yaz, kodun DM ile gelsin.</p><a class="btn btn--primary" href="https://www.instagram.com/medideutschmith/p/DgQeTlXDbpr/" target="_blank" rel="noopener">Gönderiye git<svg class="m-arrow" viewBox="0 0 12 12" aria-hidden="true"><path class="m-arrow__stem" d="M1 6h8"/><path class="m-arrow__head" d="M4.5 2.5 8 6l-3.5 3.5"/></svg></a></div></article>
@@ -301,8 +305,8 @@
   <div class="wrap">
     <div class="closing__cta close--type">
       <div class="section-head">
-        <h2 id="close-h">Üç ücretsiz PDF</h2>
-        <p>Günlük Almanca, Umgangssprache ve Zwölf kleine Geschichten. Gönderiye yorum yazın, kodun DM ile gelsin.</p>
+        <h2 id="close-h">Dört ücretsiz PDF</h2>
+        <p>Günlük Almanca, Umgangssprache, Zwölf kleine Geschichten ve Çizgilerle 20 Almanca Deyim. Gönderiye yorum yazın, kodun DM ile gelsin.</p>
       </div>
       <a class="btn btn--primary btn--xl btn--wide" href="#pdf">PDF'leri gör<svg class="m-arrow" viewBox="0 0 12 12" aria-hidden="true"><path class="m-arrow__stem" d="M1 6h8"/><path class="m-arrow__head" d="M4.5 2.5 8 6l-3.5 3.5"/></svg></a>
     </div>

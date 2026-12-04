@@ -31,5 +31,16 @@
     "salt": "kr3itQz86tMex6QmUM/K1A==",
     "iv": "/5AJDlLBoNAMWRpR",
     "v": "mx10nlav"
+  },
+  "almanca-deyim": {
+    "title": "Çizgilerle 20 Almanca Deyim",
+    "prefix": "DEYIM",
+    "file": "pdf/almanca-deyim.enc",
+    "name": "Medideutschmit_20_Almanca_Deyim.pdf",
+    "size": 5981771,
+    "iter": 600000,
+    "salt": "uuobYvh9lSlEjsDM52jdzw==",
+    "iv": "sOr7SJgJW223/p67",
+    "v": "mx9i0b6u"
   }
 }
