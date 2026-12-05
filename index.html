@@ -16,7 +16,7 @@
 <meta name="site-kind" content="other">
 <meta name="page-type" content="service">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Schibsted+Grotesk:wght@400..700&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Schibsted+Grotesk:wght@400..800&family=Instrument+Serif:ital@0;1&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="assets/system.css">
 <link rel="stylesheet" href="assets/ui/cards.css">
 <link rel="stylesheet" href="assets/motion/motion.css">
@@ -44,32 +44,6 @@
     .freepdf__body p:not(.freepdf__sub):not(.freepdf__how) { display: none; }
   }
 
-  /* hero: mission, German flag colours, no photograph */
-  .mhero { padding-top: var(--s-5); }
-  .mh-panel { position: relative; overflow: hidden; border-radius: var(--r-lg, 16px); background: var(--p-surface); display: grid; grid-template-columns: minmax(0, 1.1fr) minmax(0, 1fr); gap: clamp(32px, 5vw, 80px); align-items: center; padding: clamp(56px, 6vw, 96px) clamp(24px, 5vw, 80px) clamp(40px, 5vw, 80px); min-height: min(720px, calc(100svh - 140px)); }
-  .mh-flag { position: absolute; inset: 0 0 auto 0; height: 12px; display: grid; grid-template-columns: 1fr 1fr 1fr; }
-  .mh-flag i:nth-child(1) { background: #000; } .mh-flag i:nth-child(2) { background: #dd0000; } .mh-flag i:nth-child(3) { background: #ffce00; }
-  .mh-copy { display: grid; gap: var(--s-4); justify-items: start; }
-  .mh-eyebrow { margin: 0; display: inline-flex; align-items: center; gap: 10px; font-weight: 600; color: var(--p-ink); letter-spacing: .02em; }
-  .mh-eyebrow::before { content: ""; width: 28px; height: 12px; background: linear-gradient(#000 0 33.3%, #dd0000 0 66.6%, #ffce00 0); border-radius: 2px; }
-  .mh-copy h1 { margin: 0; font-size: clamp(2.4rem, 1.4rem + 3.6vw, 4.6rem); line-height: 1.02; letter-spacing: -0.035em; color: var(--p-ink); max-width: 17ch; }
-  .mh-lead { margin: 0; font-size: clamp(1.05rem, .95rem + .4vw, 1.3rem); line-height: 1.55; color: var(--p-muted); max-width: 44ch; }
-  .mh-copy .btn-row { margin-top: var(--s-3); }
-  .mh-tiles { display: grid; grid-template-columns: 1fr 1fr; gap: 14px; }
-  .mh-tile { display: grid; gap: 6px; align-content: start; min-height: 150px; padding: 22px 20px; border-radius: 14px; background: #fff; color: var(--p-ink); text-decoration: none; border-top: 6px solid; transition: transform .25s cubic-bezier(.2,.7,.2,1), box-shadow .25s; }
-  .mh-tile:hover { transform: translateY(-2px); box-shadow: 0 14px 30px -18px rgba(28,47,92,.35); }
-  .mh-tile b { font-size: 1.2rem; font-weight: 600; }
-  .mh-tile span { color: var(--p-muted); line-height: 1.45; }
-  .t-black { border-top-color: #000; } .t-red { border-top-color: #dd0000; } .t-gold { border-top-color: #ffce00; } .t-ink { border-top-color: var(--p-accent); }
-  @media (max-width: 900px) {
-    .mh-panel { grid-template-columns: 1fr; padding: 48px 20px 24px; min-height: 0; gap: 28px; }
-    .mh-tiles { gap: 10px; }
-    .mh-tile { min-height: 0; padding: 14px; border-top-width: 5px; }
-    .mh-tile b { font-size: 1rem; }
-    .mh-tile span { display: none; }
-    .mh-copy { gap: 14px; }
-    .mh-copy h1 { font-size: clamp(2rem, 8.4vw, 2.6rem); }
-  }
 </style>
 <script>document.documentElement.classList.add('m-enter');setTimeout(()=>document.documentElement.classList.add('m-enter-done'),700)</script>
 <script src="assets/backgrounds/backgrounds.js"></script>
@@ -116,7 +90,7 @@
   .closing__cta { min-height: auto !important; }
   .closing__cta > * { flex-shrink: 0; }
 /* six words in the split bar: they sit closer up to 1439, so the last one never reaches the centred logo */
-@media (min-width: 1024px) and (max-width: 1439px) {
+@media (min-width: 1024px) and (max-width: 1599px) {
   .nav--split .nav__links { gap: 0; }
   .nav--split .nav__links .nav__link { padding: 0 var(--s-2); }
   .nav--split .nav__links .nav__link::before, .nav--split .nav__links .nav__link[aria-current="page"]::after { left: var(--s-2); right: var(--s-2); }
@@ -124,9 +98,98 @@
 }
 @media (min-width: 1024px) and (max-width: 1279px) {
   .nav--split .nav__links .nav__link { font-size: 14px; padding: 0 6px; }
-  .nav--split .nav__links > .nav__item:has(> a[href="#alanlar"]) { display: none; }   /* the section is the next one down the page */
+  .nav--split .nav__links > .nav__item:has(> a[href="#sinav"]) { display: none; }
 }
 @media (min-width: 1024px) and (max-width: 1099px) { .nav--split .nav__logo { font-size: 19px; } }
+</style>
+<link rel="stylesheet" href="a1.css">
+<style>
+  /* hero: navy stage, the new A1 course as the picture, flag colours as a ribbon */
+  .xhero { padding-top: var(--s-4); }
+  .xh { position: relative; overflow: hidden; isolation: isolate; border-radius: 28px; background: #14244a; color: #fff;
+        display: grid; grid-template-columns: minmax(0, 1.05fr) minmax(0, 1fr); grid-template-rows: 1fr auto; gap: clamp(28px, 4vw, 64px) clamp(24px, 4vw, 72px);
+        padding: clamp(44px, 5.5vw, 88px) clamp(22px, 5vw, 80px) clamp(22px, 3vw, 40px); min-height: min(820px, calc(100svh - 110px)); }
+  .xh__glow { position: absolute; inset: 0; z-index: -2; background:
+        radial-gradient(620px 460px at 88% 20%, rgba(127,209,201,.22), transparent 70%),
+        radial-gradient(520px 420px at 8% 100%, rgba(255,206,0,.14), transparent 70%),
+        radial-gradient(700px 500px at 55% 60%, rgba(56,92,170,.35), transparent 70%); }
+  .xh__glow::after { content: ""; position: absolute; inset: 0; opacity: .35; background-image: radial-gradient(rgba(255,255,255,.14) 1px, transparent 1.2px); background-size: 22px 22px; mask-image: linear-gradient(110deg, transparent 30%, #000 75%); }
+  .xh__word { position: absolute; z-index: -1; right: -2%; bottom: 14%; font-family: "Instrument Serif", Georgia, serif; font-style: italic; font-size: clamp(9rem, 22vw, 22rem); line-height: .8; letter-spacing: -.03em; color: transparent; -webkit-text-stroke: 1.5px rgba(255,255,255,.09); white-space: nowrap; pointer-events: none; user-select: none; }
+  .xh__ribbon { position: absolute; z-index: -1; left: 48%; right: -10%; top: 60%; height: 54px; transform: rotate(-9deg); display: grid; grid-template-rows: 1fr 1fr 1fr; opacity: .9; }
+  .xh__ribbon i:nth-child(1) { background: #0b0b0b; } .xh__ribbon i:nth-child(2) { background: #dd0000; } .xh__ribbon i:nth-child(3) { background: #ffce00; }
+  .xh__copy { display: grid; gap: 22px; align-content: center; justify-items: start; position: relative; }
+  .xh__news { display: inline-flex; align-items: center; gap: 10px; padding: 8px 16px 8px 10px; border-radius: 999px; background: rgba(255,255,255,.08); border: 1px solid rgba(255,255,255,.18); color: #fff; text-decoration: none; font-weight: 500; backdrop-filter: blur(6px); transition: background .2s, transform .2s cubic-bezier(.2,.7,.2,1); }
+  .xh__news:hover { background: rgba(255,255,255,.14); transform: translateY(-1px); }
+  .xh__news b { background: #ffce00; color: #14244a; font-size: .74rem; letter-spacing: .08em; text-transform: uppercase; padding: 3px 9px; border-radius: 999px; }
+  .xh__dot { width: 9px; height: 9px; border-radius: 50%; background: #3ddc84; box-shadow: 0 0 0 0 rgba(61,220,132,.6); animation: xh-live 2s ease-out infinite; }
+  @keyframes xh-live { 70%, 100% { box-shadow: 0 0 0 10px rgba(61,220,132,0); } }
+  .xh__copy h1 { margin: 0; font-size: clamp(2.6rem, 1.3rem + 4.3vw, 5.4rem); line-height: .98; letter-spacing: -.045em; font-weight: 700; max-width: 13ch; color: #fff; }
+  .xh__copy h1 em { font-family: "Instrument Serif", Georgia, serif; font-weight: 400; font-style: italic; letter-spacing: -.01em; color: #ffce00; padding-right: .06em; }
+  .xh__lead { margin: 0; max-width: 46ch; font-size: clamp(1.05rem, .95rem + .4vw, 1.28rem); line-height: 1.55; color: #c9d3ea; }
+  .xh .btn-row { gap: 12px; }
+  .xh__cta { background: #ffce00; color: #14244a; font-weight: 700; gap: 10px; box-shadow: 0 12px 28px -12px rgba(255,206,0,.7); }
+  .xh__cta:hover { background: #ffd83a; transform: translateY(-1px); }
+  .xh__cta svg { width: 18px; height: 18px; fill: currentColor; }
+  .xh__ghost { background: transparent; color: #fff; border: 1.5px solid rgba(255,255,255,.35); }
+  .xh__ghost:hover { background: rgba(255,255,255,.08); border-color: #fff; }
+  .xh__facts { list-style: none; margin: 6px 0 0; padding: 0; display: flex; flex-wrap: wrap; gap: 8px 26px; color: #a9b6d3; font-size: .95rem; }
+  .xh__facts b { color: #fff; font-size: 1.15rem; font-weight: 700; margin-right: 4px; }
+
+  .xh__art { position: relative; display: block; min-height: 500px; align-self: center; text-decoration: none; color: inherit; }
+  .xh__card { position: absolute; display: block; border-radius: 16px; overflow: hidden; background: #0e1a38; box-shadow: 0 34px 60px -24px rgba(0,0,0,.65), 0 0 0 1px rgba(255,255,255,.08); transition: transform .6s cubic-bezier(.2,.7,.2,1); }
+  .xh__card img { display: block; width: 100%; height: 100%; object-fit: cover; }
+  .xh__card--1 { width: 84%; aspect-ratio: 16/9; left: 4%; top: 22%; transform: rotate(-3deg); z-index: 3; }
+  .xh__card--2 { width: 56%; aspect-ratio: 16/9; right: -2%; top: 0; transform: rotate(6deg); z-index: 2; }
+  .xh__card--2 img, .xh__card--3 img { object-fit: cover; object-position: center; aspect-ratio: 16/9; }
+  .xh__card--3 { width: 46%; aspect-ratio: 16/9; right: 0; bottom: -2%; transform: rotate(-7deg); z-index: 2; }
+  .xh__art:hover .xh__card--1 { transform: rotate(-1.5deg) translateY(-4px); }
+  .xh__art:hover .xh__card--2 { transform: rotate(8deg) translate(6px,-4px); }
+  .xh__art:hover .xh__card--3 { transform: rotate(-9deg) translate(6px,4px); }
+  .xh__play { position: absolute; left: 50%; top: 50%; width: 84px; height: 84px; margin: -42px 0 0 -42px; border-radius: 50%; background: #ffce00; display: grid; place-items: center; animation: a1-pulse 2.6s ease-out infinite; }
+  .xh__play svg { width: 36px; height: 36px; fill: #14244a; margin-left: 5px; }
+  .xh__stamp { position: absolute; z-index: 5; left: -2%; top: 4%; width: 118px; height: 118px; border-radius: 50%; background: #ff5a4e; color: #fff; display: grid; place-content: center; text-align: center; font-weight: 700; font-size: .8rem; letter-spacing: .14em; text-transform: uppercase; line-height: 1; transform: rotate(-14deg); box-shadow: 0 16px 30px -12px rgba(0,0,0,.5); outline: 2px dashed rgba(255,255,255,.55); outline-offset: -9px; }
+  .xh__stamp b { font-size: 2.6rem; letter-spacing: -.04em; display: block; margin: 2px 0; }
+  .xh__stamp small { font-size: .7rem; }
+  .xh__chip { position: absolute; z-index: 6; font-weight: 700; font-size: 1.15rem; padding: 8px 16px; border-radius: 12px; background: #fff; box-shadow: 0 14px 26px -12px rgba(0,0,0,.55); animation: xh-float 5s ease-in-out infinite; }
+  .xh__chip--der { color: #1f63d6; right: 4%; top: 36%; }
+  .xh__chip--die { color: #d42a2a; right: 18%; top: 50%; animation-delay: -1.6s; }
+  .xh__chip--das { color: #148a49; left: 0; bottom: 14%; animation-delay: -3.2s; }
+  .xh__bubble { position: absolute; z-index: 6; left: 22%; bottom: 0; padding: 12px 18px; border-radius: 18px 18px 18px 4px; background: #7fd1c9; color: #0f2340; font-family: "Instrument Serif", Georgia, serif; font-style: italic; font-size: 1.45rem; box-shadow: 0 14px 26px -12px rgba(0,0,0,.5); animation: xh-float 6s ease-in-out infinite; animation-delay: -2s; }
+  @keyframes xh-float { 50% { transform: translateY(-8px); } }
+  @media (prefers-reduced-motion: reduce) { .xh__chip, .xh__bubble, .xh__play, .xh__dot { animation: none; } }
+
+  .xh__tiles { grid-column: 1 / -1; display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 12px; position: relative; }
+  .xh__tiles a { display: grid; grid-template-columns: auto 1fr; column-gap: 12px; row-gap: 2px; align-items: center; padding: 16px 18px; border-radius: 16px; background: rgba(255,255,255,.06); border: 1px solid rgba(255,255,255,.12); color: #fff; text-decoration: none; backdrop-filter: blur(8px); transition: background .2s, transform .25s cubic-bezier(.2,.7,.2,1); }
+  .xh__tiles a:hover { background: rgba(255,255,255,.12); transform: translateY(-2px); }
+  .xh__tiles i { grid-row: span 2; width: 10px; height: 38px; border-radius: 6px; background: var(--c); }
+  .xh__tiles b { font-weight: 600; font-size: 1.02rem; }
+  .xh__tiles span { color: #a9b6d3; font-size: .88rem; }
+
+  .a1sec .section-head h2 { position: relative; }
+  .a1sec .section-head--split > .btn-row { display: flex; flex-wrap: wrap; gap: 10px; max-width: none; }
+  .a1sec .section-head--split > h2 { flex: 1 1 560px; max-width: 860px; }
+  .a1sec__new { display: inline-block; vertical-align: .35em; font-size: .32em; font-weight: 700; letter-spacing: .1em; text-transform: uppercase; background: #ffce00; color: #14244a; padding: 5px 12px; border-radius: 999px; margin-right: 6px; }
+
+  @media (max-width: 1100px) { .xh__tiles { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+  @media (max-width: 900px) {
+    .xh { grid-template-columns: 1fr; grid-template-rows: none; min-height: 0; padding: 30px 18px 18px; border-radius: 22px; gap: 26px; }
+    .xh__copy { gap: 16px; }
+    .xh__copy h1 { font-size: clamp(2.3rem, 10vw, 3.2rem); }
+    .xh__news { font-size: .9rem; }
+    .xh__art { min-height: 0; aspect-ratio: 1.25; }
+    .xh__stamp { width: 86px; height: 86px; font-size: .62rem; }
+    .xh__stamp b { font-size: 1.9rem; }
+    .xh__chip { font-size: .95rem; padding: 6px 12px; }
+    .xh__bubble { font-size: 1.1rem; padding: 9px 14px; }
+    .xh__play { width: 62px; height: 62px; margin: -31px 0 0 -31px; }
+    .xh__play svg { width: 28px; height: 28px; }
+    .xh__ribbon { left: -10%; top: auto; bottom: 21%; height: 30px; }
+    .xh__facts { gap: 6px 18px; font-size: .88rem; }
+    .xh__tiles { gap: 8px; }
+    .xh__tiles a { padding: 12px; }
+    .xh__tiles span { display: none; }
+    .xh__tiles i { grid-row: auto; height: 26px; width: 8px; }
+  }
 </style>
 </head>
 <body>
@@ -140,7 +203,7 @@
     <a class="skip-link" href="#top">İçeriğe geç</a>
     <a class="nav__logo" href="#top"><img src="logo-sm.png" alt="" width="38" height="38">Medideutschmit</a>
     <nav class="nav__links" aria-label="Ana menü">
-      <div class="nav__item"><a class="nav__link" href="#alanlar">İki alan</a></div>
+      <div class="nav__item"><a class="nav__link" href="#a1">A1 kursu</a></div>
       <div class="nav__item"><a class="nav__link" href="#dersler">Dersler</a></div>
       <div class="nav__item"><a class="nav__link" href="#sinav">Sınav hazırlığı</a></div>
       <div class="nav__item"><a class="nav__link" href="app.html#okuma">Hikayeler</a></div>
@@ -156,23 +219,54 @@
 </header>
 
 <main id="top">
-  <section class="hero mhero" data-enter aria-labelledby="hero-h">
+  <section class="hero xhero" data-enter aria-labelledby="hero-h">
     <div class="wrap">
-      <div class="mh-panel hero__in">
-        <div class="mh-flag" aria-hidden="true"><i></i><i></i><i></i></div>
-        <div class="mh-copy">
-          <p class="mh-eyebrow">Misyonumuz</p>
-          <h1 id="hero-h">Almanya'da Almancayı rahatça konuşmanız için</h1>
-          <p class="mh-lead">Günlük Almanca, deyimler, temel Almanca bilgisi ve sağlık Almancası. Hepsi Türkçe açıklamalı, sesli örnekli ve ücretsiz.</p>
-          <div class="btn-row"><a class="btn btn--primary" href="#pdf">Ücretsiz PDF'leri al<svg class="m-arrow" viewBox="0 0 12 12" aria-hidden="true"><path class="m-arrow__stem" d="M1 6h8"/><path class="m-arrow__head" d="M4.5 2.5 8 6l-3.5 3.5"/></svg></a><a class="btn btn--secondary" href="app.html#sinav">Sınav hazırlığı</a></div>
+      <div class="xh">
+        <div class="xh__glow" aria-hidden="true"></div>
+        <div class="xh__word" aria-hidden="true">Deutsch</div>
+        <div class="xh__ribbon" aria-hidden="true"><i></i><i></i><i></i></div>
+        <div class="xh__copy">
+          <a class="xh__news" href="#a1"><span class="xh__dot"></span><b>Yeni</b><span>A1 dersleri başladı: <span data-a1-count>10</span> ders yayında</span><span aria-hidden="true">→</span></a>
+          <h1 id="hero-h">Almancayı sıfırdan, <em>Türkçe</em> anlatımla öğrenin</h1>
+          <p class="xh__lead">Yeni A1 kursumuzda alfabeden çoğul isimlere her ders adım adım. Günlük Almanca, deyimler ve sağlık Almancası da burada; hepsi ücretsiz.</p>
+          <div class="btn-row">
+            <a class="btn xh__cta" href="#a1"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5.5v13l10.5-6.5z"/></svg>A1 derslerini izle</a>
+            <a class="btn xh__ghost" href="#pdf">Ücretsiz PDF'ler</a>
+          </div>
+          <ul class="xh__facts">
+            <li><b><span data-a1-count>10</span></b> A1 dersi</li>
+            <li><b>4000+</b> sesli kelime</li>
+            <li><b>4</b> ücretsiz PDF</li>
+            <li><b>2</b> kelime oyunu</li>
+          </ul>
         </div>
-        <nav class="mh-tiles" aria-label="Alanlarımız">
-          <a class="mh-tile t-black" href="app.html#gunluk"><b>Günlük Almanca</b><span>Kafede, komşuyla, iş yerinde konuşulan dil</span></a>
-          <a class="mh-tile t-red" href="app.html#deyimler"><b>Deyimler</b><span>Almanların her gün kullandığı kalıplar</span></a>
-          <a class="mh-tile t-gold" href="app.html#konular"><b>Temel Almanca</b><span>A1'den B2'ye kısa ve sesli konu anlatımı</span></a>
-          <a class="mh-tile t-ink" href="app.html#saglik"><b>Sağlık Almancası</b><span>Hastanede, muayenede ve bakımda Almanca</span></a>
+        <a class="xh__art" href="#a1" aria-label="A1 derslerine git">
+          <span class="xh__card xh__card--3"><img src="https://i.ytimg.com/vi/M5GAynVQtdc/hqdefault.jpg" alt="" width="480" height="360"></span>
+          <span class="xh__card xh__card--2"><img src="https://i.ytimg.com/vi/v6t_SwRQMDM/hqdefault.jpg" alt="" width="480" height="360"></span>
+          <span class="xh__card xh__card--1"><img src="https://i.ytimg.com/vi/txPtT-Nd8Z0/maxresdefault.jpg" alt="" width="1280" height="720"><span class="xh__play"><svg viewBox="0 0 24 24"><path d="M8 5.5v13l10.5-6.5z"/></svg></span></span>
+          <span class="xh__stamp">Yeni<br><b>A1</b><small>Kurs</small></span>
+          <span class="xh__chip xh__chip--der" lang="de">der</span>
+          <span class="xh__chip xh__chip--die" lang="de">die</span>
+          <span class="xh__chip xh__chip--das" lang="de">das</span>
+          <span class="xh__bubble" lang="de">Hallo! Wie geht's?</span>
+        </a>
+        <nav class="xh__tiles" aria-label="Alanlarımız">
+          <a href="app.html#gunluk"><i style="--c:#ffce00"></i><b>Günlük Almanca</b><span>Kafede, komşuyla, iş yerinde</span></a>
+          <a href="app.html#deyimler"><i style="--c:#ff5a4e"></i><b>Deyimler</b><span>Her gün duyulan kalıplar</span></a>
+          <a href="app.html#konular"><i style="--c:#7fd1c9"></i><b>Temel Almanca</b><span>A1'den B2'ye konu anlatımı</span></a>
+          <a href="app.html#saglik"><i style="--c:#9fb8ff"></i><b>Sağlık Almancası</b><span>Hastanede ve bakımda</span></a>
         </nav>
       </div>
+    </div>
+  </section>
+
+  <section class="section a1sec" id="a1" aria-labelledby="a1-h">
+    <div class="wrap">
+      <div class="section-head section-head--split">
+        <h2 id="a1-h"><span class="a1sec__new">Yeni</span> Almanca A1 kursu. <span class="muted">Sıfırdan başlayanlar için Türkçe anlatımlı dersler. Hemen burada izleyin.</span></h2>
+        <div class="btn-row"><a class="btn btn--secondary" href="a1.html">Kurs sayfası</a><a class="btn btn--primary" href="https://www.youtube.com/@Medideutschmith?sub_confirmation=1" target="_blank" rel="noopener">YouTube'da abone ol</a></div>
+      </div>
+      <div data-a1><p class="a1__loading">Dersler yükleniyor…</p></div>
     </div>
   </section>
 
@@ -240,7 +334,7 @@
   <section class="section" id="dersler" style="--hm: 2" aria-labelledby="dersler-h">
     <div class="wrap">
       <div class="section-head section-head--split">
-        <h2 id="dersler-h">Son ders videoları. <span class="muted">Liste her gün YouTube kanalından kendiliğinden güncellenir.</span></h2>
+        <h2 id="dersler-h">Diğer ders videoları. <span class="muted">Liste her gün YouTube kanalından kendiliğinden güncellenir.</span></h2>
         <a class="btn btn--secondary" href="app.html#videolar">Tüm dersleri izle</a>
       </div>
       <div class="grid" data-lessons>
@@ -316,7 +410,7 @@
           <a class="nav__logo" href="#top"><img src="logo-sm.png" alt="" width="30" height="30">Medideutschmit</a>
           <p class="footer__lede">Gündelik hayat ve sağlık alanı için Almanca, Türkçe açıklamalı.</p>
         </div>
-        <div class="span-2 start-7 footer__col"><h3>Öğren</h3><ul><li><a href="#dersler">Dersler</a></li><li><a href="#pdf">Ücretsiz PDF</a></li><li><a href="#alanlar">İki alan</a></li></ul></div>
+        <div class="span-2 start-7 footer__col"><h3>Öğren</h3><ul><li><a href="#a1">A1 kursu</a></li><li><a href="#dersler">Dersler</a></li><li><a href="#pdf">Ücretsiz PDF</a></li><li><a href="#alanlar">İki alan</a></li></ul></div>
         <div class="span-2 footer__col"><h3>Araçlar</h3><ul><li><a href="app.html#sinav">Sınav hazırlığı</a></li><li><a href="app.html#konular">Konu anlatımı</a></li><li><a href="app.html#okuma">Okuma hikayeleri</a></li><li><a href="app.html#sozluk">Sözlük (4000+ kelime)</a></li><li><a href="oyun.html">Kelime oyunları</a></li><li><a href="app.html#pdf">Ücretsiz PDF'ler</a></li><li><a href="app.html#deyimler">Deyim sözlüğü</a></li><li><a href="app.html#saglik">Sağlık sözlüğü</a></li><li><a href="app.html#test">Kelime testi</a></li></ul></div>
         <div class="span-2 footer__col"><h3>Kanallar</h3><ul><li><a href="https://www.instagram.com/medideutschmith/" target="_blank" rel="noopener">Instagram</a></li><li><a href="https://www.youtube.com/@Medideutschmith" target="_blank" rel="noopener">YouTube</a></li></ul></div>
       </div>
@@ -332,7 +426,7 @@
 <script>
   /* the three newest lessons from videos.json (the daily GitHub Action keeps it current) */
   fetch("videos.json", { cache: "no-cache" }).then(function (r) { return r.json(); }).then(function (d) {
-    var v = (d.videos || []).filter(function (x) { return !x.short; }).slice(0, 3), box = document.querySelector("[data-lessons]");
+    var v = (d.videos || []).filter(function (x) { return !x.short && !/Almanca\s+A1\s*\|\s*Ders/i.test(x.title); }).slice(0, 3), box = document.querySelector("[data-lessons]");
     if (!v.length || !box) return;
     var cards = box.querySelectorAll(".card");
     v.forEach(function (x, i) {
@@ -345,6 +439,7 @@
     var t = document.querySelector("[data-latest-title]"); if (t) t.textContent = v[0].title;
   }).catch(function () {});
 </script>
+<script src="a1.js"></script>
 <script type="module" src="assets/system.js"></script>
 <script type="module" src="assets/motion/motion.js"></script>
 <script type="module" src="assets/layout/layout.js"></script>

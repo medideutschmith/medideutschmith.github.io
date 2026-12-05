@@ -40,8 +40,17 @@ videos.push(...lessons);
 
 if (!videos.length) throw new Error("Feed returned no videos; keeping the old videos.json");
 
-const data = { channel: "https://www.youtube.com/@Medideutschmith", updated: new Date().toISOString(), videos };
+// The feed only holds the newest 15 uploads, so keep earlier lessons from the old file
+// (course series such as "Almanca A1 | Ders N" must not drop off the site).
 const prev = existsSync(OUT) ? JSON.parse(readFileSync(OUT, "utf8")) : null;
+if (prev && Array.isArray(prev.videos)) {
+  const seen = new Set(videos.map((v) => v.id));
+  for (const v of prev.videos) if (!seen.has(v.id) && !excluded.includes(v.id)) videos.push(v);
+}
+videos.sort((a, b) => (b.published || "").localeCompare(a.published || ""));
+if (videos.length > 80) videos.length = 80;
+
+const data = { channel: "https://www.youtube.com/@Medideutschmith", updated: new Date().toISOString(), videos };
 if (prev && JSON.stringify(prev.videos) === JSON.stringify(videos)) {
   console.log(`No change (${videos.length} videos).`);
 } else {
